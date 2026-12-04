@@ -32,14 +32,17 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 | [*Hazzard's Geriatric Medicine and Gerontology*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3201) | Idoso e sarcopenia | 8ª | AccessMedicine (acesso pela USP a confirmar: o link levou à página inicial) |
 | [*Clinical Ethics (Jonsen)*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3130) | Ética, fim de vida | 9ª | AccessMedicine (USP) |
 | *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (USP) |
-| *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | PDF a obter (a 3ª ed., 2017, está na pasta; serve para fundamentos) |
+| *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | **Prioridade alta**: comprar (loja da ASPEN). A 3ª ed., 2017, está na pasta e serve para fundamentos |
+| *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook | 3ª | **Prioridade alta**: comprar (loja da ASPEN; há pacote com os outros manuais) ou verificar no catálogo da USP |
 | *Basics in Clinical Nutrition (ESPEN, Sobotka)* | Base de nutrição clínica, visão europeia | 5ª (2019) | PDF a obter |
-| *Tratado de Nutrologia (ABRAN, Ribas-Filho e Zanetta)* | Referência nacional da especialidade | 4ª (2025) | PDF a obter; verificar na Minha Biblioteca (USP). A 3ª ed. (2023) está na pasta |
+| *Tratado de Nutrologia (ABRAN, Ribas-Filho e Zanetta)* | Referência nacional da especialidade | 4ª (2025) | Prioridade média: verificar na Minha Biblioteca (USP). A 3ª ed. (2023) está na pasta |
 | *Nutrição Oral, Enteral e Parenteral na Prática Clínica (Waitzberg)* | Referência nacional em terapia nutricional | 5ª (2017) | PDF a obter |
 
 Opcionais, com conteúdo já coberto pelo AccessMedicine: Guyton and Hall (15ª, 2025), Boron & Boulpaep (3ª, 2016), Rose & Post (5ª, 2001), Sleisenger and Fordtran (12ª, 2025), Modern Nutrition in Health and Disease (12ª, 2024; a 11ª, 2014, está na pasta).
 
 ## PDFs na pasta
+
+Situação das edições (conferida em dez/2026): ASPEN Enteral Nutrition Handbook (2ª), Fluids, Electrolytes, and Acid-Base Disorders Handbook (2ª, 2020), Nutrition-Focused Physical Exam (2ª) e Adult Short Bowel Syndrome (1ª, única) são as edições atuais.
 
 Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pessoal do autor. Nunca vão para o GitHub.
 
@@ -53,5 +56,5 @@ Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pesso
 | `Ribas-Filho-2023-Tratado-Nutrologia-3ed.pdf` | Ribas-Filho, Suen. Tratado de Nutrologia, 3ª ed. (Manole, 2023) | Referência nacional |
 | `Faintuch-2023-Manual-Residencia-Nutrologia-Obesidade-2ed.pdf` | Faintuch. Manual da Residência de Nutrologia, Obesidade e Cirurgia da Obesidade, 2ª ed. (Manole/FMUSP, 2023) | Referência nacional; manual de residência já publicado, útil também para diferenciar o nosso |
 | `Ross-2014-Modern-Nutrition-11ed.pdf` | Ross et al. Modern Nutrition in Health and Disease, 11ª ed. (2014) | Micronutrientes e metabolismo |
-| `Caballero-2013-Encyclopedia-Human-Nutrition-3ed.pdf` | Encyclopedia of Human Nutrition, 3ª ed. (Elsevier, 2013) | Micronutrientes |
+| `Caballero-2013-Encyclopedia-Human-Nutrition-3ed.pdf` | Encyclopedia of Human Nutrition, 3ª ed. (Elsevier, 2013) | Micronutrientes. Existe a 4ª ed. (2023), no ScienceDirect: verificar acesso pela USP |
 | `Guimaraes-2008-Calculos-Nutricionais.pdf` | Guimarães, Galisa. Cálculos Nutricionais (2008) | Apoio às calculadoras; fórmulas conferidas nas fontes originais |
