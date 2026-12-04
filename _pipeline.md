@@ -2,6 +2,12 @@
 
 Como o projeto funciona, do estudo de um tema à publicação do capítulo e do vídeo. **O que** vamos escrever está em `_sumario-planejamento.md`; **como o repositório funciona** (gerar o livro, liberar capítulos) está no `README.md`.
 
+## Acesso rápido
+
+- [Harrison's Principles of Internal Medicine, 22ª ed. (AccessMedicine)](https://accessmedicine.mhmedical.com/book.aspx?bookid=3541): exige acesso institucional USP
+- [Repositório do manual no GitHub](https://github.com/gsplmoura/manual-nutrologia-hospitalar)
+- Estrutura do manual: `_sumario-planejamento.md` · Funcionamento técnico: `README.md`
+
 ## Objetivo e público
 
 Produzir um manual prático de nutrologia hospitalar, baseado em evidência e aplicável à beira do leito, para residentes de nutrologia e de clínica médica no Brasil, especialmente os que trabalham sem equipe multiprofissional de terapia nutricional (EMTN) ou sem nutrólogos.
@@ -34,7 +40,7 @@ Divergências entre fontes são registradas na tabela de evidências e explicita
 
 | Obra | Área | Edição | Acesso |
 |---|---|---|---|
-| *Harrison's Principles of Internal Medicine* | Clínica geral, fisiopatologia | 22ª ed. (2025) | Online pelo AccessMedicine (acesso institucional USP); sem PDF. Citar por capítulo (autores do capítulo, título, editores da obra) |
+| [*Harrison's Principles of Internal Medicine*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3541) | Clínica geral, fisiopatologia | 22ª ed. (2025) | Online pelo AccessMedicine (acesso institucional USP); sem PDF. Citar por capítulo (autores do capítulo, título, editores da obra) |
 
 ## Etapas
 
