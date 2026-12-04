@@ -5,7 +5,7 @@ project:
 lang: pt
 book:
   title: "Manual Prático de Nutrologia Hospitalar"
-  author: "Gustavo"  # TODO: nome completo do autor
+  author: "Gustavo Santos Paiva Laender Moura"
   date: today
   date-format: "D [de] MMMM [de] YYYY"
   repo-url: https://github.com/gsplmoura/manual-nutrologia-hospitalar

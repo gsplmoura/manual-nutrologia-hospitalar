@@ -4,10 +4,10 @@
 
 Este manual é distribuído sob a licença [Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Você pode copiar e redistribuir o material, com atribuição ao autor, para fins não comerciais e sem modificações.
 
-Pedidos de adaptação (por exemplo, para protocolos institucionais) podem ser feitos pelo contato abaixo.
-
-<!-- TODO: contato para pedidos de adaptação. -->
+Pedidos de adaptação (por exemplo, para protocolos institucionais), sugestões e correções: [gsplmoura@usp.br](mailto:gsplmoura@usp.br).
 
 ## Aviso
 
 O conteúdo tem finalidade educacional. Não substitui a avaliação individual do paciente, o julgamento clínico nem os protocolos da instituição. Doses e condutas devem ser conferidas nas referências citadas e adaptadas a cada caso.
+
+O conteúdo reflete a visão do autor e não representa posição oficial das instituições às quais ele é vinculado.

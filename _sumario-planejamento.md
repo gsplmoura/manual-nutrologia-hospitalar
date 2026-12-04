@@ -25,7 +25,7 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capít
 
 ## Partes e capítulos
 
-### Parte I — Anatomia e fisiologia gastrointestinal com correlações clínicas
+### Parte I — Anatomia e fisiologia gastrointestinal
 
 - Anatomia funcional do trato gastrointestinal: segmentos e o que cada um absorve; deficiências esperadas após cada ressecção
 - Secreções e fluxos diários: volume e composição eletrolítica por segmento; plausibilidade de débitos de fístulas, ostomias e sondas; escolha da reposição
