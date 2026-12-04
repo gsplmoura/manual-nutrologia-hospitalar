@@ -4,7 +4,7 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 
 ## Como usar
 
-- **Acesso online institucional** (AccessMedicine pela USP): a obra é consultada no navegador, com o login do autor, e não precisa de PDF. Todas estão na lista de [favoritos do AccessMedicine](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites).
+- **Acesso online institucional** (AccessMedicine e ScienceDirect pela USP): a obra é consultada no navegador, com o login do autor, e não precisa de PDF. Todas estão na lista de [favoritos do AccessMedicine](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites).
 - **Sem acesso online:** PDF em `_privado/referencias-pdf/obras-de-referencia/`, nomeado como `Autor-ano-titulo-curto.pdf` (ex.: `Harrison-2025-Medicina-Interna.pdf`).
 - **Citação:** por capítulo (autores do capítulo, título, editores da obra, edição, ano), com a entrada em `referencias-comuns.bib` e a edição conferida.
 - Antes de citar, conferir se saiu edição mais nova.
@@ -32,6 +32,7 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 | [*Hazzard's Geriatric Medicine and Gerontology*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3201) | Idoso e sarcopenia | 8ª | AccessMedicine (acesso pela USP a confirmar: o link levou à página inicial) |
 | [*Clinical Ethics (Jonsen)*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3130) | Ética, fim de vida | 9ª | AccessMedicine (USP) |
 | *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (USP) |
+| [*Encyclopedia of Human Nutrition* (Caballero)](https://www.sciencedirect.com/referencework/9780323908160/encyclopedia-of-human-nutrition) | Micronutrientes, metabolismo (Parte IV); consulta pontual, não para condutas | 4ª (2023) | ScienceDirect (USP) |
 | *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | **Prioridade alta**: comprar (loja da ASPEN). A 3ª ed., 2017, está na pasta e serve para fundamentos |
 | *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook | 3ª | **Prioridade alta**: comprar (loja da ASPEN; há pacote com os outros manuais) ou verificar no catálogo da USP |
 | *Basics in Clinical Nutrition (ESPEN, Sobotka)* | Base de nutrição clínica, visão europeia | 5ª (2019) | PDF a obter |
@@ -56,5 +57,5 @@ Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pesso
 | `Ribas-Filho-2023-Tratado-Nutrologia-3ed.pdf` | Ribas-Filho, Suen. Tratado de Nutrologia, 3ª ed. (Manole, 2023) | Referência nacional |
 | `Faintuch-2023-Manual-Residencia-Nutrologia-Obesidade-2ed.pdf` | Faintuch. Manual da Residência de Nutrologia, Obesidade e Cirurgia da Obesidade, 2ª ed. (Manole/FMUSP, 2023) | Referência nacional; manual de residência já publicado, útil também para diferenciar o nosso |
 | `Ross-2014-Modern-Nutrition-11ed.pdf` | Ross et al. Modern Nutrition in Health and Disease, 11ª ed. (2014) | Micronutrientes e metabolismo |
-| `Caballero-2013-Encyclopedia-Human-Nutrition-3ed.pdf` | Encyclopedia of Human Nutrition, 3ª ed. (Elsevier, 2013) | Micronutrientes. Existe a 4ª ed. (2023), no ScienceDirect: verificar acesso pela USP |
+| `Caballero-2013-Encyclopedia-Human-Nutrition-3ed.pdf` | Encyclopedia of Human Nutrition, 3ª ed. (Elsevier, 2013) | Micronutrientes. Preferir a 4ª ed. (2023), com acesso online pela USP no ScienceDirect |
 | `Guimaraes-2008-Calculos-Nutricionais.pdf` | Guimarães, Galisa. Cálculos Nutricionais (2008) | Apoio às calculadoras; fórmulas conferidas nas fontes originais |
