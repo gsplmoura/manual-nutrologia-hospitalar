@@ -11,9 +11,7 @@ O texto é redigido com auxílio de inteligência artificial e revisado integral
 
 ## Sobre o autor {.unnumbered}
 
-<!-- RASCUNHO DA BIO: confirmar os trechos entre colchetes antes de publicar. -->
-
-**Gustavo Santos Paiva Laender Moura** é médico [assistente da Divisão de ___] do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), onde é coordenador clínico da Equipe Multiprofissional de Terapia Nutricional (EMTN) e integra a supervisão do programa de residência médica em Nutrologia. Fez residência em Clínica Médica e complementação especializada em Nutrologia no HCFMRP-USP. [Doutor em ___ pela ___.]
+**Gustavo Santos Paiva Laender Moura** é médico assistente da Divisão de Nutrologia do Departamento de Clínica Médica do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), onde é coordenador clínico da Equipe Multiprofissional de Terapia Nutricional (EMTN) e integra a supervisão do programa de residência médica em Nutrologia. Fez residência em Clínica Médica no Hospital de Base do Distrito Federal e complementação especializada em Nutrologia no HCFMRP-USP. É doutor em Clínica Médica pela Universidade de São Paulo.
 
 [Currículo Lattes](http://lattes.cnpq.br/2859058478778022) · Contato: [gsplmoura@usp.br](mailto:gsplmoura@usp.br)
 
