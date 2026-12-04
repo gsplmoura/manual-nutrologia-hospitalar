@@ -7,3 +7,5 @@ _book/
 *.mov
 *.mkv
 /.luarc.json
+
+/.quarto/
