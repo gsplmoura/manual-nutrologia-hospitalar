@@ -5,9 +5,15 @@ SaveWorkspace: No
 AlwaysSaveHistory: No
 
 EnableCodeIndexing: Yes
+UseSpacesForTab: Yes
+NumSpacesForTab: 1
 Encoding: UTF-8
 
+RnwWeave: Sweave
+LaTeX: pdfLaTeX
+
 AutoAppendNewline: Yes
-StripTrailingHorizontalWhitespace: Yes
 
 BuildType: Website
+
+StripTrailingHorizontalWhitespace: Yes

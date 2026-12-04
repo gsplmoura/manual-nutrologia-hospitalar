@@ -4,161 +4,161 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capít
 
 ## Regras
 
-- **★** marca as unidades da primeira leva (enteral, parenteral, realimentação, disabsorção e falência intestinal).
-- **(calc)** marca capítulos que terão calculadora associada.
-- Os capítulos não são numerados aqui: o Quarto numera sozinho ao gerar o livro, e as remissões citam o capítulo pelo nome. Capítulos podem ser movidos, fundidos ou divididos à vontade.
-- **Arquivos só nascem quando a escrita começa.** A pasta de uma unidade é criada (a partir de `_modelo-unidade/`) quando o primeiro capítulo dela começa a ser escrito.
-- **Cada assunto tem uma única casa.** Quando um tema aparece em mais de um lugar, um capítulo tem o conteúdo completo e os outros apontam para ele.
-- **Depois de publicado, o nome do arquivo de um capítulo não muda**, porque vira o endereço da página (linkado nos vídeos e em favoritos). O título exibido pode mudar à vontade.
+-   **★** marca as unidades da primeira leva (enteral, parenteral, realimentação, disabsorção e falência intestinal).
+-   **(calc)** marca capítulos que terão calculadora associada.
+-   Os capítulos não são numerados aqui: o Quarto numera sozinho ao gerar o livro, e as remissões citam o capítulo pelo nome. Capítulos podem ser movidos, fundidos ou divididos à vontade.
+-   **Arquivos só nascem quando a escrita começa.** A pasta de uma unidade é criada (a partir de `_modelo-unidade/`) quando o primeiro capítulo dela começa a ser escrito.
+-   **Cada assunto tem uma única casa.** Quando um tema aparece em mais de um lugar, um capítulo tem o conteúdo completo e os outros apontam para ele.
+-   **Depois de publicado, o nome do arquivo de um capítulo não muda**, porque vira o endereço da página (linkado nos vídeos e em favoritos). O título exibido pode mudar à vontade.
 
 ## Andamento
 
-- **Em escrita:** Parte IX — Síndrome de realimentação (piloto), pasta `realimentacao/`.
-- **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades).
+-   **Em escrita:** Parte IX — Síndrome de realimentação (piloto), pasta `realimentacao/`.
+-   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades).
 
 ## Abertura
 
-- Prefácio
-- Como usar este manual
-- Licença (CC BY-NC-ND 4.0) e aviso de uso educacional
-- Novidades: registro de versões
+-   Prefácio
+-   Como usar este manual
+-   Licença (CC BY-NC-ND 4.0) e aviso de uso educacional
+-   Novidades: registro de versões
 
 ## Partes e capítulos
 
 ### Parte I — Anatomia e fisiologia gastrointestinal
 
-- Anatomia funcional do trato gastrointestinal: segmentos e o que cada um absorve; deficiências esperadas após cada ressecção
-- Secreções e fluxos diários: volume e composição eletrolítica por segmento; plausibilidade de débitos de fístulas, ostomias e sondas; escolha da reposição
-- Digestão e absorção de macronutrientes e circulação êntero-hepática: esteatorreia, diarreia por sais biliares
-- Motilidade e esvaziamento gástrico: tolerância à dieta, via pós-pilórica, íleo pós-operatório
-- Adaptação intestinal e efeitos do jejum
+-   Anatomia funcional do trato gastrointestinal: segmentos e o que cada um absorve; deficiências esperadas após cada ressecção
+-   Secreções e fluxos diários: volume e composição eletrolítica por segmento; plausibilidade de débitos de fístulas, ostomias e sondas; escolha da reposição
+-   Digestão e absorção de macronutrientes e circulação êntero-hepática: esteatorreia, diarreia por sais biliares
+-   Motilidade e esvaziamento gástrico: tolerância à dieta, via pós-pilórica, íleo pós-operatório
+-   Adaptação intestinal e efeitos do jejum
 
 ### Parte II — Avaliação nutricional e necessidades
 
-- Triagem nutricional no hospital (calc)
-- Avaliação nutricional e diagnóstico de desnutrição (GLIM) (calc)
-- Exame físico com foco nutricional: inspeção geral; massa muscular e gordura; edema e ascite; sinais de deficiência de micronutrientes (pele, cabelo, unhas, boca, neurológico); abdome; estomas, fístulas e dispositivos (sondas, gastrostomias)
-- Composição corporal e avaliação funcional: antropometria, bioimpedância, dinamometria, ultrassom muscular (calc)
-- Necessidades de energia e proteína: calorimetria indireta e equações (calc)
+-   Triagem nutricional no hospital (calc)
+-   Avaliação nutricional e diagnóstico de desnutrição (GLIM) (calc)
+-   Exame físico com foco nutricional: inspeção geral; massa muscular e gordura; edema e ascite; sinais de deficiência de micronutrientes (pele, cabelo, unhas, boca, neurológico); abdome; estomas, fístulas e dispositivos (sondas, gastrostomias)
+-   Composição corporal e avaliação funcional: antropometria, bioimpedância, dinamometria, ultrassom muscular (calc)
+-   Necessidades de energia e proteína: calorimetria indireta e equações (calc)
 
 ### Parte III — Abordagem por problemas
 
 Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulos curtos (fluxograma, o que perguntar e examinar, o que pedir), com links para os capítulos onde está o conteúdo completo.
 
-- Ingestão oral insuficiente e inapetência
-- Perda de peso involuntária no paciente internado
-- Náuseas e vômitos
-- Disfagia
-- Distensão abdominal
-- Diarreia
-- Constipação
-- Ostomia de alto débito: estimativa de perdas e reposição
-- Albumina, pré-albumina e outros exames mal interpretados como marcadores nutricionais
-- Hipertrigliceridemia no paciente internado: propofol, emulsões lipídicas, risco de pancreatite
+-   Ingestão oral insuficiente e inapetência
+-   Perda de peso involuntária no paciente internado
+-   Náuseas e vômitos
+-   Disfagia
+-   Distensão abdominal
+-   Diarreia
+-   Constipação
+-   Ostomia de alto débito: estimativa de perdas e reposição
+-   Albumina, pré-albumina e outros exames mal interpretados como marcadores nutricionais
+-   Hipertrigliceridemia no paciente internado: propofol, emulsões lipídicas, risco de pancreatite
 
 ### Parte IV — Micronutrientes e suas deficiências
 
-- Princípios: quando dosar, interpretação na inflamação, reposição empírica
-- Tiamina e outras vitaminas do complexo B: beribéri, Wernicke, pelagra
-- Vitamina B12 e folato
-- Vitaminas lipossolúveis: A, D, E e K
-- Vitamina C
-- Oligoelementos: zinco, cobre e selênio
-- Ferro no paciente internado
-- Grupos de risco: pós-bariátrica, alcoolismo, falência intestinal, nutrição parenteral prolongada, terapia renal substitutiva
+-   Princípios: quando dosar, interpretação na inflamação, reposição empírica
+-   Tiamina e outras vitaminas do complexo B: beribéri, Wernicke, pelagra
+-   Vitamina B12 e folato
+-   Vitaminas lipossolúveis: A, D, E e K
+-   Vitamina C
+-   Oligoelementos: zinco, cobre e selênio
+-   Ferro no paciente internado
+-   Grupos de risco: pós-bariátrica, alcoolismo, falência intestinal, nutrição parenteral prolongada, terapia renal substitutiva
 
 ### Parte V — Distúrbios hidroeletrolíticos e ácido-básicos
 
-- Avaliação da volemia e fluidoterapia de manutenção
-- Distúrbios do sódio: hiponatremia e hipernatremia (calc)
-- Distúrbios do potássio
-- Fósforo, magnésio e cálcio, incluindo quando pensar em realimentação (calc)
-- Abordagem sistemática da gasometria: ânion gap, delta-delta, compensações (calc)
-- Acidoses metabólicas, incluindo as associadas à terapia nutricional e às perdas intestinais
-- Alcalose metabólica e distúrbios respiratórios
+-   Avaliação da volemia e fluidoterapia de manutenção
+-   Distúrbios do sódio: hiponatremia e hipernatremia (calc)
+-   Distúrbios do potássio
+-   Fósforo, magnésio e cálcio, incluindo quando pensar em realimentação (calc)
+-   Abordagem sistemática da gasometria: ânion gap, delta-delta, compensações (calc)
+-   Acidoses metabólicas, incluindo as associadas à terapia nutricional e às perdas intestinais
+-   Alcalose metabólica e distúrbios respiratórios
 
 ### Parte VI — Terapia nutricional oral
 
-- Dietas hospitalares e modificação de consistência
-- Suplementos nutricionais orais: quando e como
+-   Dietas hospitalares e modificação de consistência
+-   Suplementos nutricionais orais: quando e como
 
 ### Parte VII — Nutrição enteral ★
 
-- Indicações, contraindicações e momento de início
-- Vias de acesso: sondas, gastrostomia, jejunostomia
-- Escolha da fórmula
-- Prescrição e progressão (calc)
-- Complicações: diarreia, resíduo gástrico elevado, broncoaspiração, obstrução
-- Medicamentos por sonda
+-   Indicações, contraindicações e momento de início
+-   Vias de acesso: sondas, gastrostomia, jejunostomia
+-   Escolha da fórmula
+-   Prescrição e progressão (calc)
+-   Complicações: diarreia, resíduo gástrico elevado, broncoaspiração, obstrução
+-   Medicamentos por sonda
 
 ### Parte VIII — Nutrição parenteral ★
 
-- Indicações e momento de início
-- Acessos venosos: periférico, central, PICC
-- Componentes e prescrição: bolsas prontas × manipuladas (calc)
-- Monitorização
-- Complicações metabólicas (hiperglicemia; hipertrigliceridemia, com abordagem na Parte III), infecciosas e hepáticas (alteração de enzimas, colestase)
+-   Indicações e momento de início
+-   Acessos venosos: periférico, central, PICC
+-   Componentes e prescrição: bolsas prontas × manipuladas (calc)
+-   Monitorização
+-   Complicações metabólicas (hiperglicemia; hipertrigliceridemia, com abordagem na Parte III), infecciosas e hepáticas (alteração de enzimas, colestase)
 
 ### Parte IX — Síndrome de realimentação ★
 
-- Quem está em risco (calc)
-- Prevenção e tratamento, incluindo tiamina (conteúdo completo na Parte IV)
+-   Quem está em risco (calc)
+-   Prevenção e tratamento, incluindo tiamina (conteúdo completo na Parte IV)
 
 ### Parte X — Disabsorção e falência intestinal ★
 
-- Síndromes disabsortivas: insuficiência pancreática exócrina, supercrescimento bacteriano, doença celíaca e outras
-- Falência intestinal: conceitos e classificação
-- Falência intestinal aguda
-- Síndrome do intestino curto e fístulas
+-   Síndromes disabsortivas: insuficiência pancreática exócrina, supercrescimento bacteriano, doença celíaca e outras
+-   Falência intestinal: conceitos e classificação
+-   Falência intestinal aguda
+-   Síndrome do intestino curto e fístulas
 
 ### Parte XI — Situações clínicas específicas
 
-- Paciente crítico (calc)
-- Paciente cirúrgico: jejum, ERAS, pré-habilitação
-- Grande queimado (calc)
-- Doença hepática
-- Lesão renal aguda e diálise
-- Pancreatite aguda
-- Hiperglicemia hospitalar e diabetes, incluindo durante a terapia nutricional
-- Gestante hospitalizada: hiperêmese gravídica e terapia nutricional na gestação (calc)
-- Idoso e sarcopenia
-- Obesidade no hospital e pós-bariátrica (calc)
-- Oncologia, cuidados paliativos e fim de vida
+-   Paciente crítico (calc)
+-   Paciente cirúrgico: jejum, ERAS, pré-habilitação
+-   Grande queimado (calc)
+-   Doença hepática
+-   Lesão renal aguda e diálise
+-   Pancreatite aguda
+-   Hiperglicemia hospitalar e diabetes, incluindo durante a terapia nutricional
+-   Gestante hospitalizada: hiperêmese gravídica e terapia nutricional na gestação (calc)
+-   Idoso e sarcopenia
+-   Obesidade no hospital e pós-bariátrica (calc)
+-   Oncologia, cuidados paliativos e fim de vida
 
 ### Parte XII — Organização do cuidado
 
-- A EMTN e a interconsulta de nutrologia
-- Transição para terapia nutricional domiciliar
-- Aspectos éticos e legais da terapia nutricional
+-   A EMTN e a interconsulta de nutrologia
+-   Transição para terapia nutricional domiciliar
+-   Aspectos éticos e legais da terapia nutricional
 
 ## Calculadoras
 
 Cada calculadora traz a fórmula visível, a referência, as limitações e um aviso de uso. Antes de ser publicada, é testada contra exemplos já calculados na literatura. Entre parênteses, o capítulo ao qual se liga.
 
-- **Antropometria** (Composição corporal): IMC; peso ideal e peso ajustado; estimativa de altura pela altura do joelho; estimativa de peso; correção para amputações
-- **Gasto energético** (Necessidades de energia e proteína): Harris-Benedict; Mifflin-St Jeor; Penn State (pacientes ventilados); kcal/kg; equação de Weir (calorimetria indireta)
-- **Proteína** (Necessidades de energia e proteína): meta por situação clínica; balanço nitrogenado
-- **Gestação** (Gestante hospitalizada): gasto energético na gestação por trimestre; ganho de peso recomendado conforme o IMC pré-gestacional
-- **Grande queimado** (Grande queimado): superfície corporal queimada (regra dos nove, Lund-Browder); gasto energético por Curreri, Toronto e Ireton-Jones; reposição volêmica inicial (Parkland/Brooke modificada), a decidir se entra
-- **Escores** (Triagem; Avaliação nutricional; Quem está em risco de realimentação; Paciente crítico): NRS-2002; MUST; NUTRIC; assistente de diagnóstico GLIM; risco de realimentação (critérios NICE e ASPEN)
-- **Hidroeletrolíticos e ácido-básicos** (Parte V): ânion gap corrigido pela albumina; delta-delta; compensações esperadas (fórmula de Winter); osmolalidade calculada e gap osmolar; déficit de água livre; sódio corrigido na hiperglicemia; variação de sódio por litro infundido (Adrogué-Madias); cálcio corrigido pela albumina; FENa e fração de excreção de ureia
-- **Nutrição parenteral** (Componentes e prescrição): composição da bolsa (kcal e macronutrientes); taxa de infusão de glicose (mg/kg/min); osmolaridade; relação kcal não proteicas por grama de nitrogênio
-- **Nutrição enteral** (Prescrição e progressão): vazão para atingir a meta; kcal e proteína entregues; esquema de progressão
-- **Calorias não nutricionais** (Necessidades de energia e proteína; Paciente crítico): propofol; soros glicosados; citrato
+-   **Antropometria** (Composição corporal): IMC; peso ideal e peso ajustado; estimativa de altura pela altura do joelho; estimativa de peso; correção para amputações
+-   **Gasto energético** (Necessidades de energia e proteína): Harris-Benedict; Mifflin-St Jeor; Penn State (pacientes ventilados); kcal/kg; equação de Weir (calorimetria indireta)
+-   **Proteína** (Necessidades de energia e proteína): meta por situação clínica; balanço nitrogenado
+-   **Gestação** (Gestante hospitalizada): gasto energético na gestação por trimestre; ganho de peso recomendado conforme o IMC pré-gestacional
+-   **Grande queimado** (Grande queimado): superfície corporal queimada (regra dos nove, Lund-Browder); gasto energético por Curreri, Toronto e Ireton-Jones; reposição volêmica inicial (Parkland/Brooke modificada), a decidir se entra
+-   **Escores** (Triagem; Avaliação nutricional; Quem está em risco de realimentação; Paciente crítico): NRS-2002; MUST; NUTRIC; assistente de diagnóstico GLIM; risco de realimentação (critérios NICE e ASPEN)
+-   **Hidroeletrolíticos e ácido-básicos** (Parte V): ânion gap corrigido pela albumina; delta-delta; compensações esperadas (fórmula de Winter); osmolalidade calculada e gap osmolar; déficit de água livre; sódio corrigido na hiperglicemia; variação de sódio por litro infundido (Adrogué-Madias); cálcio corrigido pela albumina; FENa e fração de excreção de ureia
+-   **Nutrição parenteral** (Componentes e prescrição): composição da bolsa (kcal e macronutrientes); taxa de infusão de glicose (mg/kg/min); osmolaridade; relação kcal não proteicas por grama de nitrogênio
+-   **Nutrição enteral** (Prescrição e progressão): vazão para atingir a meta; kcal e proteína entregues; esquema de progressão
+-   **Calorias não nutricionais** (Necessidades de energia e proteína; Paciente crítico): propofol; soros glicosados; citrato
 
 ## Apêndices
 
-- Abreviações
-- Tabelas de referência: valores laboratoriais, conversão de unidades, composição de soluções
-- Referências gerais
+-   Abreviações
+-   Tabelas de referência: valores laboratoriais, conversão de unidades, composição de soluções
+-   Referências gerais
 
 ## Ordem de trabalho proposta
 
-1. **Parte IX — Síndrome de realimentação** (piloto): curta e autocontida, testa o pipeline inteiro (capítulo, calculadora, vídeo, publicação) num tema pequeno.
-2. **Necessidades de energia e proteína** (Parte II), com as calculadoras de gasto energético: a prescrição de enteral e de parenteral depende dele.
-3. **Parte VIII — Nutrição parenteral.**
-4. **Parte VII — Nutrição enteral.**
-5. **Parte X — Disabsorção e falência intestinal**, que se apoia nas Partes I, V, VII e VIII.
-6. Demais partes, na ordem que fizer sentido para a residência.
+1.  **Parte IX — Síndrome de realimentação** (piloto): curta e autocontida, testa o pipeline inteiro (capítulo, calculadora, vídeo, publicação) num tema pequeno.
+2.  **Necessidades de energia e proteína** (Parte II), com as calculadoras de gasto energético: a prescrição de enteral e de parenteral depende dele.
+3.  **Parte VIII — Nutrição parenteral.**
+4.  **Parte VII — Nutrição enteral.**
+5.  **Parte X — Disabsorção e falência intestinal**, que se apoia nas Partes I, V, VII e VIII.
+6.  Demais partes, na ordem que fizer sentido para a residência.
 
 Em aberto: a Parte I (sobretudo Secreções e fluxos diários) e a Parte V (hidroeletrolíticos e ácido-básicos) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.

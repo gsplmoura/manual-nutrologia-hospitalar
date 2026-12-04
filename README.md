@@ -4,6 +4,7 @@ Código-fonte do manual, escrito em [Quarto](https://quarto.org). Licença do co
 
 ## Organização
 
+- Como trabalhamos (etapas, papéis, regras, ferramentas e skills) está em `_pipeline.md`.
 - A estrutura planejada do manual (partes, capítulos, calculadoras, ordem de trabalho) está em `_sumario-planejamento.md`. É a fonte oficial: para mudar a estrutura, edite esse arquivo.
 - Arquivos de capítulo só são criados quando a escrita começa; a pasta de uma unidade nasce (a partir de `_modelo-unidade/`) com o primeiro capítulo dela.
 - Cada parte do manual é uma pasta (unidade) com seus capítulos (`.qmd`), `referencias.bib`, `imagens/` e uma pasta `_privado/`.
