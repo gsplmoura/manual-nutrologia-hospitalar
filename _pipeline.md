@@ -30,11 +30,11 @@ O vídeo aponta para o capítulo, e o capítulo incorpora o vídeo.
 
 Divergências entre fontes são registradas na tabela de evidências e explicitadas no capítulo.
 
-**Obras de referência:** PDFs em `_privado/referencias-pdf/obras-de-referencia/`, nomeados como `Autor-ano-titulo-curto.pdf` (ex.: `Harrison-2025-Medicina-Interna.pdf`); as entradas bibliográficas ficam em `referencias-comuns.bib`, com a edição conferida. Lista atual:
+**Obras de referência:** quando houver acesso online institucional (ex.: AccessMedicine), a obra é consultada no navegador, com o login do autor, e não precisa de PDF. Nos demais casos, PDFs em `_privado/referencias-pdf/obras-de-referencia/`, nomeados como `Autor-ano-titulo-curto.pdf` (ex.: `Harrison-2025-Medicina-Interna.pdf`); as entradas bibliográficas ficam em `referencias-comuns.bib`, com a edição conferida. Lista atual:
 
 | Obra | Área | Edição | Acesso |
 |---|---|---|---|
-| Harrison — Medicina Interna | Clínica geral | a conferir | a confirmar |
+| *Harrison's Principles of Internal Medicine* | Clínica geral, fisiopatologia | 22ª ed. (2025) | Online pelo AccessMedicine (acesso institucional USP); sem PDF. Citar por capítulo (autores do capítulo, título, editores da obra) |
 
 ## Etapas
 
