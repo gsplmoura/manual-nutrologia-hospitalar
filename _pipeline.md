@@ -19,6 +19,23 @@ O vídeo aponta para o capítulo, e o capítulo incorpora o vídeo.
 - **Autor (Gustavo):** escolhe os temas, aprova cada etapa nos pontos de parada, revisa todo o conteúdo, grava os vídeos e faz os logins (VPN USP, YouTube, GitHub).
 - **Claude:** busca e organiza a literatura, redige rascunhos, implementa e testa calculadoras, prepara slides e textos, faz a pós-produção e executa as publicações depois da confirmação do autor.
 
+## Hierarquia de fontes
+
+| Tipo de conteúdo | Fonte principal | Observação |
+|---|---|---|
+| Fundamentos: anatomia, fisiologia, fisiopatologia, definições | Obras de referência (livros-texto) | Citar capítulo e página |
+| Condutas, indicações, doses e metas | Diretrizes (ASPEN, ESPEN, BRASPEN, NICE e outras pertinentes), na versão mais recente | Livro-texto nunca é a fonte principal para dose ou meta: as edições ficam defasadas em relação às diretrizes |
+| Lacunas ou divergências das diretrizes | Revisões sistemáticas e metanálises; depois, ensaios marcantes | |
+| Contexto brasileiro | BRASPEN, ANVISA e normas nacionais | Quando houver diferença de prática ou regulação |
+
+Divergências entre fontes são registradas na tabela de evidências e explicitadas no capítulo.
+
+**Obras de referência:** PDFs em `_privado/referencias-pdf/obras-de-referencia/`, nomeados como `Autor-ano-titulo-curto.pdf` (ex.: `Harrison-2025-Medicina-Interna.pdf`); as entradas bibliográficas ficam em `referencias-comuns.bib`, com a edição conferida. Lista atual:
+
+| Obra | Área | Edição | Acesso |
+|---|---|---|---|
+| Harrison — Medicina Interna | Clínica geral | a conferir | a confirmar |
+
 ## Etapas
 
 Pontos de parada (⏸) são aprovações do autor antes de seguir.
@@ -32,7 +49,7 @@ Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`. Se a uni
 Skill: `capitulo-manual` (em desenvolvimento no piloto da síndrome de realimentação).
 
 1. **Escopo:** listar as perguntas clínicas que o capítulo precisa responder. ⏸
-2. **Busca, em hierarquia:** diretrizes (ASPEN, ESPEN, BRASPEN, NICE e outras pertinentes), sempre na versão mais recente e verificando atualizações; revisões sistemáticas e metanálises; ensaios marcantes; contexto brasileiro (BRASPEN, ANVISA) quando couber. Ferramentas: PubMed e Elicit. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
+2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (verificando atualizações) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed e Elicit. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
 3. **Lista de referências** proposta, com o papel de cada uma no capítulo. ⏸
 4. **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/`; registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
 5. **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI.
