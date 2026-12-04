@@ -57,7 +57,7 @@ Divergências entre fontes são registradas na tabela de evidências e explicita
 | [*Greenberger's CURRENT Gastroenterology, Hepatology & Endoscopy*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3204) | Disabsorção, pancreatite, doença hepática | 4ª | AccessMedicine (USP) |
 | [*CURRENT Diagnosis & Treatment: Nephrology & Hypertension*](https://accessmedicine.mhmedical.com/book.aspx?bookid=2287) | Lesão renal aguda, diálise | 2ª | AccessMedicine (USP) |
 | [*Goodman & Gilman's The Pharmacological Basis of Therapeutics*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3191) | Farmacologia | 14ª | AccessMedicine (USP) |
-| [*Hazzard's Geriatric Medicine and Gerontology*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3201) | Idoso e sarcopenia | 8ª | AccessMedicine (USP) |
+| [*Hazzard's Geriatric Medicine and Gerontology*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3201) | Idoso e sarcopenia | 8ª | AccessMedicine (acesso pela USP a confirmar: o link levou à página inicial) |
 | [*Clinical Ethics (Jonsen)*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3130) | Ética, fim de vida | 9ª | AccessMedicine (USP) |
 | *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (USP) |
 | *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | PDF a obter |
