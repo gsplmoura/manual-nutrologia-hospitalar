@@ -1,6 +1,0 @@
----
-title: "Distúrbios do potássio"
-draft: true
----
-
-<!-- Rascunho: não aparece no site enquanto draft: true. Ao começar, copie a estrutura de _modelo-unidade/. -->

@@ -25,19 +25,7 @@ book:
 
 bibliography:
   - referencias-comuns.bib
-  - anatomia-fisiologia/referencias.bib
-  - avaliacao/referencias.bib
-  - problemas/referencias.bib
-  - micronutrientes/referencias.bib
-  - hidroeletroliticos/referencias.bib
-  - oral/referencias.bib
-  - enteral/referencias.bib
-  - parenteral/referencias.bib
   - realimentacao/referencias.bib
-  - disabsorcao-falencia/referencias.bib
-  - situacoes-especificas/referencias.bib
-  - organizacao-cuidado/referencias.bib
-  - calculadoras/referencias.bib
 csl: vancouver.csl
 license: "CC BY-NC-ND"
 

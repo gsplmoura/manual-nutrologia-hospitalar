@@ -4,6 +4,8 @@ Código-fonte do manual, escrito em [Quarto](https://quarto.org). Licença do co
 
 ## Organização
 
+- A estrutura planejada do manual (partes, capítulos, calculadoras, ordem de trabalho) está em `_sumario-planejamento.md`. É a fonte oficial: para mudar a estrutura, edite esse arquivo.
+- Arquivos de capítulo só são criados quando a escrita começa; a pasta de uma unidade nasce (a partir de `_modelo-unidade/`) com o primeiro capítulo dela.
 - Cada parte do manual é uma pasta (unidade) com seus capítulos (`.qmd`), `referencias.bib`, `imagens/` e uma pasta `_privado/`.
 - `_privado/` (em qualquer nível) nunca vai para o GitHub: PDFs de referências, notas de estudo e vídeos.
 - `_modelo-unidade/` é o molde para criar unidades e capítulos novos (veja o `LEIA-ME.md` dentro dela).
@@ -12,13 +14,15 @@ Código-fonte do manual, escrito em [Quarto](https://quarto.org). Licença do co
 
 ## Publicação
 
-O site só inclui o que está listado em `_quarto.yml` (sumário publicado). O sumário completo, com os rascunhos, fica em `_quarto-rascunho.yml`.
+O site só inclui o que está listado em `_quarto.yml` (sumário publicado). Os capítulos em escrita ficam listados em `_quarto-rascunho.yml`.
 
 Para liberar um capítulo:
 
 1. Remova `draft: true` do cabeçalho do capítulo.
 2. Inclua o capítulo (e a parte, se for o primeiro dela) em `_quarto.yml`.
-3. Registre a mudança em `novidades.qmd`.
+3. Registre a mudança em `novidades.qmd` e atualize o andamento em `_sumario-planejamento.md`.
+
+Depois de publicado, **o nome do arquivo de um capítulo não muda**: ele é o endereço da página, linkado nos vídeos e em favoritos. O título exibido pode mudar à vontade.
 
 ## Gerar localmente
 
@@ -36,7 +40,7 @@ Para liberar um capítulo:
 3. Rode um dos comandos:
 
    ```
-   quarto preview --profile rascunho   # sumário completo, com rascunhos
+   quarto preview --profile rascunho   # inclui os capítulos em escrita
    quarto preview                      # só o que está publicado
    ```
 
