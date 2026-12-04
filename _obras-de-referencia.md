@@ -5,6 +5,7 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 ## Como usar
 
 - **Acesso online institucional** (AccessMedicine e ScienceDirect pela USP): a obra é consultada no navegador, com o login do autor, e não precisa de PDF. Todas estão na lista de [favoritos do AccessMedicine](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites).
+- **ScienceDirect (Elsevier):** o site bloqueia o navegador do Claude (erro 403) e reserva os direitos de uso em IA. Livros acessados por lá são de **consulta direta do autor**; Claude não tenta abri-los nem contornar o bloqueio.
 - **Sem acesso online:** PDF em `_privado/referencias-pdf/obras-de-referencia/`, nomeado como `Autor-ano-titulo-curto.pdf` (ex.: `Harrison-2025-Medicina-Interna.pdf`).
 - **Citação:** por capítulo (autores do capítulo, título, editores da obra, edição, ano), com a entrada em `referencias-comuns.bib` e a edição conferida.
 - Antes de citar, conferir se saiu edição mais nova.
