@@ -1,0 +1,46 @@
+---
+title: "Título do capítulo"
+draft: true
+date-modified: last-modified
+---
+
+<!--
+Estrutura padrão dos capítulos temáticos. Mantenha a ordem das seções para que o manual seja homogêneo.
+Citações: [@chave] ou [@chave1; @chave2], com a chave no .bib da unidade ou em referencias-comuns.bib.
+Vídeo: {{< video https://www.youtube.com/watch?v=XXXX >}}
+Remissão a outro capítulo: [Nome do capítulo](../pasta/arquivo.qmd)
+-->
+
+## Objetivos de aprendizagem
+
+## Pontos-chave
+
+::: {.callout-tip}
+## Pontos-chave
+- 
+:::
+
+## Definições
+
+## Fisiopatologia essencial
+
+## Avaliação e diagnóstico
+
+## Conduta prática passo a passo
+
+## Doses, metas e monitorização
+
+## Situações especiais
+
+## Divergências entre diretrizes e força das recomendações
+
+## Armadilhas comuns
+
+::: {.callout-warning}
+## Armadilha comum
+:::
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::

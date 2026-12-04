@@ -1,0 +1,6 @@
+---
+title: "Situações clínicas específicas"
+draft: true
+---
+
+<!-- Abertura da parte: o que ela cobre e como se conecta às outras. -->

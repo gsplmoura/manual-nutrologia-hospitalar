@@ -1,0 +1,6 @@
+# Novidades {.unnumbered}
+
+Registro do que entrou ou mudou em cada versão, do mais recente para o mais antigo.
+
+| Data | Versão | O que mudou |
+|------|--------|-------------|

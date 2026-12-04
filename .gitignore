@@ -1,0 +1,9 @@
+_privado/
+_book/
+.quarto/
+.Rproj.user/
+.DS_Store
+*.mp4
+*.mov
+*.mkv
+/.luarc.json

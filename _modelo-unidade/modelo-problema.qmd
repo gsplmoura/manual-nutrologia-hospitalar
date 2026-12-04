@@ -1,0 +1,33 @@
+---
+title: "Problema (ex.: Diarreia)"
+draft: true
+date-modified: last-modified
+---
+
+<!-- Capítulo curto da parte "Abordagem por problemas". O conteúdo completo fica nos capítulos temáticos; aqui, só o raciocínio e os links. -->
+
+## Quando a nutrologia é chamada
+
+## O que perguntar e examinar
+
+## O que pedir
+
+## Fluxograma
+
+```{mermaid}
+flowchart TD
+  A[Queixa] --> B{Pergunta-chave}
+  B -->|Sim| C[Conduta]
+  B -->|Não| D[Outra conduta]
+```
+
+## Conduta inicial
+
+## Para aprofundar
+
+- [Capítulo relacionado](../pasta/arquivo.qmd)
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::

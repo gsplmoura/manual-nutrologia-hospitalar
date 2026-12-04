@@ -1,0 +1,12 @@
+# Prefácio {.unnumbered}
+
+Este manual reúne, de forma prática e baseada em evidência, os temas centrais da nutrologia hospitalar. Foi escrito para residentes de nutrologia e de clínica médica, especialmente os que trabalham em hospitais sem equipe multidisciplinar de terapia nutricional (EMTN) ou sem nutrólogos.
+
+O manual é publicado aos poucos: cada capítulo entra no ar depois de revisado. Alguns capítulos têm uma aula em vídeo associada e calculadoras interativas.
+
+::: {.callout-note}
+## Sobre a elaboração
+O texto é redigido com auxílio de inteligência artificial e revisado integralmente pelo autor, que responde pelo conteúdo.
+:::
+
+<!-- TODO: completar o prefácio (autor, formação, motivação). -->

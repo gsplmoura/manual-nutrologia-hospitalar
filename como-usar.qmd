@@ -1,0 +1,6 @@
+# Como usar este manual {.unnumbered}
+
+- **Por problema:** a parte *Abordagem por problemas* parte da queixa ou do achado que motivou a interconsulta e aponta para os capítulos com o conteúdo completo.
+- **Por tema:** as demais partes tratam cada assunto em profundidade.
+- **Calculadoras:** fórmulas e escores de uso frequente, com a referência e as limitações de cada um.
+- **Vídeos:** quando existe aula sobre o tema, o vídeo aparece no capítulo.

@@ -1,0 +1,51 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: pt
+book:
+  title: "Manual Prático de Nutrologia Hospitalar"
+  author: "Gustavo"  # TODO: nome completo do autor
+  date: today
+  date-format: "D [de] MMMM [de] YYYY"
+  repo-url: https://github.com/gsplmoura/manual-nutrologia-hospitalar
+  repo-actions: [issue]
+  search: true
+  page-footer:
+    center: "Manual Prático de Nutrologia Hospitalar · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Conteúdo educacional: não substitui avaliação individual nem protocolos institucionais."
+  # Sumário PUBLICADO: só entra aqui o que já foi revisado e liberado.
+  # O sumário completo (com rascunhos) está em _quarto-rascunho.yml.
+  chapters:
+    - index.qmd
+    - como-usar.qmd
+    - licenca-aviso.qmd
+    - novidades.qmd
+  appendices:
+    - referencias.qmd
+
+bibliography:
+  - referencias-comuns.bib
+  - anatomia-fisiologia/referencias.bib
+  - avaliacao/referencias.bib
+  - problemas/referencias.bib
+  - micronutrientes/referencias.bib
+  - hidroeletroliticos/referencias.bib
+  - oral/referencias.bib
+  - enteral/referencias.bib
+  - parenteral/referencias.bib
+  - realimentacao/referencias.bib
+  - disabsorcao-falencia/referencias.bib
+  - situacoes-especificas/referencias.bib
+  - organizacao-cuidado/referencias.bib
+  - calculadoras/referencias.bib
+csl: vancouver.csl
+license: "CC BY-NC-ND"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    citations-hover: true
+    footnotes-hover: true
+    reference-location: margin
