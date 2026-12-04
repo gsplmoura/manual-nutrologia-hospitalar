@@ -22,7 +22,24 @@ Para liberar um capítulo:
 
 ## Gerar localmente
 
-```
-quarto preview                      # só o que está publicado
-quarto preview --profile rascunho   # sumário completo, com rascunhos
-```
+`quarto preview` é um comando de Terminal: gera o livro e abre no navegador. Enquanto o Terminal estiver aberto, cada alteração salva num `.qmd` atualiza a página sozinha. Para encerrar, **Ctrl + C** no Terminal.
+
+### Pelo Terminal do Mac
+
+1. Abra o **Terminal** (Cmd + Espaço, digite "Terminal").
+2. Entre na pasta do manual. O jeito mais fácil: digite `cd ` (com espaço no final), arraste a pasta do manual do Finder para dentro da janela do Terminal e aperte Enter. Ou digite:
+
+   ```
+   cd ~/Library/CloudStorage/OneDrive-Personal/"& Verdade e ciência"/"3. Ciências clínicas"/"Manual Prático de Nutrologia Hospitalar"
+   ```
+
+3. Rode um dos comandos:
+
+   ```
+   quarto preview --profile rascunho   # sumário completo, com rascunhos
+   quarto preview                      # só o que está publicado
+   ```
+
+### Pelo RStudio
+
+Abra `manual-nutrologia-hospitalar.Rproj`, vá na aba **Terminal** (já abre dentro da pasta do projeto) e rode o mesmo comando do passo 3.
