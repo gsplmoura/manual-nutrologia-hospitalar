@@ -1,11 +1,12 @@
 # Manual Prático de Nutrologia Hospitalar — Sumário em planejamento
 
-Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
+Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 71 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
 
 ## Regras
 
 -   **★** marca as unidades da primeira leva (enteral, parenteral, realimentação, disabsorção e falência intestinal).
 -   **(calc)** marca capítulos que terão calculadora associada.
+-   Em cada item, o texto antes dos dois-pontos é o **título curto** (o que aparece na barra lateral, até cerca de 40 caracteres); o que vem depois é a descrição, que vira o subtítulo ou o conteúdo do capítulo.
 -   Os capítulos não são numerados aqui: o Quarto numera sozinho ao gerar o livro, e as remissões citam o capítulo pelo nome. Capítulos podem ser movidos, fundidos ou divididos à vontade.
 -   **Arquivos só nascem quando a escrita começa.** A pasta de uma unidade é criada (a partir de `_modelo-unidade/`) quando o primeiro capítulo dela começa a ser escrito.
 -   **Cada assunto tem uma única casa.** Quando um tema aparece em mais de um lugar, um capítulo tem o conteúdo completo e os outros apontam para ele.
@@ -32,14 +33,15 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capít
 
 -   Anatomia funcional do trato gastrointestinal: segmentos e o que cada um absorve; deficiências esperadas após cada ressecção
 -   Secreções e fluxos diários: volume e composição eletrolítica por segmento; plausibilidade de débitos de fístulas, ostomias e sondas; escolha da reposição
--   Digestão e absorção de macronutrientes e circulação êntero-hepática: esteatorreia, diarreia por sais biliares
+-   Digestão e absorção: macronutrientes e circulação êntero-hepática; esteatorreia, diarreia por sais biliares
 -   Motilidade e esvaziamento gástrico: tolerância à dieta, via pós-pilórica, íleo pós-operatório
 -   Adaptação intestinal e efeitos do jejum
 
 ### Parte II — Avaliação nutricional e necessidades
 
 -   Triagem nutricional no hospital (calc)
--   Avaliação nutricional e diagnóstico de desnutrição (GLIM) (calc)
+-   Diagnóstico de desnutrição: avaliação nutricional e critérios GLIM (calc)
+-   Marcadores laboratoriais: albumina, pré-albumina e outros exames como marcadores do estado nutricional, e por que eles enganam
 -   Exame físico com foco nutricional: inspeção geral; massa muscular e gordura; edema e ascite; sinais de deficiência de micronutrientes (pele, cabelo, unhas, boca, neurológico); abdome; estomas, fístulas e dispositivos (sondas, gastrostomias)
 -   Composição corporal e avaliação funcional: antropometria, bioimpedância, dinamometria, ultrassom muscular (calc)
 -   Necessidades de energia e proteína: calorimetria indireta e equações (calc)
@@ -49,14 +51,14 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capít
 Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulos curtos (fluxograma, o que perguntar e examinar, o que pedir), com links para os capítulos onde está o conteúdo completo.
 
 -   Ingestão oral insuficiente e inapetência
--   Perda de peso involuntária no paciente internado
+-   Perda de peso involuntária: no paciente internado
 -   Náuseas e vômitos
 -   Disfagia
 -   Distensão abdominal
 -   Diarreia
 -   Constipação
 -   Ostomia de alto débito: estimativa de perdas e reposição
--   Albumina, pré-albumina e outros exames mal interpretados como marcadores nutricionais
+-   Hipoalbuminemia: etiologias e investigação (o uso da albumina como marcador nutricional fica em *Marcadores laboratoriais*, na Parte II)
 -   Hipertrigliceridemia no paciente internado: propofol, emulsões lipídicas, risco de pancreatite
 
 ### Parte IV — Micronutrientes e suas deficiências
@@ -70,15 +72,15 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 -   Ferro no paciente internado
 -   Grupos de risco: pós-bariátrica, alcoolismo, falência intestinal, nutrição parenteral prolongada, terapia renal substitutiva
 
-### Parte V — Distúrbios hidroeletrolíticos e ácido-básicos
+### Parte V — Eletrólitos e ácido-base
 
--   Avaliação da volemia e fluidoterapia de manutenção
+-   Volemia e fluidos de manutenção: avaliação da volemia e fluidoterapia de manutenção
 -   Distúrbios do sódio: hiponatremia e hipernatremia (calc)
 -   Distúrbios do potássio
 -   Fósforo, magnésio e cálcio, incluindo quando pensar em realimentação (calc)
 -   Abordagem sistemática da gasometria: ânion gap, delta-delta, compensações (calc)
 -   Acidoses metabólicas, incluindo as associadas à terapia nutricional e às perdas intestinais
--   Alcalose metabólica e distúrbios respiratórios
+-   Alcaloses e distúrbios respiratórios: alcalose metabólica e distúrbios respiratórios
 
 ### Parte VI — Terapia nutricional oral
 
@@ -87,7 +89,7 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Parte VII — Nutrição enteral ★
 
--   Indicações, contraindicações e momento de início
+-   Indicações e início: indicações, contraindicações e momento de início
 -   Vias de acesso: sondas, gastrostomia, jejunostomia
 -   Escolha da fórmula
 -   Prescrição e progressão (calc)
@@ -96,7 +98,7 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Parte VIII — Nutrição parenteral ★
 
--   Indicações e momento de início
+-   Indicações e início: indicações e momento de início
 -   Acessos venosos: periférico, central, PICC
 -   Componentes e prescrição: bolsas prontas × manipuladas (calc)
 -   Monitorização
@@ -128,13 +130,13 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 -   Gestante hospitalizada: hiperêmese gravídica e terapia nutricional na gestação (calc)
 -   Idoso e sarcopenia
 -   Obesidade no hospital e pós-bariátrica (calc)
--   Oncologia, cuidados paliativos e fim de vida
+-   Oncologia e cuidados paliativos: inclui fim de vida
 
 ### Parte XII — Organização do cuidado
 
 -   A EMTN e a interconsulta de nutrologia
--   Transição para terapia nutricional domiciliar
--   Aspectos éticos e legais da terapia nutricional
+-   Terapia nutricional domiciliar: transição do hospital para casa
+-   Ética e legislação: aspectos éticos e legais da terapia nutricional
 
 ## Calculadoras
 
@@ -145,7 +147,7 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 -   **Proteína** (Necessidades de energia e proteína): meta por situação clínica; balanço nitrogenado
 -   **Gestação** (Gestante hospitalizada): gasto energético na gestação por trimestre; ganho de peso recomendado conforme o IMC pré-gestacional
 -   **Grande queimado** (Grande queimado): superfície corporal queimada (regra dos nove, Lund-Browder); gasto energético por Curreri, Toronto e Ireton-Jones; reposição volêmica inicial (Parkland/Brooke modificada), a decidir se entra
--   **Escores** (Triagem; Avaliação nutricional; Quem está em risco de realimentação; Paciente crítico): NRS-2002; MUST; NUTRIC; assistente de diagnóstico GLIM; risco de realimentação (critérios NICE e ASPEN)
+-   **Escores** (Triagem; Diagnóstico de desnutrição; Quem está em risco; Paciente crítico): NRS-2002; MUST; NUTRIC; assistente de diagnóstico GLIM; risco de realimentação (critérios NICE e ASPEN)
 -   **Hidroeletrolíticos e ácido-básicos** (Parte V): ânion gap corrigido pela albumina; delta-delta; compensações esperadas (fórmula de Winter); osmolalidade calculada e gap osmolar; déficit de água livre; sódio corrigido na hiperglicemia; variação de sódio por litro infundido (Adrogué-Madias); cálcio corrigido pela albumina; FENa e fração de excreção de ureia
 -   **Nutrição parenteral** (Componentes e prescrição): composição da bolsa (kcal e macronutrientes); taxa de infusão de glicose (mg/kg/min); osmolaridade; relação kcal não proteicas por grama de nitrogênio
 -   **Nutrição enteral** (Prescrição e progressão): vazão para atingir a meta; kcal e proteína entregues; esquema de progressão
@@ -166,4 +168,4 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 5.  **Parte X — Disabsorção e falência intestinal**, que se apoia nas Partes I, V, VII e VIII.
 6.  Demais partes, na ordem que fizer sentido para a residência.
 
-Em aberto: a Parte I (sobretudo Secreções e fluxos diários) e a Parte V (hidroeletrolíticos e ácido-básicos) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.
+Em aberto: a Parte I (sobretudo Secreções e fluxos diários) e a Parte V (eletrólitos e ácido-base) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.

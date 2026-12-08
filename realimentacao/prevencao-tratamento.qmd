@@ -1,5 +1,6 @@
 ---
-title: "Prevenção e tratamento da síndrome de realimentação"
+title: "Prevenção e tratamento"
+subtitle: "Como prevenir e tratar a síndrome de realimentação"
 draft: true
 ---
 
