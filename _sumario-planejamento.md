@@ -109,6 +109,8 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Parte X — Disabsorção e falência intestinal ★
 
+-   Testes funcionais e de absorção: gordura fecal, elastase fecal, testes respiratórios (H2/CH4), diarreia por sais biliares, citrulina, alfa-1 antitripsina fecal, D-xilose
+-   Imagem e trânsito intestinal: trânsito intestinal contrastado, enterografia por TC/RM, fistulografia, esvaziamento gástrico, trânsito colônico, cápsula endoscópica. Os capítulos de náuseas, distensão e constipação (Parte III) apontam para cá
 -   Síndromes disabsortivas: insuficiência pancreática exócrina, supercrescimento bacteriano, doença celíaca e outras
 -   Falência intestinal: conceitos e classificação
 -   Falência intestinal aguda

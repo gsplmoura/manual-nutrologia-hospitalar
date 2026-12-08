@@ -7,7 +7,8 @@ Antes de qualquer trabalho, leia, nesta ordem:
 1. `_pipeline.md` — como trabalhamos: etapas, pontos de parada (aprovações do autor), regras, ferramentas e skills.
 2. `_sumario-planejamento.md` — estrutura do manual e **andamento** (o que está em curso e qual é o próximo passo). É a fonte oficial da estrutura.
 3. `_obras-de-referencia.md` — livros-texto de base, formas de acesso e prioridades de aquisição.
-4. `README.md` — funcionamento técnico (Quarto, rascunhos, publicação).
+4. `_ideias.md` — caixa de entrada de ideias para o manual, a triar.
+5. `README.md` — funcionamento técnico (Quarto, rascunhos, publicação).
 
 Regras que valem sempre:
 
