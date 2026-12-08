@@ -4,6 +4,15 @@ draft: true
 date-modified: last-modified
 ---
 
+<!--
+Remissões: sempre pelo nome, nunca por número.
+- Seção citável: dê um identificador fixo, único no livro, no padrão {#sec-<unidade>-<assunto>}.
+  Ex.: ## Critérios de risco {#sec-realimentacao-criterios}
+- Para citar uma seção: @sec-realimentacao-criterios (o Quarto escreve o nome da seção como link).
+- Para citar um capítulo: [Prevenção e tratamento](../realimentacao/prevencao-tratamento.qmd)
+- Depois de publicado, o identificador não muda, mesmo que o título mude.
+-->
+
 <!-- Capítulo curto da parte "Abordagem por problemas". O conteúdo completo fica nos capítulos temáticos; aqui, só o raciocínio e os links. -->
 
 ## Quando a nutrologia é chamada

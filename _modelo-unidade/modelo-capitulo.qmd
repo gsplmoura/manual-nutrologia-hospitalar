@@ -5,6 +5,15 @@ date-modified: last-modified
 ---
 
 <!--
+Remissões: sempre pelo nome, nunca por número.
+- Seção citável: dê um identificador fixo, único no livro, no padrão {#sec-<unidade>-<assunto>}.
+  Ex.: ## Critérios de risco {#sec-realimentacao-criterios}
+- Para citar uma seção: @sec-realimentacao-criterios (o Quarto escreve o nome da seção como link).
+- Para citar um capítulo: [Prevenção e tratamento](../realimentacao/prevencao-tratamento.qmd)
+- Depois de publicado, o identificador não muda, mesmo que o título mude.
+-->
+
+<!--
 Estrutura padrão dos capítulos temáticos. Mantenha a ordem das seções para que o manual seja homogêneo.
 Citações: [@chave] ou [@chave1; @chave2], com a chave no .bib da unidade ou em referencias-comuns.bib.
 Vídeo: {{< video https://www.youtube.com/watch?v=XXXX >}}
