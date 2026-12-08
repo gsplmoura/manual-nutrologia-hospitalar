@@ -32,7 +32,7 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 | [*Goodman & Gilman's The Pharmacological Basis of Therapeutics*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3191) | Farmacologia | 14ª | AccessMedicine (USP) |
 | [*Hazzard's Geriatric Medicine and Gerontology*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3201) | Idoso e sarcopenia | 8ª | AccessMedicine (acesso pela USP a confirmar: o link levou à página inicial) |
 | [*Clinical Ethics (Jonsen)*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3130) | Ética, fim de vida | 9ª | AccessMedicine (USP) |
-| *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (USP) |
+| *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (acesso pela USP a confirmar) |
 | [*Encyclopedia of Human Nutrition* (Caballero)](https://www.sciencedirect.com/referencework/9780323908160/encyclopedia-of-human-nutrition) | Micronutrientes, metabolismo (Parte IV); consulta pontual, não para condutas | 4ª (2023) | ScienceDirect (USP) |
 | *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | **Prioridade alta**: comprar (loja da ASPEN). A 3ª ed., 2017, está na pasta e serve para fundamentos |
 | *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook | 3ª | **Prioridade alta**: comprar (loja da ASPEN; há pacote com os outros manuais) ou verificar no catálogo da USP |

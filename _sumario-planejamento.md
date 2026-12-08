@@ -14,7 +14,10 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 68 capít
 ## Andamento
 
 -   **Em escrita:** Parte IX — Síndrome de realimentação (piloto), pasta `realimentacao/`.
--   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades).
+    -   Feito: levantamento preliminar de referências em `realimentacao/_privado/estudo/referencias-preliminares.md`.
+    -   **Próximo passo:** etapa 2.1 do pipeline — listar as perguntas clínicas dos dois capítulos para aprovação do autor; depois, busca completa e lista final de referências (2.2–2.3).
+-   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades). O site ainda não está no ar: o repositório ainda não foi enviado ao GitHub (o autor faz o primeiro envio pelo GitHub Desktop), e o GitHub Pages só será ativado depois do piloto.
+-   **Pendências do autor:** enviar o repositório ao GitHub; obter ASPEN Core Curriculum 4ª ed. e ASPEN Parenteral Nutrition Handbook 3ª ed. (ver `_obras-de-referencia.md`); parágrafo de motivação no prefácio.
 
 ## Abertura
 
