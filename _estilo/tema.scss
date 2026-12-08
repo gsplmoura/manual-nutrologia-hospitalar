@@ -1,0 +1,121 @@
+/*-- scss:defaults --*/
+// Identidade visual "acadêmica clássica" — tema claro do manual.
+// Cores e fontes documentadas em _estilo/identidade-visual.md. Mude aqui e no guia ao mesmo tempo.
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap');
+
+// Paleta
+$marinho:        #1E3A5F;
+$marinho-claro:  #E8EEF5;
+$bordo:          #8C2F39;
+$bordo-claro:    #F7ECEC;
+$papel:          #FCFBF8;
+$tinta:          #2B2B2B;
+$cinza:          #5F6B7A;
+$linha:          #E5DFD3;
+$ambar:          #B7791F;
+$vermelho:       #B42318;
+$ardosia:        #5A5A8C;
+
+// Base
+$body-bg:        $papel;
+$body-color:     $tinta;
+$primary:        $marinho;
+$secondary:      $cinza;
+$link-color:     $marinho;
+$link-decoration: underline;
+$border-color:   $linha;
+
+// Tipografia
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family:   "Literata", Georgia, "Times New Roman", serif;
+$headings-color:         $marinho;
+$headings-font-weight:   600;
+$font-size-root:         17px;
+$line-height-base:       1.65;
+
+// Barra superior e lateral
+$navbar-bg:        $marinho;
+$navbar-fg:        #FFFFFF;
+$sidebar-bg:       $papel;
+$sidebar-fg:       $tinta;
+$footer-bg:        $papel;
+
+// Caixas (callouts) — ver convenção no guia
+$callout-color-tip:       $bordo;    // Ponto-chave
+$callout-color-note:      $marinho;  // Na prática (doses, prescrição)
+$callout-color-warning:   $ambar;    // Armadilha
+$callout-color-important: $vermelho; // Atenção (segurança do paciente)
+$callout-color-caution:   $ardosia;  // Divergência entre diretrizes
+
+// Código
+$code-color:       $bordo;
+
+// Fluxogramas (mermaid)
+$mermaid-font-family:  "Inter", sans-serif;
+$mermaid-bg-color:     $papel;
+$mermaid-fg-color:     $tinta;
+$mermaid-node-fg-color: $tinta;
+$mermaid-edge-color:   $cinza;
+$mermaid-node-bg-color: $marinho-claro;
+$mermaid-label-bg-color: $papel;
+$mermaid-label-fg-color: $marinho;
+
+/*-- scss:rules --*/
+
+h1.title, .quarto-title .title {
+  font-family: $headings-font-family;
+  color: $marinho;
+}
+
+.quarto-title .subtitle {
+  font-family: $headings-font-family;
+  font-style: italic;
+  color: $cinza;
+}
+
+// Título do livro na barra lateral
+.sidebar-title {
+  font-family: $headings-font-family;
+  color: $marinho;
+}
+
+h2 {
+  border-bottom: 1px solid $linha;
+  padding-bottom: 0.25rem;
+  margin-top: 2.25rem;
+}
+
+h3, h4 { margin-top: 1.75rem; }
+
+// Títulos das partes na barra lateral
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-weight: 600;
+  color: $marinho;
+}
+
+// Tabelas: cabeçalho discreto, linhas finas
+.table > thead {
+  border-bottom: 2px solid $marinho;
+}
+.table > thead th {
+  font-weight: 600;
+  color: $marinho;
+}
+
+// Destaque de citações em bloco
+blockquote {
+  border-left: 3px solid $bordo;
+  color: $cinza;
+  font-family: $headings-font-family;
+  font-style: italic;
+}
+
+// Seleção de texto
+::selection { background: $bordo-claro; }
+
+// Rótulos das setas nos fluxogramas: fundo igual ao da página
+.mermaid-js .edgeLabel, .mermaid-js .labelBkg, .mermaid-js .edgeLabel p {
+  background-color: $papel !important;
+}
+.mermaid-js .edgeLabel rect { fill: $papel !important; }

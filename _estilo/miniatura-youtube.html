@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Miniatura do YouTube — Manual Prático de Nutrologia Hospitalar</title>
+<!--
+Modelo de miniatura (thumbnail) do YouTube, 1280 × 720 px.
+Uso: abra este arquivo no navegador, clique nos textos para editá-los e use "Baixar PNG".
+Também aceita os textos pelo endereço, por exemplo:
+  miniatura-youtube.html?tema=Síndrome%20de%20realimentação&titulo=Quem%20está%20em%20risco?&serie=Aula%201%20de%203
+Cores e fontes: _estilo/identidade-visual.md. Precisa de internet para carregar as fontes.
+-->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:opsz,wght@7..72,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --marinho: #1E3A5F;
+    --bordo-claro: #C9505E;
+    --rosa: #E9C9CD;
+    --azul-gelo: #C9D6E6;
+  }
+  body { margin: 0; background: #ddd; font-family: Inter, sans-serif; }
+  .barra { padding: 12px 16px; display: flex; gap: 12px; align-items: center; font-size: 14px; color: #333; }
+  .barra button { font: inherit; padding: 6px 14px; border: 1px solid #888; border-radius: 6px; background: #fff; cursor: pointer; }
+  .palco { padding: 0 16px 16px; }
+  .escala { transform-origin: top left; }
+  #miniatura {
+    width: 1280px; height: 720px; box-sizing: border-box;
+    background: var(--marinho); color: #fff; position: relative; overflow: hidden;
+    padding: 72px 96px 64px 120px;
+    display: flex; flex-direction: column;
+  }
+  #miniatura .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 28px; background: var(--bordo-claro); }
+  #miniatura .tema { font-size: 38px; font-weight: 500; color: var(--rosa); margin: 0; }
+  #miniatura .titulo {
+    font-family: Literata, Georgia, serif; font-weight: 600; font-size: 104px; line-height: 1.08;
+    margin: 40px 0 0; max-width: 1000px;
+  }
+  #miniatura .traco { width: 140px; height: 10px; background: var(--bordo-claro); border-radius: 5px; margin-top: 44px; }
+  #miniatura .rodape { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; }
+  #miniatura .serie { font-size: 34px; font-weight: 600; color: var(--azul-gelo); }
+  #miniatura .marca { font-family: Literata, Georgia, serif; font-size: 26px; color: var(--azul-gelo); text-align: right; line-height: 1.3; }
+  [contenteditable]:focus { outline: 3px dashed rgba(255,255,255,0.5); outline-offset: 6px; }
+</style>
+</head>
+<body>
+<div class="barra">
+  <span>Clique nos textos para editar.</span>
+  <button id="baixar">Baixar PNG (1280 × 720)</button>
+  <span id="aviso"></span>
+</div>
+<div class="palco"><div class="escala" id="escala">
+  <div id="miniatura">
+    <div class="faixa"></div>
+    <p class="tema" id="tema" contenteditable="true">Síndrome de realimentação</p>
+    <h1 class="titulo" id="titulo" contenteditable="true">Quem está em risco?</h1>
+    <div class="traco"></div>
+    <div class="rodape">
+      <span class="serie" id="serie" contenteditable="true">Aula 1 de 3</span>
+      <span class="marca">Manual Prático de<br>Nutrologia Hospitalar</span>
+    </div>
+  </div>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script>
+  const params = new URLSearchParams(location.search);
+  for (const campo of ['tema', 'titulo', 'serie']) {
+    if (params.has(campo)) document.getElementById(campo).textContent = params.get(campo);
+  }
+
+  function ajustarEscala() {
+    const largura = Math.min(1, (window.innerWidth - 32) / 1280);
+    const escala = document.getElementById('escala');
+    escala.style.transform = 'scale(' + largura + ')';
+    escala.parentElement.style.height = (720 * largura) + 'px';
+  }
+  window.addEventListener('resize', ajustarEscala);
+  ajustarEscala();
+
+  function nomeDoArquivo() {
+    const base = (document.getElementById('tema').textContent + ' ' + document.getElementById('titulo').textContent)
+      .normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return 'miniatura-' + base + '.png';
+  }
+
+  document.getElementById('baixar').addEventListener('click', async () => {
+    const aviso = document.getElementById('aviso');
+    aviso.textContent = 'Gerando…';
+    try {
+      await document.fonts.ready;
+      const no = document.getElementById('miniatura');
+      const url = await htmlToImage.toPng(no, { width: 1280, height: 720, pixelRatio: 1, style: { transform: 'none' } });
+      const a = document.createElement('a');
+      a.href = url; a.download = nomeDoArquivo(); a.click();
+      aviso.textContent = 'Pronto: ' + a.download;
+    } catch (e) {
+      aviso.textContent = 'Não foi possível gerar o PNG. Tire uma captura da área azul.';
+    }
+  });
+</script>
+</body>
+</html>

@@ -13,7 +13,11 @@ Remissões: sempre pelo nome, nunca por número.
 - Depois de publicado, o identificador não muda, mesmo que o título mude.
 -->
 
-<!-- Capítulo curto da parte "Abordagem por problemas". O conteúdo completo fica nos capítulos temáticos; aqui, só o raciocínio e os links. -->
+<!-- Capítulo curto da parte "Abordagem por problemas". O conteúdo completo fica nos capítulos temáticos; aqui, só o raciocínio e os links.
+Caixas (o título sai sozinho; ver _estilo/identidade-visual.md):
+  .callout-tip = Ponto-chave · .callout-note = Na prática · .callout-warning = Armadilha
+  .callout-important = Atenção · .callout-caution = Divergência entre diretrizes
+Fluxogramas: as cores vêm do tema; não defina cores no mermaid. -->
 
 ## Quando a nutrologia é chamada
 
@@ -31,6 +35,10 @@ flowchart TD
 ```
 
 ## Conduta inicial
+
+::: {.callout-important}
+Sinais de alarme que exigem ação imediata.
+:::
 
 ## Para aprofundar
 

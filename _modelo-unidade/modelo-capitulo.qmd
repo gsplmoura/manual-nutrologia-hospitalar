@@ -18,6 +18,9 @@ Estrutura padrão dos capítulos temáticos. Mantenha a ordem das seções para 
 Citações: [@chave] ou [@chave1; @chave2], com a chave no .bib da unidade ou em referencias-comuns.bib.
 Vídeo: {{< video https://www.youtube.com/watch?v=XXXX >}}
 Remissão a outro capítulo: [Nome do capítulo](../pasta/arquivo.qmd)
+Caixas (o título sai sozinho; ver _estilo/identidade-visual.md):
+  .callout-tip = Ponto-chave · .callout-note = Na prática · .callout-warning = Armadilha
+  .callout-important = Atenção · .callout-caution = Divergência entre diretrizes
 -->
 
 ## Objetivos de aprendizagem
@@ -25,7 +28,6 @@ Remissão a outro capítulo: [Nome do capítulo](../pasta/arquivo.qmd)
 ## Pontos-chave
 
 ::: {.callout-tip}
-## Pontos-chave
 - 
 :::
 
@@ -39,14 +41,22 @@ Remissão a outro capítulo: [Nome do capítulo](../pasta/arquivo.qmd)
 
 ## Doses, metas e monitorização
 
+::: {.callout-note}
+Esquema pronto para a prescrição.
+:::
+
 ## Situações especiais
 
 ## Divergências entre diretrizes e força das recomendações
 
+::: {.callout-caution}
+Em que as diretrizes discordam, qual seguimos e por quê.
+:::
+
 ## Armadilhas comuns
 
 ::: {.callout-warning}
-## Armadilha comum
+Erro comum e como evitá-lo.
 :::
 
 ## Referências {.unnumbered}

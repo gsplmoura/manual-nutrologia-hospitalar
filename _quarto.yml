@@ -3,6 +3,13 @@ project:
   output-dir: _book
 
 lang: pt
+language:
+  # Títulos das caixas (callouts): convenção em _estilo/identidade-visual.md
+  callout-tip-title: "Ponto-chave"
+  callout-note-title: "Na prática"
+  callout-warning-title: "Armadilha"
+  callout-important-title: "Atenção"
+  callout-caution-title: "Divergência entre diretrizes"
 book:
   title: "Manual Prático de Nutrologia Hospitalar"
   author: "Gustavo Santos Paiva Laender Moura"
@@ -31,7 +38,10 @@ license: "CC BY-NC-ND"
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, _estilo/tema.scss]
+      dark: [cosmo, _estilo/tema-escuro.scss]
+    respect-user-color-scheme: true
     toc: true
     number-sections: false
     citations-hover: true

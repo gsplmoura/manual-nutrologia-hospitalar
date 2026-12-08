@@ -9,6 +9,7 @@ Antes de qualquer trabalho, leia, nesta ordem:
 3. `_obras-de-referencia.md` — livros-texto de base, formas de acesso e prioridades de aquisição.
 4. `_ideias.md` — caixa de entrada de ideias para o manual, a triar.
 5. `README.md` — funcionamento técnico (Quarto, rascunhos, publicação).
+6. `_estilo/identidade-visual.md` — cores, fontes, caixas (callouts), slides e miniaturas. Todo produto visual segue este guia.
 
 Regras que valem sempre:
 

@@ -1,0 +1,65 @@
+/*-- scss:defaults --*/
+// Identidade visual "acadêmica clássica" — tema escuro (o leitor alterna no ícone do site).
+// Arquivo independente: mesmas fontes e regras do tema claro, com cores para fundo escuro.
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap');
+
+$marinho-noite:  #14202F;
+$fundo:          #13171D;
+$texto:          #E6E2D9;
+$azul-claro:     #9DBBE3;
+$rosa:           #E0959E;
+$cinza-claro:    #A3ACB8;
+$linha-escura:   #2E3642;
+
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family:   "Literata", Georgia, "Times New Roman", serif;
+$headings-font-weight:   600;
+$font-size-root:         17px;
+$line-height-base:       1.65;
+$mermaid-font-family:    "Inter", sans-serif;
+$link-decoration:        underline;
+
+$body-bg:        $fundo;
+$body-color:     $texto;
+$primary:        $azul-claro;
+$link-color:     $azul-claro;
+$headings-color: $azul-claro;
+$border-color:   $linha-escura;
+
+$navbar-bg:      $marinho-noite;
+$navbar-fg:      $texto;
+$sidebar-bg:     $fundo;
+$sidebar-fg:     $texto;
+$footer-bg:      $fundo;
+
+$callout-color-tip:       $rosa;
+$callout-color-note:      $azul-claro;
+$callout-color-warning:   #E3B15A;
+$callout-color-important: #F07A6E;
+$callout-color-caution:   #A9A9DA;
+
+$code-color:     $rosa;
+
+$mermaid-bg-color:       $fundo;
+$mermaid-fg-color:       $texto;
+$mermaid-node-fg-color:  $texto;
+$mermaid-edge-color:     $cinza-claro;
+$mermaid-node-bg-color:  #223349;
+$mermaid-label-bg-color: $fundo;
+$mermaid-label-fg-color: $texto;
+
+/*-- scss:rules --*/
+
+h1.title, .quarto-title .title { font-family: $headings-font-family; color: $azul-claro; }
+.quarto-title .subtitle { font-family: $headings-font-family; font-style: italic; color: $cinza-claro; }
+.sidebar-title { font-family: $headings-font-family; color: $texto; }
+h2 { border-bottom: 1px solid $linha-escura; padding-bottom: 0.25rem; margin-top: 2.25rem; }
+h3, h4 { margin-top: 1.75rem; }
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text { font-weight: 600; color: $azul-claro; }
+.table > thead { border-bottom: 2px solid $azul-claro; }
+.table > thead th { font-weight: 600; color: $azul-claro; }
+blockquote { border-left: 3px solid $rosa; color: $cinza-claro; font-family: $headings-font-family; font-style: italic; }
+::selection { background: #3A2329; }
+.mermaid-js .edgeLabel, .mermaid-js .labelBkg, .mermaid-js .edgeLabel p { background-color: $fundo !important; color: $texto !important; }
+.mermaid-js .edgeLabel rect { fill: $fundo !important; }

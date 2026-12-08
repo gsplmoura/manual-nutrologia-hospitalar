@@ -75,7 +75,7 @@ Remover `draft: true`, incluir o capítulo no `_quarto.yml`, registrar em `novid
 Skill prevista: `aula-slides`.
 
 1. **Proposta de vídeos** a partir do capítulo: título em forma de pergunta clínica, objetivos, seções do capítulo cobertas e duração estimada (até 25 min). ⏸
-2. **Slides** editáveis no Claude, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`. ⏸
+2. **Slides** editáveis no Claude, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`, seguindo `_estilo/identidade-visual.md`. ⏸
 
 ### 6. Gravação
 
@@ -86,7 +86,7 @@ O autor grava no OBS, apresentando os slides. Bitrate moderado: a transferência
 Skill prevista: `youtube`.
 
 1. **Pós-produção:** cortes, normalização de áudio e legendas `.srt` geradas a partir da transcrição, revisadas pelo autor (termos técnicos, doses, nomes de fármacos). Vídeo final em `.../final/`. ⏸
-2. **Textos do vídeo** em `.../youtube/`: título; descrição (resumo, público-alvo, aviso educacional, link para o capítulo do manual); capítulos com horário conferidos no vídeo final; tags; referências (Vancouver + DOI/link); links para os outros vídeos da playlist do tema. ⏸
+2. **Textos do vídeo e miniatura** em `.../youtube/`: miniatura 1280 × 720 feita com `_estilo/miniatura-youtube.html`; título; descrição (resumo, público-alvo, aviso educacional, link para o capítulo do manual); capítulos com horário conferidos no vídeo final; tags; referências (Vancouver + DOI/link); links para os outros vídeos da playlist do tema. ⏸
 3. **Publicação** pelo YouTube Studio no navegador, com o login do autor. Claude pede confirmação explícita antes de publicar cada vídeo e informa o link ao terminar. ⏸
 
 ### 8. Ligação de volta
@@ -106,6 +106,7 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 - **Uso de IA declarado** no prefácio do manual.
 - **Sem credenciais digitadas por Claude:** logins (VPN USP, YouTube, GitHub) e CAPTCHAs ficam com o autor. Nenhuma fonte ilegal de PDF.
 - **Português do Brasil**, linguagem prática, voltada à beira do leito.
+- **Identidade visual única:** site, calculadoras, slides e miniaturas seguem `_estilo/identidade-visual.md`. Caixas com significado fixo (Ponto-chave, Na prática, Armadilha, Atenção, Divergência entre diretrizes).
 
 ## Ferramentas
 
@@ -135,6 +136,6 @@ Cada skill só é criada depois de a etapa ter sido feita ao menos uma vez na pr
 ## Pendências
 
 - Ativar o GitHub Pages quando o piloto estiver aprovado.
-- Nome do canal, identidade visual (cores, fontes, vinheta) e modelo de thumbnail.
+- Nome do canal, vinheta dos vídeos, ícone do site e imagem de compartilhamento (identidade visual e modelo de miniatura já definidos em `_estilo/`).
 - Legendas: padrão = geradas por nós e revisadas pelo autor (a confirmar).
 - Incluir "especialista em Nutrologia" na bio do autor depois do registro do RQE.
