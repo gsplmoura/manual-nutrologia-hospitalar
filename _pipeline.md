@@ -53,10 +53,10 @@ Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`. Se a uni
 Skill: `capitulo-manual` (em desenvolvimento no piloto da síndrome de realimentação).
 
 1. **Escopo:** listar as perguntas clínicas que o capítulo precisa responder. ⏸
-2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (filtrar `_diretrizes.csv` pelo capítulo, buscar os termos no texto das diretrizes e verificar atualizações; ver a seção Diretrizes) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed e Elicit. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
+2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (filtrar `_diretrizes.csv` pelo capítulo, buscar os termos no texto das diretrizes e verificar atualizações; ver a seção Diretrizes) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed para a busca; OpenAlex para seguir as citações (quem cita as diretrizes e revisões centrais, e o que elas citam), o que pega publicações recentes que a busca por termos não achou. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
 3. **Lista de referências** proposta, com o papel de cada uma no capítulo. ⏸
 4. **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/` (diretrizes não: ficam só na pasta comum de diretrizes); registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
-5. **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI.
+5. **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI (o OpenAlex confere a lista inteira de uma vez e indica as que têm acesso aberto).
 6. **Diário de fontes e tabela de evidências** em `<unidade>/_privado/estudo/`: cada afirmação importante ligada à fonte, à página ou seção e à força da recomendação; divergências entre diretrizes registradas.
 7. **Rascunho do capítulo** em `.qmd`, no modelo padrão, com `draft: true`.
 8. **Checagem:** todo número, dose e meta conferido contra a fonte; toda referência existente e correta.
@@ -125,7 +125,8 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 | Ferramenta | Uso |
 |---|---|
 | PubMed (conector) | Busca, metadados, verificação de referências, textos do PMC |
-| Elicit (conector) | Busca semântica e apoio à extração |
+| OpenAlex (conector, gratuito) | Rede de citações, conferência em lote das referências, links de acesso aberto |
+| Elicit (conector) | Busca semântica e extração; a API exige plano pago (Pro), não usado por ora |
 | VPN USP + navegador | Textos completos de acesso institucional (login do autor) |
 | Quarto | Geração do manual (`quarto preview`) |
 | Git + GitHub Desktop | Versionamento; o autor faz o Push |
