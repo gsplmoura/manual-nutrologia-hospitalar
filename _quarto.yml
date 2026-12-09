@@ -15,9 +15,19 @@ book:
   author: "Gustavo Santos Paiva Laender Moura"
   date: today
   date-format: "D [de] MMMM [de] YYYY"
+  site-url: https://gsplmoura.github.io/manual-nutrologia-hospitalar/
   repo-url: https://github.com/gsplmoura/manual-nutrologia-hospitalar
   repo-actions: [issue]
   search: true
+  # Marca: arquivos em _estilo/marca/ (ver _estilo/identidade-visual.md)
+  favicon: _estilo/marca/favicon.png
+  image: _estilo/marca/compartilhamento.png
+  open-graph: true
+  sidebar:
+    logo:
+      light: _estilo/marca/selo.svg
+      dark: _estilo/marca/selo-claro.svg
+    logo-alt: "Selo do Manual Prático de Nutrologia Hospitalar"
   page-footer:
     center: "Manual Prático de Nutrologia Hospitalar · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Conteúdo educacional: não substitui avaliação individual nem protocolos institucionais."
   # Sumário PUBLICADO: só entra aqui o que já foi revisado e liberado.

@@ -63,3 +63,5 @@ blockquote { border-left: 3px solid $rosa; color: $cinza-claro; font-family: $he
 ::selection { background: #3A2329; }
 .mermaid-js .edgeLabel, .mermaid-js .labelBkg, .mermaid-js .edgeLabel p { background-color: $fundo !important; color: $texto !important; }
 .mermaid-js .edgeLabel rect { fill: $fundo !important; }
+.sidebar-logo { max-height: 64px; width: auto; }
+.sidebar-title { font-size: 1.05rem; line-height: 1.3; }

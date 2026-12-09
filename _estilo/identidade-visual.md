@@ -11,6 +11,23 @@ Para mudar uma cor ou fonte, altere este guia **e** os arquivos que a usam (list
 - Cor nunca é a única forma de transmitir informação: toda caixa tem título e ícone; gráficos têm rótulos.
 - Sem logotipos institucionais (HCFMRP-USP, USP) em nenhum produto.
 
+## Marca
+
+O nome é o próprio título, **Manual Prático de Nutrologia Hospitalar**, sem sigla nem nome alternativo. O símbolo é o **selo marcador de página**: fita de livro marinho com faixa superior em bordô vivo e um N em Literata. Arquivos em `marca/`, com as letras convertidas em curvas (não dependem de fontes instaladas).
+
+| Arquivo | Uso |
+|---|---|
+| `selo.svg`, `selo-512.png` | Selo para fundos claros |
+| `selo-claro.svg`, `selo-claro-512.png` | Selo para fundos marinho ou escuros |
+| `assinatura.svg` / `.png` | Selo + título, para fundos claros |
+| `assinatura-clara.svg` / `.png` | Selo + título, para fundos marinho |
+| `favicon.svg`, `favicon.png`, `favicon-32.png` | Ícone do site (já ligado no `_quarto.yml`) |
+| `avatar-youtube.png` | Foto do canal, 800 × 800, segura para o recorte circular |
+| `banner-youtube.svg` / `.png` | Capa do canal, 2560 × 1440, conteúdo na área segura central |
+| `compartilhamento.svg` / `.png` | Pré-visualização de links (WhatsApp, redes), 1200 × 630 (já ligada no `_quarto.yml`) |
+
+Regras: espaço livre em volta do selo de pelo menos a largura da faixa superior; não girar, esticar, recolorir nem pôr sombra; altura mínima de 16 px. `_gerar-marca.py` (nesta pasta) registra como as peças foram geradas (exige as fontes Literata e Inter variáveis do repositório google/fonts).
+
 ## Paleta
 
 ### Tema claro (padrão)
@@ -45,7 +62,7 @@ O site segue a preferência do sistema do leitor e tem um botão para alternar. 
 | Texto corrido, tabelas, interface, calculadoras | **Inter** | 400; 500–600 para rótulos | |
 | Código | Monoespaçada do sistema | 400 | |
 
-Ambas são gratuitas (licença SIL Open Font License) e vêm do Google Fonts. No site, são carregadas pela internet; para slides no PowerPoint ou Keynote, instale as duas no computador (fonts.google.com → Literata e Inter → Download).
+Ambas são gratuitas (licença SIL Open Font License). No site, são carregadas do Google Fonts. Para slides no PowerPoint ou Keynote, **instale os arquivos de `fontes/`** no computador (no Mac, dois cliques em cada arquivo → Instalar).
 
 Tamanho de texto no site: 17 px, entrelinha 1,65.
 
@@ -79,14 +96,18 @@ Para uma caixa recolhida (conteúdo longo e opcional): `::: {.callout-note colla
 
 ## Slides das aulas
 
-Feitos no Claude (Slides), exportados em .pptx ou PDF. Proporção 16:9.
+Proporção 16:9. Duas formas, com o mesmo padrão:
 
-- **Capa:** fundo marinho; tema em rosa (Inter 500); título da aula em Literata 600, branco; traço bordô vivo; "Manual Prático de Nutrologia Hospitalar" no rodapé em azul-gelo.
-- **Divisória de seção:** fundo marinho, título em Literata branco.
-- **Conteúdo:** fundo papel, título em Literata marinho, texto em Inter tinta; destaque em bordô; no máximo 6 linhas por slide.
-- **Caixas:** as mesmas cores e nomes das caixas do livro (Ponto-chave, Na prática, Armadilha, Atenção, Divergência).
-- **Último slide:** referências em Vancouver e o link do capítulo correspondente no manual.
-- Rodapé discreto em todos os slides de conteúdo: nome do manual e licença CC BY-NC-ND 4.0.
+- **`modelo-slides.pptx`**: modelo em PowerPoint (abre também no Keynote e no Google Slides), com os layouts Capa, Divisoria, Conteudo, Somente titulo, Referencias e Encerramento, e slides de exemplo (caixas, número em destaque, tabela). Cada slide tem nas anotações a instrução de uso. Para uma aula nova, duplique o arquivo e apague os exemplos que não usar.
+- **Sistema de design no Claude** ("Manual Prático de Nutrologia Hospitalar", https://claude.ai/artifact/N5rVRQaf24c1G2ZhhW81Nf): as mesmas cores, fontes, caixas e o selo, para os slides feitos no Claude. Mudanças neste guia são repetidas lá.
+
+- **Capa:** fundo marinho; tema em rosa (Inter); pergunta clínica em Literata 40 pt, branco; série em azul-gelo; assinatura clara no pé.
+- **Divisória de seção:** fundo marinho, selo claro e título em Literata branco.
+- **Conteúdo:** fundo papel, título em Literata 28 pt marinho, alinhado à esquerda; texto em Inter 18 pt; no máximo 6 linhas por slide.
+- **Caixas:** cartões com fundo tingido na cor da caixa, ícone e rótulo; mesmos nomes do livro (Ponto-chave, Na prática, Armadilha, Atenção, Divergência entre diretrizes). Sem faixa lateral.
+- **Rodapé** dos slides de conteúdo: selo pequeno, "Manual Prático de Nutrologia Hospitalar · CC BY-NC-ND 4.0" e número do slide.
+- **Penúltimo slide:** referências em Vancouver. **Último:** "Para aprofundar", com o link do capítulo e o aviso educacional.
+- Sem linhas decorativas sob títulos.
 
 ## Miniaturas do YouTube
 
@@ -95,14 +116,13 @@ Modelo: `miniatura-youtube.html` (1280 × 720 px). Abra no navegador, clique nos
 - Fundo marinho, faixa bordô vivo à esquerda.
 - Linha de cima (rosa): o tema, igual ao nome da parte ou do capítulo no manual.
 - Título (Literata, branco): a pergunta clínica do vídeo, em até cerca de 6 palavras.
-- Rodapé: posição na série ("Aula 1 de 3") e o nome do manual.
+- Rodapé: posição na série ("Aula 1 de 3") e a assinatura clara (selo + nome do manual).
 - Sem fotos de pacientes; sem rostos de terceiros.
 
 ## Pendente
 
-- Nome do canal no YouTube.
-- Vinheta de abertura e encerramento dos vídeos.
-- Ícone do site (favicon) e imagem de compartilhamento (aparece quando o link é enviado no WhatsApp).
+- Vinheta de abertura e encerramento dos vídeos (2 a 3 segundos com o selo).
+- Nome do canal no YouTube: o próprio título do manual, salvo decisão em contrário.
 
 ## Arquivos desta pasta
 
@@ -112,5 +132,9 @@ Modelo: `miniatura-youtube.html` (1280 × 720 px). Abra no navegador, clique nos
 | `tema.scss` | Tema claro do site (Quarto), ligado no `_quarto.yml` |
 | `tema-escuro.scss` | Tema escuro do site |
 | `miniatura-youtube.html` | Modelo de miniatura do YouTube |
+| `modelo-slides.pptx` | Modelo de slides das aulas |
+| `marca/` | Selo, assinaturas, favicon, avatar e banner do YouTube, imagem de compartilhamento |
+| `fontes/` | Literata e Inter para instalar no computador (licença OFL incluída) |
+| `_gerar-modelo-slides.js`, `_gerar-marca.py` | Registro de como o modelo de slides e as peças da marca foram gerados |
 
 As calculadoras, quando forem feitas, usam as mesmas cores e fontes (Inter para a interface, Literata para títulos).

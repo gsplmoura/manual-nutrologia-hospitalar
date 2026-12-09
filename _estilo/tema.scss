@@ -119,3 +119,7 @@ blockquote {
   background-color: $papel !important;
 }
 .mermaid-js .edgeLabel rect { fill: $papel !important; }
+
+// Selo e título na barra lateral
+.sidebar-logo { max-height: 64px; width: auto; }
+.sidebar-title { font-size: 1.05rem; line-height: 1.3; }

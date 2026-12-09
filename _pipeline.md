@@ -75,7 +75,7 @@ Remover `draft: true`, incluir o capítulo no `_quarto.yml`, registrar em `novid
 Skill prevista: `aula-slides`.
 
 1. **Proposta de vídeos** a partir do capítulo: título em forma de pergunta clínica, objetivos, seções do capítulo cobertas e duração estimada (até 25 min). ⏸
-2. **Slides** editáveis no Claude, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`, seguindo `_estilo/identidade-visual.md`. ⏸
+2. **Slides** a partir de `_estilo/modelo-slides.pptx` ou no Claude com o sistema de design do manual, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`, seguindo `_estilo/identidade-visual.md`. ⏸
 
 ### 6. Gravação
 
@@ -118,7 +118,8 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 | Quarto | Geração do manual (`quarto preview`) |
 | Git + GitHub Desktop | Versionamento; o autor faz o Push |
 | GitHub Pages | Publicação do site (a ativar depois do piloto) |
-| Claude Slides | Slides das aulas |
+| Claude Slides + sistema de design | Slides das aulas no padrão do manual (https://claude.ai/artifact/N5rVRQaf24c1G2ZhhW81Nf) |
+| PowerPoint ou Keynote | Slides a partir de `_estilo/modelo-slides.pptx` (instalar as fontes de `_estilo/fontes/`) |
 | OBS | Gravação das aulas |
 | YouTube Studio | Publicação dos vídeos (login do autor) |
 
@@ -135,7 +136,7 @@ Cada skill só é criada depois de a etapa ter sido feita ao menos uma vez na pr
 
 ## Pendências
 
-- Ativar o GitHub Pages quando o piloto estiver aprovado.
-- Nome do canal, vinheta dos vídeos, ícone do site e imagem de compartilhamento (identidade visual e modelo de miniatura já definidos em `_estilo/`).
+- Ativar o GitHub Pages quando o piloto estiver aprovado. Publicar com `quarto publish gh-pages` (cria o `.nojekyll`, necessário para servir a pasta `_estilo/marca/`).
+- Vinheta dos vídeos. Nome do canal: o próprio título do manual. Identidade visual, selo, modelos de miniatura e de slides já definidos em `_estilo/`.
 - Legendas: padrão = geradas por nós e revisadas pelo autor (a confirmar).
 - Incluir "especialista em Nutrologia" na bio do autor depois do registro do RQE.
