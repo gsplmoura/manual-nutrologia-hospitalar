@@ -18,7 +18,7 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 71 capít
     -   Feito: levantamento preliminar de referências em `realimentacao/_privado/estudo/referencias-preliminares.md`.
     -   Feito: perguntas clínicas dos dois capítulos aprovadas (etapa 2.1, 09/12/2026), em `realimentacao/_privado/estudo/perguntas-clinicas.md`.
     -   Feito: busca completa e lista de referências aprovadas (etapas 2.2–2.3, 09/12/2026), em `realimentacao/_privado/estudo/lista-referencias-proposta.md` (notas em `busca-notas.md`).
-    -   **Próximo passo:** etapa 2.4 — textos completos (acesso aberto baixado por Claude; os pagos, com o login USP do autor).
+    -   **Próximo passo:** etapa 2.5 — referências em .bib (2.4 concluída: 29 de 30 textos completos na pasta; StRONG lido no PMC).
 -   **Diretrizes:** reorganizadas em 9/12/2026 em `_privado/referencias-pdf/diretrizes/`, com índice de versões em `_diretrizes.csv` (regras no `_pipeline.md`). Próxima busca de atualizações: antes do próximo capítulo; pendentes de verificação: ERAS 2012 e protocolos ASPEN 2024.
 -   **Identidade visual:** concluída em `_estilo/` (guia, temas do site, selo marcador de página, modelos de slides e de miniatura, fontes) e no sistema de design do Claude (link no guia). Falta só a vinheta dos vídeos.
 -   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades). O site ainda não está no ar: o repositório ainda não foi enviado ao GitHub (o autor faz o primeiro envio pelo GitHub Desktop), e o GitHub Pages só será ativado depois do piloto.
