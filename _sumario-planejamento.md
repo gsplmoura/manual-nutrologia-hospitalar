@@ -74,6 +74,7 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Parte V — Eletrólitos e ácido-base
 
+-   Soluções comumente utilizadas na prática clínica
 -   Volemia e fluidos de manutenção: avaliação da volemia e fluidoterapia de manutenção
 -   Distúrbios do sódio: hiponatremia e hipernatremia (calc)
 -   Distúrbios do potássio
@@ -169,3 +170,4 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 6.  Demais partes, na ordem que fizer sentido para a residência.
 
 Em aberto: a Parte I (sobretudo Secreções e fluxos diários) e a Parte V (eletrólitos e ácido-base) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.
+

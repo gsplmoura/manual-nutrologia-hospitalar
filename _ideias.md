@@ -7,6 +7,8 @@ Formato: data · origem · ideia em uma frase.
 ## A triar
 
 - 2026-12-08 · interconsultas · Terapia nutricional nas mucosites. Proposta: seção em *Oncologia, cuidados paliativos e fim de vida*, com link a partir de *Ingestão oral insuficiente*. Em aberto: o volume de casos em transplante de medula justifica um capítulo próprio em Situações clínicas específicas?
+- Derrames cavitários quilosos: quilotórax, ascite quilosa
+
 
 ## Triadas
 
