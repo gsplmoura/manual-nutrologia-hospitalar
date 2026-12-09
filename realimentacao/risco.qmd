@@ -2,6 +2,194 @@
 title: "Quem está em risco"
 subtitle: "Identificação dos pacientes em risco de síndrome de realimentação"
 draft: true
+date-modified: last-modified
 ---
 
-<!-- Rascunho: não aparece no site enquanto draft: true. Ao começar, copie a estrutura de _modelo-unidade/. -->
+<!-- Rascunho da etapa 2.7 (piloto). Fonte de cada afirmação: realimentacao/_privado/estudo/tabela-evidencias.md. -->
+<!-- PENDENTE: citar as obras de referência (Core Curriculum ASPEN; Tratado de Nutrologia) com página na fisiopatologia. -->
+
+## Objetivos de aprendizagem
+
+Ao final deste capítulo, o leitor deve ser capaz de:
+
+- definir síndrome de realimentação e classificar sua gravidade;
+- explicar por que a oferta de glicose desencadeia a queda de fósforo, potássio e magnésio;
+- identificar, antes de iniciar qualquer terapia nutricional, os pacientes em risco, pelos critérios da ASPEN e do NICE;
+- reconhecer fontes de glicose que passam despercebidas, como o soro glicosado;
+- solicitar os exames basais e diferenciar a hipofosfatemia da realimentação de outras causas.
+
+## Pontos-chave
+
+::: {.callout-tip}
+- A síndrome de realimentação é a queda de fósforo, potássio e/ou magnésio, ou a deficiência aguda de tiamina, que aparece nos primeiros dias depois que um paciente desnutrido volta a receber energia [@dasilva2020aspen].
+- O gatilho é a glicose: a insulina leva fósforo, potássio e magnésio para dentro das células. Soro glicosado e medicações diluídas em glicose também contam [@dasilva2020aspen; @sobotka2024glucose].
+- O risco se avalia **antes** da primeira dieta, com critérios simples: IMC, perda de peso, dias sem comer, eletrólitos basais, exame físico e comorbidades [@dasilva2020aspen; @nice2006cg32].
+- A maior parte dos casos ocorre nas primeiras 72 horas [@friedli2017revisiting].
+- A frequência varia de 0 a 80% conforme a definição usada, por isso a definição precisa ser explícita [@friedli2017revisiting; @naik2023definitions].
+:::
+
+## Definições {#sec-realimentacao-definicoes}
+
+**Síndrome de realimentação** é o conjunto de alterações metabólicas e clínicas que surgem quando um paciente exposto a um período relevante de ingestão insuficiente volta a receber energia, por via oral, enteral ou parenteral. A alteração mais típica é a queda do fósforo sérico, mas potássio e magnésio também caem, e a deficiência de tiamina pode se manifestar [@dasilva2020aspen].
+
+Não existe definição universal. As três mais usadas são:
+
+| Fonte | Critério | Prazo | Exige sintoma? |
+|---|---|---|---|
+| ASPEN 2020 [@dasilva2020aspen] | Queda de fósforo, potássio e/ou magnésio de 10–20% (leve), 20–30% (moderada) ou >30% e/ou disfunção orgânica causada pela queda ou pela deficiência de tiamina (grave) | Até 5 dias após iniciar ou aumentar muito o aporte | Não |
+| Friedli 2018 [@friedli2018algorithm] | **Iminente:** fosfato cai >30% do basal ou fica <0,6 mmol/L (<1,9 mg/dL), ou dois outros eletrólitos caem abaixo do normal. **Manifesta:** qualquer dessas quedas com sintomas | 72 horas | Só na manifesta |
+| AuSPEN 2025 [@matthewsrensch2025auspen] | Aporte ≥50% da necessidade por 24 h, queda de 30% do fosfato em relação ao basal, sem outra causa, e sintomas | 72 horas | Sim |
+
+: Definições de síndrome de realimentação {#tbl-realimentacao-definicoes}
+
+**Hipofosfatemia de realimentação** é o termo usado em muitos estudos para a queda isolada do fósforo após o início da dieta, sem exigir sintomas. Na UTI, a ESPEN a define como fósforo <0,65 mmol/L (2,0 mg/dL) ou queda >0,16 mmol/L (0,5 mg/dL) [@singer2023espenicu].
+
+::: {.callout-note}
+Neste manual, chamamos de síndrome de realimentação a definição da ASPEN, que inclui as formas leves e permite agir cedo. Ao ler um estudo, confira qual definição ele usou: a mesma coorte de UTI teve prevalência de 1,5% a 88% conforme o critério [@naik2023definitions].
+:::
+
+## Fisiopatologia essencial {#sec-realimentacao-fisiopatologia}
+
+No jejum, a insulina cai e o organismo passa a depender da gordura e dos corpos cetônicos. As reservas intracelulares de fósforo, potássio, magnésio e tiamina se esgotam, mas os níveis séricos podem continuar normais, porque esses íons saem das células para o sangue [@friedli2018algorithm; @friedli2019management].
+
+Quando a glicose volta, a insulina sobe e acontece o inverso:
+
+- **fósforo** entra na célula para formar ATP e 2,3-DPG e para fosforilar a glicose; é o íon que mais cai;
+- **potássio** entra junto com a glicose, pela bomba de sódio e potássio;
+- **magnésio**, cofator dessa bomba e de muitas enzimas, também cai; sem corrigi-lo, a hipocalemia não se corrige [@friedli2019management];
+- **tiamina** é consumida no metabolismo da glicose e pode faltar de forma aguda;
+- **sódio e água** ficam retidos pelo efeito antinatriurético da insulina, com risco de edema e insuficiência cardíaca num coração já atrofiado pela desnutrição [@friedli2018algorithm].
+
+<!-- PENDENTE: completar com o livro-texto (página) e a figura do fluxo intracelular. -->
+
+## Frequência e gravidade {#sec-realimentacao-frequencia}
+
+A frequência depende da definição e da população:
+
+- em revisões sistemáticas, de 0 a 80% [@friedli2017revisiting] e de 0 a 62% [@cioffi2021incidence];
+- mais alta na UTI e quando a dieta começa com mais de 20 kcal/kg/dia, ao redor de 44% [@cioffi2021incidence];
+- 14,6% em pacientes desnutridos de enfermaria do estudo EFFORT [@friedli2020effort];
+- 23% em pacientes críticos, 29% nos adultos [@schneider2026icu].
+
+O impacto em mortalidade é incerto. Na enfermaria, a síndrome se associou a maior mortalidade em 180 dias (29,8% × 21,9%; OR ajustada 1,53) e a internação mais longa [@friedli2020effort]. Em metanálise, a associação foi significativa em até 6 meses (OR 1,54), mas não em até 1 mês, e desapareceu nos estudos em que uma equipe de terapia nutricional supervisionava a dieta [@bioletto2021mortality]. No paciente crítico, não houve associação consistente com mortalidade [@schneider2026icu].
+
+::: {.callout-tip}
+A síndrome é evitável. O dado de Bioletto sugere que o acompanhamento por uma equipe de terapia nutricional muda o prognóstico [@bioletto2021mortality].
+:::
+
+## Avaliação e diagnóstico {#sec-realimentacao-avaliacao}
+
+### Critérios de risco {#sec-realimentacao-criterios}
+
+O risco deve ser avaliado em todo paciente antes de iniciar ou aumentar a terapia nutricional. Neste manual, a referência principal é a ASPEN 2020, com a errata de 2020, que corrigiu a linha dos eletrólitos [@dasilva2020aspen; @dasilva2020errata]. O critério do NICE, mais antigo e simples, continua muito usado e aparece ao lado [@nice2006cg32].
+
+| Critério | Risco moderado: **2** critérios | Risco significativo: **1** critério |
+|---|---|---|
+| IMC | 16–18,5 kg/m² | <16 kg/m² |
+| Perda de peso | 5% em 1 mês | 7,5% em 3 meses ou >10% em 6 meses |
+| Ingestão | Nula ou insignificante por 5–6 dias; ou <75% da necessidade por >7 dias na doença aguda; ou <75% por >1 mês | Nula ou insignificante por >7 dias; ou <50% da necessidade por >5 dias na doença aguda; ou <50% por >1 mês |
+| K, P ou Mg antes da dieta | Pouco baixos, ou normais com queda recente que exigiu reposição mínima ou em dose única | Moderada ou acentuadamente baixos, ou pouco baixos/normais com queda recente que exigiu reposição importante ou em várias doses |
+| Perda de gordura subcutânea | Moderada | Grave |
+| Perda de massa muscular | Leve ou moderada | Grave |
+| Comorbidade de maior risco | Doença moderada | Doença grave |
+
+: Critérios da ASPEN 2020 para adultos, com a correção da errata [@dasilva2020aspen; @dasilva2020errata] {#tbl-realimentacao-aspen}
+
+| NICE 2006: alto risco se **1** de | ou **2** de |
+|---|---|
+| IMC <16 kg/m² | IMC <18,5 kg/m² |
+| Perda de peso não intencional >15% em 3–6 meses | Perda de peso não intencional >10% em 3–6 meses |
+| Ingestão pequena ou nula por >10 dias | Ingestão pequena ou nula por >5 dias |
+| K, P ou Mg baixos antes da dieta | História de abuso de álcool ou drogas, inclusive insulina, quimioterapia, antiácidos ou diuréticos |
+
+: Critérios do NICE para alto risco [@nice2006cg32] {#tbl-realimentacao-nice}
+
+::: {.callout-important}
+Eletrólitos normais não excluem risco. Na desnutrição, o estoque corporal pode estar baixo com o nível sérico normal [@dasilva2020aspen].
+:::
+
+<!-- Calculadora: risco de realimentação (critérios ASPEN e NICE), a construir na etapa 4. -->
+
+### Condições de maior risco {#sec-realimentacao-condicoes}
+
+A ASPEN lista condições associadas a maior risco [@dasilva2020aspen]:
+
+- uso crônico de álcool ou drogas;
+- transtornos alimentares, especialmente anorexia nervosa;
+- câncer;
+- disfagia e dismotilidade esofágica (ex.: acalasia), gastroparesia;
+- vômitos prolongados e hiperêmese gravídica;
+- má absorção: intestino curto, doença de Crohn, fibrose cística, insuficiência pancreática;
+- pós-operatório complicado e grandes cirurgias ou estresse sem nutrição por tempo prolongado;
+- pós-operatório de cirurgia bariátrica;
+- comprometimento neurológico avançado ou incapacidade de comunicar necessidades;
+- jejum prolongado (inclusive greve de fome), insegurança alimentar, situação de rua, refugiados;
+- AIDS; desnutrição proteica; negligência ou abuso.
+
+Outros fatores apareceram em estudos: idade avançada, nutrição enteral, magnésio basal baixo e pontuação alta de risco nutricional [@friedli2017revisiting; @friedli2018algorithm]. Uma revisão sistemática encontrou, em mais de um estudo, álcool, câncer, hipertensão, APACHE II e SOFA altos, Glasgow baixo, diurético antes da dieta, pré-albumina baixa, creatinina alta e nutrição enteral [@zheng2025risk].
+
+### Grupos especiais {#sec-realimentacao-grupos}
+
+- **Idosos:** hipofosfatemia grave em 15–25% nas coortes, com o nadir do fósforo nos dias 2 e 3, tanto com 30 quanto com 8–10 kcal/kg/dia [@olsen2021older].
+- **Paciente crítico:** a hipofosfatemia é frequente e tem várias causas; distúrbios eletrolíticos no crítico não devem ser atribuídos só à realimentação [@reintamblaser2021hypophosphatemia; @matthewsrensch2025auspen].
+- **Anorexia nervosa:** risco ligado ao grau de desnutrição; na adolescência, o risco é maior abaixo de 70% do IMC mediano para a idade [@sahm2022refeeding]. A conduta está em [Prevenção e tratamento](prevencao-tratamento.qmd).
+- **Crianças:** a ASPEN tem critérios pediátricos próprios, com nível de risco leve, fora do escopo deste manual [@dasilva2020aspen].
+
+### Fontes de glicose que passam despercebidas {#sec-realimentacao-glicose}
+
+A ASPEN manda contar a glicose do soro e das medicações diluídas em soro glicosado no aporte inicial [@dasilva2020aspen]. Em idosos internados por desidratação, um cristaloide com glicose levou à queda de fósforo, potássio e/ou magnésio em 83,3% dos pacientes, contra 16,7% sem glicose [@sobotka2024glucose].
+
+::: {.callout-warning}
+O paciente "em jejum, só com soro" já está sendo realimentado. Um litro de SG 5% tem 50 g de glicose (170 kcal); três litros por dia chegam a 150 g, o limite superior de glicose que a ASPEN aceita para o primeiro dia no paciente em risco [@dasilva2020aspen].
+:::
+
+### Exames antes de iniciar {#sec-realimentacao-exames}
+
+Antes da primeira dieta, dosar fósforo, potássio e magnésio [@dasilva2020aspen; @nice2006cg32]. <!-- PENDENTE: confirmar na tabela de evidências o painel complementar (sódio, cálcio, glicemia, função renal) e o ECG basal. -->
+
+A dosagem de tiamina de rotina não ajuda, porque o resultado demora e o tratamento não deve esperar [@dasilva2020aspen].
+
+### Como reconhecer a síndrome {#sec-realimentacao-reconhecer}
+
+Os sinais mais comuns são inespecíficos: taquicardia, taquipneia e edema [@friedli2018algorithm]. Também podem aparecer:
+
+- cardíacos: arritmia, insuficiência cardíaca, morte súbita;
+- respiratórios: insuficiência respiratória, dificuldade de desmame;
+- neurológicos: fraqueza, parestesia, confusão, convulsão, rabdomiólise; encefalopatia de Wernicke;
+- hematológicos: disfunção de plaquetas e leucócitos, hemólise;
+- gastrointestinais: dor abdominal, íleo, diarreia.
+
+### Diagnóstico diferencial da hipofosfatemia {#sec-realimentacao-diferencial}
+
+Nem toda hipofosfatemia depois da dieta é realimentação [@matthewsrensch2025auspen; @reintamblaser2021hypophosphatemia]. A diretriz brasileira do paciente grave lembra desnutrição, cetoacidose diabética, métodos dialíticos contínuos e alcalose [@castro2023braspenuti]. Pensar também em:
+
+- alcalose respiratória, a causa mais comum no hospital [@friedli2019management];
+- diuréticos e perdas renais;
+- terapia renal substitutiva contínua;
+- cetoacidose diabética em tratamento com insulina;
+- ferro parenteral [@friedli2019management];
+- hiperparatireoidismo e deficiência de vitamina D. <!-- PENDENTE: fonte para esta linha (capítulo Fósforo, magnésio e cálcio). -->
+
+A investigação completa fica no capítulo *Fósforo, magnésio e cálcio, incluindo quando pensar em realimentação*.
+
+## Divergências entre diretrizes e força das recomendações
+
+::: {.callout-caution}
+**Quem está em risco.** O NICE usa 1 critério maior ou 2 menores [@nice2006cg32]. A ASPEN acrescenta exame físico, comorbidades e duas faixas de risco [@dasilva2020aspen]. A AuSPEN simplifica: risco se houver pelo menos 2 de 4 critérios (perda de peso >10% em 3 meses ou desnutrição moderada/grave; jejum ≥7 dias; uso problemático de álcool; perdas gastrointestinais) [@matthewsrensch2025auspen]. Seguimos a ASPEN porque é a mais completa e embasa o algoritmo mais usado na enfermaria [@friedli2018algorithm]. Todas são consenso de especialistas: nenhum critério foi validado para prever desfechos.
+
+**Definição.** ASPEN não exige sintomas e aceita quedas pequenas; AuSPEN exige queda de 30% do fosfato, aporte ≥50% e sintomas [@dasilva2020aspen; @matthewsrensch2025auspen].
+:::
+
+## Armadilhas comuns
+
+::: {.callout-warning}
+- **Esperar o fósforo cair para pensar em risco.** O risco se define antes da dieta, pela história e pelo exame.
+- **Esquecer o soro glicosado.** Ele é realimentação.
+- **Achar que eletrólitos normais afastam o risco.** O estoque pode estar esgotado.
+- **Atribuir toda hipofosfatemia à realimentação.** No crítico, considere alcalose, diálise e outras causas.
+:::
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::

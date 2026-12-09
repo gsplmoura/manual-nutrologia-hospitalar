@@ -2,6 +2,183 @@
 title: "Prevenção e tratamento"
 subtitle: "Como prevenir e tratar a síndrome de realimentação"
 draft: true
+date-modified: last-modified
 ---
 
-<!-- Rascunho: não aparece no site enquanto draft: true. Ao começar, copie a estrutura de _modelo-unidade/. -->
+<!-- Rascunho da etapa 2.7 (piloto). Fonte de cada afirmação: realimentacao/_privado/estudo/tabela-evidencias.md. -->
+<!-- Todas as doses serão conferidas duas vezes na etapa 2.8. -->
+
+## Objetivos de aprendizagem
+
+Ao final deste capítulo, o leitor deve ser capaz de:
+
+- prescrever o início e a progressão da dieta no paciente em risco;
+- decidir quando corrigir eletrólitos antes de começar e quando repor de forma profilática;
+- prescrever tiamina e multivitamínico;
+- montar o plano de monitorização dos primeiros dias;
+- conduzir a síndrome instalada;
+- adaptar a conduta ao paciente crítico e à anorexia nervosa.
+
+## Pontos-chave
+
+::: {.callout-tip}
+- Tiamina **antes** da primeira dieta ou do primeiro soro glicosado [@dasilva2020aspen; @nice2006cg32].
+- No paciente em risco, comece com 10–20 kcal/kg ou 100–150 g de glicose nas primeiras 24 horas e avance cerca de um terço da meta a cada 1–2 dias [@dasilva2020aspen].
+- Fósforo, potássio e magnésio antes de começar e a cada 12 horas nos 3 primeiros dias no alto risco [@dasilva2020aspen].
+- Se os eletrólitos caírem: reponha e reduza a oferta. No crítico, restringir a energia por 48 horas aumentou a sobrevida em 60 dias [@doig2015refeeding; @singer2023espenicu].
+- Começar devagar demais também faz mal: a desnutrição piora. Há evidência crescente de que inícios mais altos são seguros com monitorização [@matthewsrensch2025auspen; @garber2021strong].
+:::
+
+## Conduta prática passo a passo {#sec-realimentacao-conduta}
+
+1. **Avalie o risco** antes de qualquer dieta ou soro glicosado, pelos critérios de [Quem está em risco](risco.qmd).
+2. **Dose fósforo, potássio e magnésio.** Se estiverem gravemente baixos, corrija antes de começar. Se estiverem pouco baixos no risco moderado ou significativo, considere repor antes de começar ou de aumentar [@dasilva2020aspen].
+3. **Dê tiamina** antes da primeira oferta de glicose [@dasilva2020aspen].
+4. **Comece a dieta** com 10–20 kcal/kg/dia ou 100–150 g de glicose nas primeiras 24 horas, somando a glicose do soro e das medicações [@dasilva2020aspen].
+5. **Avance** cerca de 33% da meta a cada 1–2 dias, se os eletrólitos estiverem estáveis [@dasilva2020aspen].
+6. **Monitore** eletrólitos, sinais vitais, peso e balanço hídrico (ver @sec-realimentacao-monitorizacao).
+7. **Se os eletrólitos caírem ou ficarem difíceis de corrigir,** reponha, reduza a oferta em 50% e volte a avançar aos poucos [@dasilva2020aspen].
+8. **Considere encerrar o acompanhamento intensivo** quando o paciente passar 2 dias sem precisar de reposição [@dasilva2020aspen].
+
+## Doses, metas e monitorização {#sec-realimentacao-doses}
+
+### Aporte inicial e progressão {#sec-realimentacao-aporte}
+
+| Fonte | Início | Progressão |
+|---|---|---|
+| ASPEN 2020 [@dasilva2020aspen] | 10–20 kcal/kg ou 100–150 g de glicose nas primeiras 24 h | +33% da meta a cada 1–2 dias |
+| NICE 2006 [@nice2006cg32] | Máximo 10 kcal/kg/dia; 5 kcal/kg/dia se IMC <14 ou ingestão desprezível por >15 dias | Meta plena em 4–7 dias |
+| Friedli 2018 [@friedli2018algorithm] | 10 kcal/kg/dia no alto risco (sem consenso forte; alguns usam 20) | Meta plena em 5–10 dias |
+| AuSPEN 2025 [@matthewsrensch2025auspen] | ≥50% da necessidade | Meta em 24–72 h, com monitorização |
+
+: Aporte inicial no paciente em risco {#tbl-realimentacao-aporte}
+
+::: {.callout-note}
+**Na prática:** no paciente em risco moderado, comece com 15–20 kcal/kg/dia; no risco significativo, com 10 kcal/kg/dia; em casos extremos (IMC <14 kg/m² ou mais de 15 dias sem comer), com 5–10 kcal/kg/dia e monitor cardíaco. Some sempre a glicose dos soros. <!-- PROPOSTA DO RASCUNHO, a confirmar com o autor: escalonamento derivado de ASPEN, NICE e Friedli. -->
+:::
+
+A evidência para começar baixo é fraca. Em revisão sistemática, inícios acima e abaixo de 20 kcal/kg/dia tiveram taxas semelhantes de hipofosfatemia e de síndrome [@matthewsrensch2021energy]. Em ensaios clínicos, 30 × 15 kcal/kg/dia na nutrição parenteral [@ambrose2021pn] e 20 × 10 kcal/kg/dia em idosos [@olsen2021rct] não mostraram diferença em segurança, com monitorização rigorosa dos eletrólitos.
+
+### Eletrólitos: corrigir antes e repor de forma profilática? {#sec-realimentacao-eletrolitos}
+
+- **Níveis gravemente baixos:** adie o início ou o aumento até corrigir [@dasilva2020aspen].
+- **Níveis pouco baixos no paciente em risco:** considere repor antes; não é obrigatório adiar a dieta. O NICE considera desnecessário corrigir antes de começar [@nice2006cg32].
+- **Níveis normais:** a ASPEN e a AuSPEN não fazem recomendação sobre reposição profilática [@dasilva2020aspen; @matthewsrensch2025auspen]. O NICE e o grupo de Friedli recomendam repor desde o início, salvo se os níveis estiverem altos [@nice2006cg32; @friedli2018algorithm].
+
+Necessidades prováveis durante a realimentação, segundo o NICE [@nice2006cg32]:
+
+| Eletrólito | Dose diária provável |
+|---|---|
+| Potássio | 2–4 mmol/kg/dia |
+| Fósforo | 0,3–0,6 mmol/kg/dia |
+| Magnésio | 0,2 mmol/kg/dia IV ou 0,4 mmol/kg/dia VO |
+
+: Suplementação de eletrólitos na realimentação (NICE) {#tbl-realimentacao-nice-eletrolitos}
+
+Esquema de reposição conforme o nível sérico [@friedli2019management]:
+
+| Gravidade | Potássio | Magnésio | Fósforo |
+|---|---|---|---|
+| Leve | 3,1–3,5 mmol/L: 20 mmol VO, ou 20 mmol de KCl IV em 4–8 h | 0,5–0,7 mmol/L (1,2–1,7 mg/dL): 10–15 mmol VO, em doses divididas | 0,61–0,8 mmol/L (1,9–2,5 mg/dL): 0,3 mmol/kg/dia VO, ou IV em 8–12 h |
+| Moderada | 2,5–3,0 mmol/L: 20–40 mmol de KCl IV em 4–8 h | — | 0,32–0,6 mmol/L (1,0–1,9 mg/dL): 0,6 mmol/kg/dia IV em 8–12 h (máximo 50 mmol em 24 h) |
+| Grave | <2,5 mmol/L: 40 mmol de KCl IV em 4–8 h | <0,5 mmol/L (<1,2 mg/dL): 20–24 mmol (4–6 g) de MgSO₄ IV em 4–8 h | <0,32 mmol/L (<1,0 mg/dL): como na moderada |
+
+: Reposição de eletrólitos conforme o nível (Reber, Friedli e cols.) {#tbl-realimentacao-reposicao}
+
+::: {.callout-important}
+Na insuficiência renal, reponha fósforo com cautela [@friedli2018algorithm]. Hipocalemia que não corrige costuma ser hipomagnesemia não tratada [@friedli2019management].
+:::
+
+As soluções disponíveis no Brasil e seus teores estão em *Soluções comumente utilizadas na prática clínica*. <!-- PENDENTE (P9): tabela de produtos brasileiros (glicerofosfato de sódio, fosfato de potássio, KCl, MgSO4), a montar com as bulas e conferir. A casa da reposição geral é o capítulo Fósforo, magnésio e cálcio. -->
+
+### Tiamina e multivitamínico {#sec-realimentacao-tiamina}
+
+| Fonte | Tiamina | Multivitamínico |
+|---|---|---|
+| ASPEN 2020 [@dasilva2020aspen] | 100 mg antes da dieta ou do soro glicosado; 100 mg/dia por 5–7 dias ou mais no alto risco | Diário por ≥10 dias (VO/enteral) ou na NP |
+| NICE 2006 [@nice2006cg32] | 200–300 mg/dia VO, antes e nos 10 primeiros dias, mais complexo B | Diário, com oligoelementos |
+| AuSPEN 2025 [@matthewsrensch2025auspen] | Antes de iniciar e por 7–10 dias: 100 mg IV ou 100–300 mg/dia VO | 10 dias |
+| ESPEN micronutrientes 2022 [@berger2022espenmicronutrients] | 300 mg IV antes de iniciar, depois 200–300 mg/dia IV por ao menos 3 dias | — |
+
+: Tiamina e multivitamínico na realimentação {#tbl-realimentacao-tiamina}
+
+A tiamina IV não reduziu o lactato em críticos com hipofosfatemia na nutrição enteral [@deane2021thiamine]. Doses, formas de apresentação e o tratamento da encefalopatia de Wernicke estão em *Tiamina e outras vitaminas do complexo B*.
+
+::: {.callout-warning}
+Não dê ferro na primeira semana de realimentação, mesmo com deficiência: pode piorar a hipocalemia e a hipofosfatemia [@friedli2019management].
+:::
+
+### Monitorização {#sec-realimentacao-monitorizacao}
+
+| O quê | Quando | Fonte |
+|---|---|---|
+| Fósforo, potássio, magnésio | Antes de iniciar; a cada 12 h nos 3 primeiros dias no alto risco; depois, diariamente até estabilizar | [@dasilva2020aspen] |
+| Sinais vitais | A cada 4 h nas primeiras 24 h | [@dasilva2020aspen] |
+| Peso e balanço hídrico | Diariamente; ganho de 0,3–0,5 kg/dia sugere retenção de líquido | [@dasilva2020aspen; @friedli2019management] |
+| Monitor cardíaco | Pacientes instáveis ou com deficiências graves (K <2,5 mmol/L, P <0,32 mmol/L, Mg <0,5 mmol/L) | [@dasilva2020aspen; @friedli2019management] |
+
+: Monitorização nos primeiros dias {#tbl-realimentacao-monitorizacao}
+
+O risco se concentra nas primeiras 72 horas [@friedli2017revisiting]; em idosos, o nadir do fósforo ocorre nos dias 2 e 3 [@olsen2021older].
+
+## Síndrome instalada {#sec-realimentacao-tratamento}
+
+1. **Reponha** os eletrólitos conforme o nível (@tbl-realimentacao-reposicao).
+2. **Reduza a oferta.** A ASPEN reduz calorias ou glicose em 50% e volta a avançar cerca de 33% da meta a cada 1–2 dias [@dasilva2020aspen]. No crítico, a ESPEN restringe a energia por 48 horas e depois aumenta aos poucos [@singer2023espenicu].
+3. **Considere suspender a dieta** só se os níveis estiverem gravemente baixos ou caindo muito rápido [@dasilva2020aspen].
+4. **Trate as complicações:** edema, insuficiência cardíaca ou respiratória [@friedli2018algorithm].
+5. **Reforce a tiamina** se houver sinais de deficiência.
+
+O único ensaio clínico de tratamento é o de Doig e cols., em 339 pacientes críticos que tiveram hipofosfatemia (<0,65 mmol/L) nas 72 horas após o início da dieta. A restrição calórica protocolada não mudou o desfecho primário, mas mais pacientes estavam vivos no dia 60 (91% × 78%) [@doig2015refeeding].
+
+## Situações especiais {#sec-realimentacao-especiais}
+
+### Paciente crítico
+
+- Eletrólitos ao menos uma vez ao dia na primeira semana [@singer2023espenicu].
+- Na hipofosfatemia de realimentação (<0,65 mmol/L ou queda >0,16 mmol/L), eletrólitos 2–3 vezes ao dia, reposição e restrição de energia por 48 horas [@singer2023espenicu].
+- A BRASPEN sugere monitorização frequente do fósforo e reposição por protocolo; só 41% das UTIs brasileiras tinham protocolo para hipofosfatemia [@castro2023braspenuti].
+- A AuSPEN recomenda seguir as diretrizes do paciente crítico também nos que têm risco de realimentação [@matthewsrensch2025auspen].
+
+### Anorexia nervosa
+
+A prática mudou de "começar baixo e ir devagar" para inícios mais altos com monitorização [@matthewsrensch2025auspen; @rcpsych2022meed].
+
+- **Adolescentes e adultos jovens:** no ensaio StRONG, iniciar com 2.000 kcal/dia (+200 kcal/dia) estabilizou os pacientes 3 dias antes que 1.400 kcal/dia, sem mais distúrbios eletrolíticos; o fósforo e o magnésio chegaram ao nadir mais cedo [@garber2021strong]. O guia britânico considera seguro iniciar com 1.400–2.000 kcal/dia e subir ≥200 kcal/dia, exceto no risco mais alto [@rcpsych2022meed; @sahm2022refeeding].
+- **Adultos:** alto risco, 20 kcal/kg/dia, subindo 5 kcal/kg a cada 2 dias, com eletrólitos a cada 12–24 h por 5 dias; sem alto risco, 30–35 kcal/kg/dia [@rcpsych2022meed]. <!-- PENDENTE: incluir Taylor 2026 após a leitura do texto. -->
+
+### Idosos
+
+A queda do fósforo foi rápida tanto com aportes altos quanto baixos [@olsen2021older]. Num ensaio em idosos, 20 × 10 kcal/kg/dia não mudou força nem mortalidade [@olsen2021rct].
+
+### Nutrição enteral
+
+A AuSPEN não vê motivo para iniciar a enteral em velocidade menor que a usada para testar tolerância [@matthewsrensch2025auspen]. O cálculo da progressão está em *Prescrição e progressão* (Parte VII).
+
+## Divergências entre diretrizes e força das recomendações
+
+::: {.callout-caution}
+- **Aporte inicial:** NICE 10 kcal/kg (5 nos extremos); ASPEN 10–20 kcal/kg; AuSPEN ≥50% da meta [@nice2006cg32; @dasilva2020aspen; @matthewsrensch2025auspen]. Seguimos a ASPEN, com a ressalva de que inícios mais altos parecem seguros quando há monitorização [@matthewsrensch2021energy; @ambrose2021pn; @olsen2021rct].
+- **Reposição profilática com níveis normais:** NICE e Friedli sim; ASPEN e AuSPEN sem recomendação [@nice2006cg32; @friedli2018algorithm; @dasilva2020aspen; @matthewsrensch2025auspen].
+- **Corrigir antes de iniciar:** a ASPEN adia nos níveis gravemente baixos; o NICE considera desnecessário [@dasilva2020aspen; @nice2006cg32].
+- **Sódio e líquidos:** Friedli e Reber restringem sódio (<1 mmol/kg/dia) e líquidos na primeira semana; a ASPEN não faz recomendação [@friedli2019management; @dasilva2020aspen].
+- **Tiamina:** de 100 mg/dia por 5–7 dias (ASPEN) a 300 mg IV e depois 200–300 mg/dia (ESPEN) [@dasilva2020aspen; @berger2022espenmicronutrients].
+
+Quase todas essas recomendações são consenso de especialistas. A exceção mais forte é a restrição de energia por 48 horas no crítico com hipofosfatemia de realimentação, grau B na ESPEN, baseada num ensaio clínico [@singer2023espenicu; @doig2015refeeding].
+:::
+
+## Armadilhas comuns
+
+::: {.callout-warning}
+- **Começar a dieta antes da tiamina.**
+- **Não somar o soro glicosado** ao aporte inicial.
+- **Repor potássio sem repor magnésio.**
+- **Suspender a dieta por qualquer queda de fósforo.** Reduza e reponha; suspender só nos casos graves.
+- **Deixar o paciente dias com aporte mínimo.** A desnutrição também mata.
+- **Dar ferro na primeira semana.**
+:::
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::
