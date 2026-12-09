@@ -6,7 +6,7 @@ Como o projeto funciona, do estudo de um tema à publicação do capítulo e do 
 
 - [AccessMedicine: meus favoritos](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites): obras de referência online (acesso institucional USP); lista completa em `_obras-de-referencia.md`
 - [Repositório do manual no GitHub](https://github.com/gsplmoura/manual-nutrologia-hospitalar)
-- Estrutura do manual: `_sumario-planejamento.md` · Obras de referência: `_obras-de-referencia.md` · Funcionamento técnico: `README.md`
+- Estrutura do manual: `_sumario-planejamento.md` · Obras de referência: `_obras-de-referencia.md` · Diretrizes: `_diretrizes.csv` · Funcionamento técnico: `README.md`
 
 ## Objetivo e público
 
@@ -38,6 +38,8 @@ Divergências entre fontes são registradas na tabela de evidências e explicita
 
 **Obras de referência:** lista, formas de acesso e regras de citação em `_obras-de-referencia.md`.
 
+**Diretrizes:** PDFs numa pasta comum, `_privado/referencias-pdf/diretrizes/`, e índice de versões em `_diretrizes.csv` (ver a seção Diretrizes, abaixo).
+
 ## Etapas
 
 Pontos de parada (⏸) são aprovações do autor antes de seguir.
@@ -51,9 +53,9 @@ Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`. Se a uni
 Skill: `capitulo-manual` (em desenvolvimento no piloto da síndrome de realimentação).
 
 1. **Escopo:** listar as perguntas clínicas que o capítulo precisa responder. ⏸
-2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (verificando atualizações) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed e Elicit. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
+2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (conferir `_diretrizes.csv` e verificar atualizações) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed e Elicit. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
 3. **Lista de referências** proposta, com o papel de cada uma no capítulo. ⏸
-4. **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/`; registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
+4. **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/` (diretrizes não: ficam só na pasta comum de diretrizes); registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
 5. **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI.
 6. **Diário de fontes e tabela de evidências** em `<unidade>/_privado/estudo/`: cada afirmação importante ligada à fonte, à página ou seção e à força da recomendação; divergências entre diretrizes registradas.
 7. **Rascunho do capítulo** em `.qmd`, no modelo padrão, com `draft: true`.
@@ -92,6 +94,13 @@ Skill prevista: `youtube`.
 ### 8. Ligação de volta
 
 Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atualização.
+
+## Diretrizes
+
+- **Onde ficam:** `_privado/referencias-pdf/diretrizes/`, uma pasta só, para o manual inteiro. Subpastas: `_superadas/`, `_pediatria/` (fora do escopo) e `_em-elaboracao/` (protocolos de diretrizes ainda não publicadas). Material de estudo do autor sobre as diretrizes (resumos, figuras, recortes) fica em `_privado/estudo/diretrizes/`.
+- **Nome do arquivo:** `tema-SOCIEDADE-ano[-tipo].pdf`, com o tema em português e o vocabulário do sumário (ex.: `uti-ESPEN-2023-pratica.pdf`, `realimentacao-ASPEN-2020-errata.pdf`). Tipo só quando não é a diretriz científica: `pratica`, `resumo`, `errata`, `protocolo`. Em ordem alfabética, as diretrizes de um mesmo tema ficam juntas.
+- **Índice:** `_diretrizes.csv` (vai para o Git; não tem conteúdo protegido). Uma linha por documento: arquivo, tema, sociedade, ano, tipo, situação (vigente, vigente antiga, parcialmente atualizada, superada, em elaboração, a verificar), nota, DOI, PMID, partes do manual e data da última verificação.
+- **Busca de atualizações** (a cada seis meses e antes de começar cada capítulo): conferir as páginas oficiais de diretrizes da ESPEN, da ASPEN e da BRASPEN e buscar no PubMed diretrizes publicadas desde a última verificação. Para cada novidade: obter o PDF (acesso aberto ou VPN USP com login do autor), nomear no padrão, mover a versão substituída para `_superadas/`, atualizar o índice (com DOI e PMID conferidos) e a data de verificação, e fazer commit.
 
 ## Regras comuns
 
