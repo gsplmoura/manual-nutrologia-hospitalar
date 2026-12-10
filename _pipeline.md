@@ -138,7 +138,8 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 -   **Nada é publicado sem confirmação do autor**, nem no site nem no YouTube.
 -   **Uso de IA declarado** na página Métodos do manual (fontes, graduação, checagem, revisão do autor e papel da IA).
 -   **Sem credenciais digitadas por Claude:** logins (VPN USP, YouTube, GitHub) e CAPTCHAs ficam com o autor. Nenhuma fonte ilegal de PDF.
--   **Português do Brasil**, linguagem prática, voltada à beira do leito.
+-   **Português do Brasil, norma culta** (decisão do autor, 10/12/2026): registro formal de livro-texto, sem rebuscamento. Sem contrações e formas coloquiais ("em um", não "num"; "de uma", não "duma"; "para", não "pra"; nada de "a gente").
+-   **Clareza antes de concisão** (decisão do autor, 10/12/2026): o texto corrido explica; os quadros e tabelas resumem. Cada seção abre com a pergunta clínica e por que ela importa; todo conceito é explicado antes de ser usado; cada estudo é apresentado pelo que quis responder e em quem, antes do resultado; cada achado termina com o que significa para a conduta; os parágrafos se ligam uns aos outros. Ao comparar fontes (por exemplo, definições ou critérios de diferentes sociedades), descrever cada uma em texto antes da tabela. Preferir escrever a mais e deixar o autor apontar o que resumir. Doses e unidades: fósforo, magnésio e cálcio em mg/dL com mmol/L entre parênteses; potássio e sódio em mEq/L.
 -   **Identidade visual única:** site, calculadoras, slides e miniaturas seguem `_estilo/identidade-visual.md`. Caixas com significado fixo (Ponto-chave, Na prática, Armadilha, Atenção, Divergência entre diretrizes).
 
 ## Ferramentas
