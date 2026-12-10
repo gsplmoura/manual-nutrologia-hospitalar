@@ -4,9 +4,9 @@ Como o projeto funciona, do estudo de um tema à publicação do capítulo e do 
 
 ## Acesso rápido
 
-- [AccessMedicine: meus favoritos](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites): obras de referência online (acesso institucional USP); lista completa em `_obras-de-referencia.md`
-- [Repositório do manual no GitHub](https://github.com/gsplmoura/manual-nutrologia-hospitalar)
-- Estrutura do manual: `_sumario-planejamento.md` · Obras de referência: `_obras-de-referencia.md` · Diretrizes: `_diretrizes.csv` · Funcionamento técnico: `README.md`
+-   [AccessMedicine: meus favoritos](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites): obras de referência online (acesso institucional USP); lista completa em `_obras-de-referencia.md`
+-   [Repositório do manual no GitHub](https://github.com/gsplmoura/manual-nutrologia-hospitalar)
+-   Estrutura do manual: `_sumario-planejamento.md` · Obras de referência: `_obras-de-referencia.md` · Diretrizes: `_diretrizes.csv` · Funcionamento técnico: `README.md`
 
 ## Objetivo e público
 
@@ -14,24 +14,24 @@ Produzir um manual prático de nutrologia hospitalar, baseado em evidência e ap
 
 ## Produtos
 
-- **Manual** (livro online em Quarto, licença CC BY-NC-ND 4.0): o produto central, publicado capítulo a capítulo.
-- **Calculadoras** interativas, dentro do manual.
-- **Aulas em vídeo** no YouTube, até 25 min, uma por pergunta clínica. Nascem dos capítulos; nem todo capítulo vira vídeo.
+-   **Manual** (livro online em Quarto, licença CC BY-NC-ND 4.0): o produto central, publicado capítulo a capítulo.
+-   **Calculadoras** interativas, dentro do manual.
+-   **Aulas em vídeo** no YouTube, até 25 min, uma por pergunta clínica. Nascem dos capítulos; nem todo capítulo vira vídeo.
 
 O vídeo aponta para o capítulo, e o capítulo incorpora o vídeo.
 
 ## Papéis
 
-- **Autor (Gustavo):** escolhe os temas, aprova cada etapa nos pontos de parada, revisa todo o conteúdo, grava os vídeos e faz os logins (VPN USP, YouTube, GitHub).
-- **Claude:** busca e organiza a literatura, redige rascunhos, implementa e testa calculadoras, prepara slides e textos, faz a pós-produção e executa as publicações depois da confirmação do autor.
+-   **Autor (Gustavo):** escolhe os temas, aprova cada etapa nos pontos de parada, revisa todo o conteúdo, grava os vídeos e faz os logins (VPN USP, YouTube, GitHub).
+-   **Claude:** busca e organiza a literatura, redige rascunhos, implementa e testa calculadoras, prepara slides e textos, faz a pós-produção e executa as publicações depois da confirmação do autor.
 
 ## Hierarquia de fontes
 
 | Tipo de conteúdo | Fonte principal | Observação |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | Fundamentos: anatomia, fisiologia, fisiopatologia, definições | Obras de referência (livros-texto) | Citar capítulo e página |
 | Condutas, indicações, doses e metas | Diretrizes (ASPEN, ESPEN, BRASPEN, NICE e outras pertinentes), na versão mais recente | Livro-texto nunca é a fonte principal para dose ou meta: as edições ficam defasadas em relação às diretrizes |
-| Lacunas ou divergências das diretrizes | Revisões sistemáticas e metanálises; depois, ensaios marcantes | |
+| Lacunas ou divergências das diretrizes | Revisões sistemáticas e metanálises; depois, ensaios marcantes |  |
 | Contexto brasileiro | BRASPEN, ANVISA e normas nacionais | Quando houver diferença de prática ou regulação |
 
 Divergências entre fontes são registradas na tabela de evidências e explicitadas no capítulo.
@@ -52,17 +52,19 @@ Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`. Se a uni
 
 Skill: `capitulo-manual` (em desenvolvimento no piloto da síndrome de realimentação).
 
-1. **Escopo:** listar as perguntas clínicas que o capítulo precisa responder. ⏸
-2. **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (filtrar `_diretrizes.csv` pelo capítulo, buscar os termos no texto das diretrizes e verificar atualizações; ver a seção Diretrizes) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed para a busca; OpenAlex para seguir as citações (quem cita as diretrizes e revisões centrais, e o que elas citam), o que pega publicações recentes que a busca por termos não achou. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
-3. **Lista de referências** proposta, com o papel de cada uma no capítulo. ⏸
-4. **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/` (diretrizes não: ficam só na pasta comum de diretrizes); registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
-   - **Ordem que Claude segue, sem janela para o autor:** (a) OpenAlex (`api.openalex.org`) lista as cópias abertas de cada DOI: editora, PMC, manuscrito aceito em repositório. (b) Se a cópia baixa direto do contêiner (ex.: site do RCPsych), salvar em `/mnt/project-files/` e copiar para o Mac com `device_commit_files`. (c) Artigo do PMC com texto aberto: baixar o texto pela API BioC do NCBI e salvar em `.md`, sem abrir o PDF (a página "Preparing to download" do PMC abre janela de salvar). (d) Senão, navegador do app Claude: abrir o link do PDF; se baixar sozinho, vai para Downloads; se abrir na tela, buscar o arquivo dentro da página e navegar para ele como `application/octet-stream`, o que salva em Downloads sem perguntar (nunca usar link com atributo `download`, que abre a janela de salvar). Depois, copiar para a pasta da unidade, conferir com `cmp` e apagar de Downloads.
-   - **Bloqueios:** sites com verificação do Cloudflare (Elsevier/ScienceDirect, Wiley, JAMA, jahonline) e NICE recusam o Claude; não contornar. Esses ficam para o autor no navegador, junto com os pagos pela VPN USP. O CSV registra, para cada referência, como foi obtida ou por que ficou pendente.
-5. **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI (o OpenAlex confere a lista inteira de uma vez e indica as que têm acesso aberto).
-6. **Diário de fontes e tabela de evidências** em `<unidade>/_privado/estudo/`: cada afirmação importante ligada à fonte, à página ou seção e à força da recomendação; divergências entre diretrizes registradas.
-7. **Rascunho do capítulo** em `.qmd`, no modelo padrão, com `draft: true`.
-8. **Checagem:** todo número, dose e meta conferido contra a fonte; toda referência existente e correta.
-9. **Revisão do autor.** ⏸
+1.  **Escopo:** listar as perguntas clínicas que o capítulo precisa responder. ⏸
+2.  **Busca, seguindo a hierarquia de fontes:** obras de referência para os fundamentos; diretrizes na versão mais recente (filtrar `_diretrizes.csv` pelo capítulo, buscar os termos no texto das diretrizes e verificar atualizações; ver a seção Diretrizes) para condutas, doses e metas; revisões sistemáticas, ensaios marcantes e contexto brasileiro quando couber. Ferramentas: PubMed para a busca; OpenAlex para seguir as citações (quem cita as diretrizes e revisões centrais, e o que elas citam), o que pega publicações recentes que a busca por termos não achou. Conferir se a busca encontra os artigos-chave já conhecidos pelo autor.
+3.  **Lista de referências** proposta, com o papel de cada uma no capítulo. ⏸
+4.  **Textos completos:** acesso aberto (PMC, editora) ou VPN USP com login do autor. PDFs em `<unidade>/_privado/referencias-pdf/` (diretrizes não: ficam só na pasta comum de diretrizes); registro do que foi e do que não foi obtido em `<unidade>/_privado/estudo/textos-completos.csv`.
+    -   **Ordem que Claude segue, sem janela para o autor:** (a) OpenAlex (`api.openalex.org`) lista as cópias abertas de cada DOI: editora, PMC, manuscrito aceito em repositório. (b) Se a cópia baixa direto do contêiner (ex.: site do RCPsych), salvar em `/mnt/project-files/` e copiar para o Mac com `device_commit_files`. (c) Artigo do PMC com texto aberto: baixar o texto pela API BioC do NCBI e salvar em `.md`, sem abrir o PDF (a página "Preparing to download" do PMC abre janela de salvar). (d) Senão, navegador do app Claude: abrir o link do PDF; se baixar sozinho, vai para Downloads; se abrir na tela, buscar o arquivo dentro da página e navegar para ele como `application/octet-stream`, o que salva em Downloads sem perguntar (nunca usar link com atributo `download`, que abre a janela de salvar). Depois, copiar para a pasta da unidade, conferir com `cmp` e apagar de Downloads.
+    -   **Bloqueios:** sites com verificação do Cloudflare (Elsevier/ScienceDirect, Wiley, JAMA, jahonline) que recusam o Claude podem ser acessados pelo navegador. Se não tiver como, eles ficam para o autor no navegador, junto com os pagos pela VPN USP. O CSV registra, para cada referência, como foi obtida ou por que ficou pendente.
+5.  **Referências** no `referencias.bib` da unidade (ou em `referencias-comuns.bib`, se usadas em várias unidades), conferidas no PubMed ou pelo DOI (o OpenAlex confere a lista inteira de uma vez e indica as que têm acesso aberto).
+6.  **Diário de fontes e tabela de evidências** em `<unidade>/_privado/estudo/`: cada afirmação importante ligada à fonte, à página ou seção e à força da recomendação; divergências entre diretrizes registradas.
+7.  **Revisão das perguntas clínicas**, ao fim da leitura: Claude lista as perguntas novas que a literatura sugeriu e as que ficaram sem resposta ou perderam importância; o autor aprova o escopo final antes do rascunho. ⏸
+8.  **Rascunho do capítulo num Claude Doc**, na estrutura do modelo padrão (`_modelo-unidade/modelo-capitulo.qmd`), com as citações legíveis, como "(ASPEN 2020)", ligadas às chaves do `.bib` na tabela de evidências. O `.qmd` ainda não é criado.
+9.  **Checagem no Doc:** todo número, dose e meta conferido contra a fonte; toda referência existente e correta.
+10. **Revisão do autor no Doc:** o autor comenta direto no texto; Claude responde no comentário e edita o Doc até a aprovação. ⏸
+11. **Fechamento:** com o Doc aprovado, Claude gera o `.qmd` (modelo padrão, `draft: true`, chaves de citação, caixas, remissões e identificadores de seção), confere de novo doses e citações contra o Doc aprovado e faz o commit. O `.qmd` é a fonte oficial; o Doc guarda o histórico da discussão.
 
 ### 3. Calculadoras
 
@@ -78,8 +80,8 @@ Remover `draft: true`, incluir o capítulo no `_quarto.yml`, registrar em `novid
 
 Skill prevista: `aula-slides`.
 
-1. **Proposta de vídeos** a partir do capítulo: título em forma de pergunta clínica, objetivos, seções do capítulo cobertas e duração estimada (até 25 min). ⏸
-2. **Slides** a partir de `_estilo/modelo-slides.pptx` ou no Claude com o sistema de design do manual, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`, seguindo `_estilo/identidade-visual.md`. ⏸
+1.  **Proposta de vídeos** a partir do capítulo: título em forma de pergunta clínica, objetivos, seções do capítulo cobertas e duração estimada (até 25 min). ⏸
+2.  **Slides** a partir de `_estilo/modelo-slides.pptx` ou no Claude com o sistema de design do manual, exportados em .pptx ou PDF para `<unidade>/_privado/videos/<video>/slides/`, seguindo `_estilo/identidade-visual.md`. ⏸
 
 ### 6. Gravação
 
@@ -89,9 +91,9 @@ O autor grava no OBS, apresentando os slides. Bitrate moderado: a transferência
 
 Skill prevista: `youtube`.
 
-1. **Pós-produção:** cortes, normalização de áudio e legendas `.srt` geradas a partir da transcrição, revisadas pelo autor (termos técnicos, doses, nomes de fármacos). Vídeo final em `.../final/`. ⏸
-2. **Textos do vídeo e miniatura** em `.../youtube/`: miniatura 1280 × 720 feita com `_estilo/miniatura-youtube.html`; título; descrição (resumo, público-alvo, aviso educacional, link para o capítulo do manual); capítulos com horário conferidos no vídeo final; tags; referências (Vancouver + DOI/link); links para os outros vídeos da playlist do tema. ⏸
-3. **Publicação** pelo YouTube Studio no navegador, com o login do autor. Claude pede confirmação explícita antes de publicar cada vídeo e informa o link ao terminar. ⏸
+1.  **Pós-produção:** cortes, normalização de áudio e legendas `.srt` geradas a partir da transcrição, revisadas pelo autor (termos técnicos, doses, nomes de fármacos). Vídeo final em `.../final/`. ⏸
+2.  **Textos do vídeo e miniatura** em `.../youtube/`: miniatura 1280 × 720 feita com `_estilo/miniatura-youtube.html`; título; descrição (resumo, público-alvo, aviso educacional, link para o capítulo do manual); capítulos com horário conferidos no vídeo final; tags; referências (Vancouver + DOI/link); links para os outros vídeos da playlist do tema. ⏸
+3.  **Publicação** pelo YouTube Studio no navegador, com o login do autor. Claude pede confirmação explícita antes de publicar cada vídeo e informa o link ao terminar. ⏸
 
 ### 8. Ligação de volta
 
@@ -99,35 +101,36 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 
 ## Diretrizes
 
-- **Onde ficam:** `_privado/referencias-pdf/diretrizes/`, uma pasta só, para o manual inteiro. Subpastas: `_superadas/`, `_pediatria/` (fora do escopo) e `_em-elaboracao/` (protocolos de diretrizes ainda não publicadas). Material de estudo do autor sobre as diretrizes (resumos, figuras, recortes) fica em `_privado/estudo/diretrizes/`.
-- **Nome do arquivo:** `tema-SOCIEDADE-ano[-tipo].pdf`, com o tema em português e o vocabulário do sumário (ex.: `uti-ESPEN-2023-pratica.pdf`, `realimentacao-ASPEN-2020-errata.pdf`). Tipo só quando não é a diretriz científica: `pratica`, `resumo`, `errata`, `protocolo`. Em ordem alfabética, as diretrizes de um mesmo tema ficam juntas.
-- **Índice:** `_diretrizes.csv` (vai para o Git; não tem conteúdo protegido). Uma linha por documento: arquivo, tema, sociedade, ano, tipo, situação (vigente, vigente antiga, parcialmente atualizada, superada, em elaboração, a verificar), nota, DOI, PMID, casa principal no manual, capítulos que a diretriz aprofunda, capítulos que ela menciona e data da última verificação.
-- **Mapeamento nos capítulos:** feito pelo texto completo de cada diretriz. O texto extraído fica em `_privado/estudo/diretrizes/texto/` (um `.txt` por PDF, com o mesmo nome), e o script `_privado/projeto/mapear-diretrizes.py` conta, para cada capítulo do sumário, os termos que o caracterizam (em inglês e português, fora da lista de referências). "Aprofunda" = 20 ou mais ocorrências e 15 ou mais por 10 mil palavras; "menciona" = 8 ou mais e 4 ou mais por 10 mil. É um mapa para orientar a busca, não substitui a leitura. Quando o sumário ganhar ou mudar capítulos, atualizar a lista de termos do script e rodar de novo para todas as diretrizes.
-- **Toda diretriz nova** que entrar na pasta: extrair o texto (`pdftotext -layout`), rodar o mapeamento, conferir o resultado e preencher a linha no índice (DOI e PMID conferidos no PubMed).
-- **Ao começar um capítulo:** filtrar o índice pelo capítulo (casa principal, aprofunda e menciona) e procurar os termos do capítulo no texto de todas as diretrizes (`grep -il` em `_privado/estudo/diretrizes/texto/`), para não perder recomendações fora das diretrizes do tema. Fazer também a busca de atualizações abaixo, só para os temas do capítulo.
-- **Busca de atualizações** (a cada seis meses e antes de começar cada capítulo): conferir as páginas oficiais de diretrizes da ESPEN, da ASPEN e da BRASPEN e buscar no PubMed diretrizes publicadas desde a última verificação. Para cada novidade: obter o PDF (acesso aberto ou VPN USP com login do autor), nomear no padrão, mover a versão substituída para `_superadas/`, atualizar o índice (com DOI e PMID conferidos) e a data de verificação, e fazer commit.
+-   **Onde ficam:** `_privado/referencias-pdf/diretrizes/`, uma pasta só, para o manual inteiro. Subpastas: `_superadas/`, `_pediatria/` (fora do escopo) e `_em-elaboracao/` (protocolos de diretrizes ainda não publicadas). Material de estudo do autor sobre as diretrizes (resumos, figuras, recortes) fica em `_privado/estudo/diretrizes/`.
+-   **Nome do arquivo:** `tema-SOCIEDADE-ano[-tipo].pdf`, com o tema em português e o vocabulário do sumário (ex.: `uti-ESPEN-2023-pratica.pdf`, `realimentacao-ASPEN-2020-errata.pdf`). Tipo só quando não é a diretriz científica: `pratica`, `resumo`, `errata`, `protocolo`. Em ordem alfabética, as diretrizes de um mesmo tema ficam juntas.
+-   **Índice:** `_diretrizes.csv` (vai para o Git; não tem conteúdo protegido). Uma linha por documento: arquivo, tema, sociedade, ano, tipo, situação (vigente, vigente antiga, parcialmente atualizada, superada, em elaboração, a verificar), nota, DOI, PMID, casa principal no manual, capítulos que a diretriz aprofunda, capítulos que ela menciona e data da última verificação.
+-   **Mapeamento nos capítulos:** feito pelo texto completo de cada diretriz. O texto extraído fica em `_privado/estudo/diretrizes/texto/` (um `.txt` por PDF, com o mesmo nome), e o script `_privado/projeto/mapear-diretrizes.py` conta, para cada capítulo do sumário, os termos que o caracterizam (em inglês e português, fora da lista de referências). "Aprofunda" = 20 ou mais ocorrências e 15 ou mais por 10 mil palavras; "menciona" = 8 ou mais e 4 ou mais por 10 mil. É um mapa para orientar a busca, não substitui a leitura. Quando o sumário ganhar ou mudar capítulos, atualizar a lista de termos do script e rodar de novo para todas as diretrizes.
+-   **Toda diretriz nova** que entrar na pasta: extrair o texto (`pdftotext -layout`), rodar o mapeamento, conferir o resultado e preencher a linha no índice (DOI e PMID conferidos no PubMed).
+-   **Ao começar um capítulo:** filtrar o índice pelo capítulo (casa principal, aprofunda e menciona) e procurar os termos do capítulo no texto de todas as diretrizes (`grep -il` em `_privado/estudo/diretrizes/texto/`), para não perder recomendações fora das diretrizes do tema. Fazer também a busca de atualizações abaixo, só para os temas do capítulo.
+-   **Busca de atualizações** (a cada seis meses e antes de começar cada capítulo): conferir as páginas oficiais de diretrizes da ESPEN, da ASPEN e da BRASPEN e buscar no PubMed diretrizes publicadas desde a última verificação. Para cada novidade: obter o PDF (acesso aberto ou VPN USP com login do autor), nomear no padrão, mover a versão substituída para `_superadas/`, atualizar o índice (com DOI e PMID conferidos) e a data de verificação, e fazer commit.
 
 ## Regras comuns
 
-- **Cada assunto tem uma única casa.** Os outros capítulos apontam para ela, sem repetir o conteúdo.
-- **Títulos curtos.** Títulos de partes e capítulos aparecem na barra lateral do site: até cerca de 40 caracteres. A descrição mais longa vai no subtítulo do capítulo (`subtitle:` no cabeçalho do `.qmd`), que aparece só na página.
-- **Sem numeração de capítulos nem de seções.** A estrutura vai mudar; remissões são sempre **pelo nome, com link**, nunca "ver capítulo 12" ou "seção 3.2". Vale também para descrições de vídeos e slides.
-  - Capítulo: `[Prevenção e tratamento](../realimentacao/prevencao-tratamento.qmd)`.
-  - Seção: toda seção que possa ser citada recebe um identificador fixo no padrão `{#sec-<unidade>-<assunto>}`, único no livro (ex.: `## Critérios de risco {#sec-realimentacao-criterios}`). Citar com `@sec-realimentacao-criterios`: o Quarto gera o link com o nome atual da seção. O identificador não muda depois de publicado, mesmo que o título mude.
-- **Tudo referenciado.** Doses, valores e metas sempre com referência e conferidos duas vezes. Nenhuma referência sem verificação no PubMed ou pelo DOI.
-- **Material privado nunca vai para o GitHub:** PDFs de referências, notas de estudo, gravações e textos de trabalho ficam em pastas `_privado/`. Na descrição dos vídeos e no manual, só a citação e o DOI/link.
-- **Nada é publicado sem confirmação do autor**, nem no site nem no YouTube.
-- **Uso de IA declarado** no prefácio do manual.
-- **Sem credenciais digitadas por Claude:** logins (VPN USP, YouTube, GitHub) e CAPTCHAs ficam com o autor. Nenhuma fonte ilegal de PDF.
-- **Português do Brasil**, linguagem prática, voltada à beira do leito.
-- **Identidade visual única:** site, calculadoras, slides e miniaturas seguem `_estilo/identidade-visual.md`. Caixas com significado fixo (Ponto-chave, Na prática, Armadilha, Atenção, Divergência entre diretrizes).
+-   **Cada assunto tem uma única casa.** Os outros capítulos apontam para ela, sem repetir o conteúdo.
+-   **Títulos curtos.** Títulos de partes e capítulos aparecem na barra lateral do site: até cerca de 40 caracteres. A descrição mais longa vai no subtítulo do capítulo (`subtitle:` no cabeçalho do `.qmd`), que aparece só na página.
+-   **Sem numeração de capítulos nem de seções.** A estrutura vai mudar; remissões são sempre **pelo nome, com link**, nunca "ver capítulo 12" ou "seção 3.2". Vale também para descrições de vídeos e slides.
+    -   Capítulo: `[Prevenção e tratamento](../realimentacao/prevencao-tratamento.qmd)`.
+    -   Seção: toda seção que possa ser citada recebe um identificador fixo no padrão `{#sec-<unidade>-<assunto>}`, único no livro (ex.: `## Critérios de risco {#sec-realimentacao-criterios}`). Citar com `@sec-realimentacao-criterios`: o Quarto gera o link com o nome atual da seção. O identificador não muda depois de publicado, mesmo que o título mude.
+-   **Tudo referenciado.** Doses, valores e metas sempre com referência e conferidos duas vezes. Nenhuma referência sem verificação no PubMed ou pelo DOI.
+-   **Material privado nunca vai para o GitHub:** PDFs de referências, notas de estudo, gravações e textos de trabalho ficam em pastas `_privado/`. Na descrição dos vídeos e no manual, só a citação e o DOI/link.
+-   **Nada é publicado sem confirmação do autor**, nem no site nem no YouTube.
+-   **Uso de IA declarado** no prefácio do manual.
+-   **Sem credenciais digitadas por Claude:** logins (VPN USP, YouTube, GitHub) e CAPTCHAs ficam com o autor. Nenhuma fonte ilegal de PDF.
+-   **Português do Brasil**, linguagem prática, voltada à beira do leito.
+-   **Identidade visual única:** site, calculadoras, slides e miniaturas seguem `_estilo/identidade-visual.md`. Caixas com significado fixo (Ponto-chave, Na prática, Armadilha, Atenção, Divergência entre diretrizes).
 
 ## Ferramentas
 
 | Ferramenta | Uso |
-|---|---|
+|------------------------------------|------------------------------------|
 | PubMed (conector) | Busca, metadados, verificação de referências, textos do PMC |
 | OpenAlex (conector, gratuito) | Rede de citações, conferência em lote das referências, links de acesso aberto |
+| Claude Docs | Rascunho e revisão dos capítulos com o autor (comentários no texto) antes do `.qmd` final |
 | Elicit (conector) | Busca semântica e extração; a API exige plano pago (Pro), não usado por ora |
 | VPN USP + navegador | Textos completos de acesso institucional (login do autor) |
 | Quarto | Geração do manual (`quarto preview`) |
@@ -141,7 +144,7 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 ## Skills
 
 | Skill | Etapa | Situação |
-|---|---|---|
+|------------------------|------------------------|------------------------|
 | `capitulo-manual` | Estudo e escrita do capítulo | Em desenvolvimento no piloto |
 | `calculadora-manual` | Calculadoras | Prevista |
 | `aula-slides` | Divisão em vídeos e slides | Prevista |
@@ -151,7 +154,7 @@ Cada skill só é criada depois de a etapa ter sido feita ao menos uma vez na pr
 
 ## Pendências
 
-- Ativar o GitHub Pages quando o piloto estiver aprovado. Publicar com `quarto publish gh-pages` (cria o `.nojekyll`, necessário para servir a pasta `_estilo/marca/`).
-- Vinheta dos vídeos. Nome do canal: o próprio título do manual. Identidade visual, selo, modelos de miniatura e de slides já definidos em `_estilo/`.
-- Legendas: padrão = geradas por nós e revisadas pelo autor (a confirmar).
-- Incluir "especialista em Nutrologia" na bio do autor depois do registro do RQE.
+-   Ativar o GitHub Pages quando o piloto estiver aprovado. Publicar com `quarto publish gh-pages` (cria o `.nojekyll`, necessário para servir a pasta `_estilo/marca/`).
+-   Vinheta dos vídeos. Nome do canal: o próprio título do manual. Identidade visual, selo, modelos de miniatura e de slides já definidos em `_estilo/`.
+-   Legendas: padrão = geradas por nós e revisadas pelo autor (a confirmar).
+-   Incluir "especialista em Nutrologia" na bio do autor depois do registro do RQE.
