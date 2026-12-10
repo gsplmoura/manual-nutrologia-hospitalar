@@ -5,7 +5,7 @@ draft: true
 date-modified: last-modified
 ---
 
-<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Pendências do autor: revisão externa e conflitos de interesse. Ao publicar: incluir em _quarto.yml depois de como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
+<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Ao publicar: incluir em _quarto.yml depois de como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
 
 ## Como este manual foi feito {#sec-metodos-como}
 
@@ -34,7 +34,7 @@ Todo número, dose, meta e conduta do texto é ligado a um trecho literal da fon
 
 O autor usou o Claude (Anthropic) como assistente para buscar e organizar a literatura, extrair dados dos textos, redigir rascunhos e fazer a checagem sistemática contra as fontes. Todo o conteúdo foi revisado, discutido e aprovado pelo autor, que é o responsável pelo texto publicado.
 
-<!-- PENDENTE (autor): revisão externa por especialista, se houver. -->
+Não há, por ora, revisão externa por pares: a revisão de conteúdo é feita pelo autor.
 
 ## Como ler as recomendações {#sec-metodos-recomendacoes}
 
@@ -71,4 +71,4 @@ Cada capítulo traz a data de corte da evidência. As diretrizes são verificada
 
 O manual não substitui o julgamento clínico nem os protocolos institucionais. Doses e condutas devem ser conferidas com a bula e com o contexto de cada paciente.
 
-<!-- PENDENTE (autor): declaração de conflitos de interesse. -->
+O autor declara não ter conflitos de interesse.
