@@ -5,6 +5,7 @@ book:
   chapters:
     - index.qmd
     - como-usar.qmd
+    - metodos.qmd
     - licenca-aviso.qmd
     - novidades.qmd
     - part: realimentacao/index.qmd

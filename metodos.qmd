@@ -1,0 +1,74 @@
+---
+title: "Métodos"
+subtitle: "Como o manual foi feito e como ler as recomendações"
+draft: true
+date-modified: last-modified
+---
+
+<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Pendências do autor: revisão externa e conflitos de interesse. Ao publicar: incluir em _quarto.yml depois de como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
+
+## Como este manual foi feito {#sec-metodos-como}
+
+Este manual é uma obra prática, escrita para quem atende o paciente hospitalizado. Ele não é uma revisão sistemática nem uma diretriz. Cada capítulo resume, com fontes explícitas, o que as diretrizes e a melhor evidência disponível dizem sobre perguntas clínicas definidas antes da escrita.
+
+### Fontes
+
+-   **Fundamentos** (fisiologia, fisiopatologia, definições): livros-texto de referência, citados com capítulo e página.
+-   **Condutas, doses e metas:** diretrizes de sociedades (ASPEN, ESPEN, BRASPEN, NICE e outras pertinentes), na versão vigente na data de corte do capítulo.
+-   **Lacunas e divergências:** revisões sistemáticas e ensaios clínicos.
+-   **Contexto brasileiro:** BRASPEN, ANVISA e normas nacionais.
+
+### Busca
+
+Cada capítulo parte de uma revisão estruturada da literatura: critérios de inclusão definidos antes da busca, busca no PubMed com estratégia registrada e rastreamento de citações a partir das diretrizes e revisões centrais. O registro de cada busca (data, termos, número de resultados e de estudos selecionados) é guardado para permitir a atualização. Cada capítulo informa a **data de corte da evidência**.
+
+### Leitura
+
+As diretrizes são lidas na íntegra na parte do tema. Os estudos citados pelo nome, ou que sustentam sozinhos uma afirmação, são lidos na íntegra, com registro de desenho, população, resultados, financiamento e limitações, e com leitura crítica guiada pela ferramenta adequada ao tipo de estudo (RoB 2, AMSTAR 2, QUIPS, QUADAS-2, JBI ou ROBINS-I). Essa leitura crítica orienta a redação das limitações; ela não é uma avaliação formal de risco de viés, que exigiria dois avaliadores independentes.
+
+### Conferência
+
+Todo número, dose, meta e conduta do texto é ligado a um trecho literal da fonte, com a página. Essa ligação é conferida em duas etapas: uma checagem sistemática, afirmação por afirmação, contra a fonte; e a conferência do autor de todas as doses, valores de corte e metas.
+
+### Uso de inteligência artificial
+
+O autor usou o Claude (Anthropic) como assistente para buscar e organizar a literatura, extrair dados dos textos, redigir rascunhos e fazer a checagem sistemática contra as fontes. Todo o conteúdo foi revisado, discutido e aprovado pelo autor, que é o responsável pelo texto publicado.
+
+<!-- PENDENTE (autor): revisão externa por especialista, se houver. -->
+
+## Como ler as recomendações {#sec-metodos-recomendacoes}
+
+O manual não gradua a evidência por conta própria. Ele **informa a graduação da diretriz** que sustenta cada recomendação e a traduz para uma de três categorias, iguais no manual inteiro. A etiqueta traz as duas coisas: por exemplo, "Consenso (ASPEN 2020)" ou "Condicional (ESPEN B)".
+
+| Categoria | O que significa |
+|---|---|
+| **Forte** | Há evidência de boa qualidade, direta para a população. A maioria dos pacientes deve receber a conduta. |
+| **Condicional** | Há evidência, mas limitada, indireta ou inconsistente. A conduta é razoável e pode variar com o paciente e o serviço. |
+| **Consenso** | Baseada sobretudo em opinião de especialistas, boa prática ou estudos observacionais com limitações importantes. |
+| *Prática do autor* | Sem fonte que a sustente diretamente; experiência do autor. Aparece só no quadro "Na prática" e sempre marcada assim. |
+
+: Categorias de recomendação usadas no manual {#tbl-metodos-categorias}
+
+| Sistema de graduação | Forte | Condicional | Consenso |
+|---|---|---|---|
+| ESPEN, sistema SIGN [@wunderle2023espen; @berger2022espenmicronutrients] | A | B; 0 | GPP |
+| NICE CG32 [@nice2006cg32] | A | B; C | D; D(GPP) |
+| GRADE com força da recomendação | Forte, com certeza alta ou moderada | Fraca; ou forte com certeza baixa | Certeza muito baixa ou opinião de especialistas |
+| GRADE só com certeza da evidência [@castro2023braspenuti] | Certeza alta | Certeza moderada ou baixa | Certeza muito baixa |
+| NHMRC [@matthewsrensch2025auspen] | A | B; C | D |
+| Consenso sem graduação [@dasilva2020aspen] | — | — | Todas |
+| RCPsych [@rcpsych2022meed] | — | EB (baseada em evidência) | C (consenso) |
+
+: Equivalência entre os sistemas de graduação das diretrizes e as categorias do manual {#tbl-metodos-equivalencia}
+
+Quando duas diretrizes graduam a mesma conduta de forma diferente, o texto mostra as duas, e o quadro "Divergência entre diretrizes" explica. Quando o manual cita um estudo sem diretriz por trás, ele descreve o estudo (desenho, tamanho, resultado) em vez de dar uma categoria à conduta.
+
+## Atualização {#sec-metodos-atualizacao}
+
+Cada capítulo traz a data de corte da evidência. As diretrizes são verificadas a cada seis meses; quando uma nova versão muda uma recomendação, o capítulo é revisto e a mudança aparece em [Novidades](novidades.qmd).
+
+## Limitações e conflitos de interesse {#sec-metodos-limitacoes}
+
+O manual não substitui o julgamento clínico nem os protocolos institucionais. Doses e condutas devem ser conferidas com a bula e com o contexto de cada paciente.
+
+<!-- PENDENTE (autor): declaração de conflitos de interesse. -->
