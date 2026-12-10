@@ -59,6 +59,22 @@ Em que as diretrizes discordam, qual seguimos e por quê.
 Erro comum e como evitá-lo.
 :::
 
+## Leitura complementar {.unnumbered}
+
+<!-- Curta e hierárquica: o que o leitor deve estudar depois, do mais ao menos relevante. Só fontes alinhadas à conduta do manual; as divergentes ficam no texto e no quadro de divergências. -->
+
+**Livros-texto**
+
+- Obra, capítulo e páginas: o que vale a leitura, em uma linha [@chave].
+
+**Diretrizes**
+
+- Diretriz: o que traz de útil para a prática, em uma linha [@chave].
+
+**Estudos-chave**
+
+- Estudo: por que ler, em uma frase [@chave].
+
 ## Referências {.unnumbered}
 
 ::: {#refs}
