@@ -54,9 +54,9 @@ O manual não gradua a evidência por conta própria. Ele **informa a graduaçã
 | ESPEN, sistema SIGN [@wunderle2023espen; @berger2022espenmicronutrients] | A | B; 0 | GPP |
 | NICE CG32 [@nice2006cg32] | A | B; C | D; D(GPP) |
 | GRADE com força da recomendação | Forte, com certeza alta ou moderada | Fraca; ou forte com certeza baixa | Certeza muito baixa ou opinião de especialistas |
-| GRADE só com certeza da evidência [@castro2023braspenuti] | Certeza alta | Certeza moderada ou baixa | Certeza muito baixa |
+| GRADE só com certeza da evidência [@castro2023braspenuti; @horie2019braspencancer] | Certeza alta | Certeza moderada ou baixa | Certeza muito baixa |
 | NHMRC [@matthewsrensch2025auspen] | A | B; C | D |
-| Consenso sem graduação [@dasilva2020aspen] | — | — | Todas |
+| Consenso sem graduação [@dasilva2020aspen; @boullata2017enteralsafety] | — | — | Todas |
 | RCPsych [@rcpsych2022meed] | — | EB (baseada em evidência) | C (consenso) |
 
 : Equivalência entre os sistemas de graduação das diretrizes e as categorias do manual {#tbl-metodos-equivalencia}

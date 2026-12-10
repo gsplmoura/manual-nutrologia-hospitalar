@@ -11,6 +11,8 @@ A casa das categorias e da tabela de equivalência é a página **Métodos** do 
 | GRADE (BRASPEN UTI 2023) | Quadro 1 (só certeza da evidência); força 1/2 aparece só nas legendas de algumas tabelas |
 | NHMRC (AuSPEN 2025) | Métodos e início das Recomendações: "all statements are graded as Level D evidence unless stated otherwise" |
 | ASPEN 2020 realimentação | Métodos: consenso, sem graduação |
+| GRADE (BRASPEN câncer 2019) | Métodos (p. 5–6 do suplemento): GRADE, só "nível de evidência" (alto, moderado, baixo, muito baixo ou opinião de especialista), como a BRASPEN UTI 2023: aplicar a linha "GRADE só com certeza"; "evidência baixa" = Condicional |
+| ASPEN segurança da nutrição enteral 2017 | Recomendações por evidência disponível e consenso de especialistas, sem graduação formal: Consenso, etiqueta "Consenso (ASPEN 2017)" |
 | RCPsych MEED 2022 | Nota de rodapé 8: EB (evidência) ou C (consenso do grupo) |
 
 ## Regras de aplicação
