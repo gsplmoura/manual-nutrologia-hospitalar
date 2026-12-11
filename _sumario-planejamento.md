@@ -139,7 +139,7 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 -   Doença hepática
 -   Lesão renal aguda e diálise
 -   Pancreatite aguda
--   Hiperglicemia hospitalar e diabetes, incluindo durante a terapia nutricional
+-   Hiperglicemia e diabetes: escopo restrito ao paciente em terapia nutricional (enteral e parenteral): metas e monitorização da glicemia, insulina conforme a via e o padrão de infusão (inclusive insulina na bolsa de NP), hipoglicemia na interrupção da dieta, escolha da fórmula e quando chamar a endocrinologia. O controle glicêmico geral do internado fica com a endocrinologia (decisão do autor, 11/12/2026)
 -   Gestante hospitalizada: hiperêmese gravídica e terapia nutricional na gestação (calc)
 -   Idoso e sarcopenia
 -   Obesidade no hospital e pós-bariátrica (calc)
