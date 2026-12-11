@@ -4,6 +4,8 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 
 ## Como usar
 
+- **Consulta obrigatória:** em todo capítulo, o *ASPEN Adult Nutrition Support Core Curriculum* (4ª ed., 2025) e o *handbook* ASPEN da parte correspondente (Parenteral, 3ª; Enteral, 2ª; Fluids, Electrolytes, and Acid-Base). O texto extraído deles fica em `_privado/estudo/obras-texto/` para busca (`grep -il`).
+
 - **Diretrizes** não entram nesta lista: ficam em `_privado/referencias-pdf/diretrizes/`, com índice em `_diretrizes.csv`.
 
 - **Acesso online institucional** (AccessMedicine e ScienceDirect pela USP): a obra é consultada no navegador, com o login do autor, e não precisa de PDF. Todas estão na lista de [favoritos do AccessMedicine](https://accessmedicine.mhmedical.com/account/MyAccessDetails.aspx?view=MyFavorites).
@@ -36,8 +38,8 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 | [*Clinical Ethics (Jonsen)*](https://accessmedicine.mhmedical.com/book.aspx?bookid=3130) | Ética, fim de vida | 9ª | AccessMedicine (USP) |
 | *Williams Obstetrics* | Gestante hospitalizada | 27ª | AccessMedicine (acesso pela USP a confirmar) |
 | [*Encyclopedia of Human Nutrition* (Caballero)](https://www.sciencedirect.com/referencework/9780323908160/encyclopedia-of-human-nutrition) | Micronutrientes, metabolismo (Parte IV); consulta pontual, não para condutas | 4ª (2023) | ScienceDirect (USP) |
-| *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual | 4ª (2025) | **Prioridade alta**: comprar (loja da ASPEN). A 3ª ed., 2017, está na pasta e serve para fundamentos |
-| *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook | 3ª | **Prioridade alta**: comprar (loja da ASPEN; há pacote com os outros manuais) ou verificar no catálogo da USP |
+| *ASPEN Adult Nutrition Support Core Curriculum* | Base de nutrição clínica; o mais alinhado ao manual. **Consulta obrigatória em todo capítulo** | 4ª (2025) | PDF na pasta (`ASPEN-2025-Adult-Core-Curriculum-4ed.pdf`) |
+| *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook. **Consulta obrigatória em todo capítulo que toque NP** | 3ª (2020) | PDF na pasta (`ASPEN-2020-Parenteral-Nutrition-Handbook-3ed.pdf`) |
 | *Basics in Clinical Nutrition (ESPEN, Sobotka)* | Base de nutrição clínica, visão europeia | 5ª (2019) | PDF a obter |
 | *Tratado de Nutrologia (ABRAN, Ribas-Filho e Zanetta)* | Referência nacional da especialidade | 4ª (2025) | Prioridade média: verificar na Minha Biblioteca (USP). A 3ª ed. (2023) está na pasta |
 | *Nutrição Oral, Enteral e Parenteral na Prática Clínica (Waitzberg)* | Referência nacional em terapia nutricional | 5ª (2017) | PDF a obter |
@@ -52,7 +54,9 @@ Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pesso
 
 | Arquivo | Obra | Uso no manual |
 |---|---|---|
-| `ASPEN-2017-Adult-Core-Curriculum-3ed.pdf` | ASPEN Adult Nutrition Support Core Curriculum, 3ª ed. (2017) | Fundamentos de nutrição clínica; para condutas, conferir a 4ª ed. ou as diretrizes |
+| `ASPEN-2025-Adult-Core-Curriculum-4ed.pdf` | ASPEN Adult Nutrition Support Core Curriculum, 4ª ed. (2025) | **Consulta obrigatória em todo capítulo**: fundamentos e condutas de nutrição clínica |
+| `ASPEN-2020-Parenteral-Nutrition-Handbook-3ed.pdf` | Ayers et al., eds. ASPEN Parenteral Nutrition Handbook, 3ª ed. (2020) | **Consulta obrigatória** na Parte VIII e em todo capítulo que toque NP |
+| `ASPEN-2017-Adult-Core-Curriculum-3ed.pdf` | ASPEN Adult Nutrition Support Core Curriculum, 3ª ed. (2017) | Superada pela 4ª ed.; só para comparar o que mudou |
 | `ASPEN-2020-Fluids-Electrolytes-Acid-Base-Handbook.pdf` | ASPEN Fluids, Electrolytes, and Acid-Base Disorders Handbook (2020) | Parte V |
 | `ASPEN-2019-Enteral-Nutrition-Handbook-2ed.pdf` | ASPEN Enteral Nutrition Handbook, 2ª ed. (2019) | Parte VII |
 | `ASPEN-2022-Nutrition-Focused-Physical-Exam-2ed.pdf` | ASPEN Nutrition-Focused Physical Exam for Adults, 2ª ed. (2022) | Exame físico com foco nutricional |
