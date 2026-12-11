@@ -7,7 +7,7 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 71 capít
 -   **★** marca as unidades da primeira leva (enteral, parenteral, realimentação, disabsorção e falência intestinal).
 -   **(calc)** marca capítulos que terão calculadora associada.
 -   Em cada item, o texto antes dos dois-pontos é o **título curto** (o que aparece na barra lateral, até cerca de 40 caracteres); o que vem depois é a descrição, que vira o subtítulo ou o conteúdo do capítulo.
--   Os capítulos não são numerados aqui: o Quarto numera sozinho ao gerar o livro, e as remissões citam o capítulo pelo nome. Capítulos podem ser movidos, fundidos ou divididos à vontade.
+-   Os capítulos e as seções não são numerados, nem aqui nem no livro (`number-sections: false` no `_quarto.yml`); as remissões citam o capítulo pelo nome, com link. Capítulos podem ser movidos, fundidos ou divididos à vontade.
 -   **Arquivos só nascem quando a escrita começa.** A pasta de uma unidade é criada (a partir de `_modelo-unidade/`) quando o primeiro capítulo dela começa a ser escrito.
 -   **Cada assunto tem uma única casa.** Quando um tema aparece em mais de um lugar, um capítulo tem o conteúdo completo e os outros apontam para ele.
 -   **Depois de publicado, o nome do arquivo de um capítulo não muda**, porque vira o endereço da página (linkado nos vídeos e em favoritos). O título exibido pode mudar à vontade.
