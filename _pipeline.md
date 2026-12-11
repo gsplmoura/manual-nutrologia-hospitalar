@@ -144,6 +144,7 @@ Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atua
 -   **Sem numeração de capítulos nem de seções.** A estrutura vai mudar; remissões são sempre **pelo nome, com link**, nunca "ver capítulo 12" ou "seção 3.2". Vale também para descrições de vídeos e slides.
     -   Capítulo: `[Prevenção e tratamento](../realimentacao/prevencao-tratamento.qmd)`.
     -   Seção: toda seção que possa ser citada recebe um identificador fixo no padrão `{#sec-<unidade>-<assunto>}`, único no livro (ex.: `## Critérios de risco {#sec-realimentacao-criterios}`). Citar com `@sec-realimentacao-criterios`: o Quarto gera o link com o nome atual da seção. O identificador não muda depois de publicado, mesmo que o título mude.
+    -   Tabela: toda tabela recebe legenda e identificador fixo `{#tbl-<unidade>-<assunto>}`, citado com `@tbl-...`. As tabelas de uso à beira do leito (doses, metas, critérios, frequência de exames) são marcadas como candidatas ao apêndice *Consulta rápida*, com um comentário `<!-- consulta-rapida -->` logo acima. O apêndice traz só links, nunca cópias (decisão do autor, 11/12/2026).
 -   **Tudo referenciado.** Doses, valores e metas sempre com referência e conferidos duas vezes. Nenhuma referência sem verificação no PubMed ou pelo DOI.
 -   **Material privado nunca vai para o GitHub:** PDFs de referências, notas de estudo, gravações e textos de trabalho ficam em pastas `_privado/`. Na descrição dos vídeos e no manual, só a citação e o DOI/link.
 -   **Nada é publicado sem confirmação do autor**, nem no site nem no YouTube.

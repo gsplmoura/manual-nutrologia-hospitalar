@@ -168,6 +168,7 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 
 ## Apêndices
 
+-   Consulta rápida: links para as tabelas mais usadas à beira do leito (montado quando houver cerca de três partes prontas)
 -   Abreviações
 -   Tabelas de referência: valores laboratoriais, conversão de unidades, composição de soluções
 -   Referências gerais

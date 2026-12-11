@@ -14,6 +14,7 @@ Formato: data · origem · ideia em uma frase.
 
 | Data | Ideia | Destino |
 |---|---|---|
+| 2026-12-11 | Índice das tabelas mais usadas | Apêndice *Consulta rápida*: página só de links (15 a 25 tabelas de beira de leito), montada quando houver cerca de três partes prontas; tabelas candidatas marcadas desde já (regra no `_pipeline.md`) |
 | 2026-12-08 | Exames de imagem e trânsito intestinal; testes funcionais e de absorção | Dois capítulos novos no início da Parte X: *Testes funcionais e de absorção* e *Imagem e trânsito intestinal* |
 
 ## Descartadas
