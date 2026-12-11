@@ -62,3 +62,12 @@ Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pesso
 | `Ross-2014-Modern-Nutrition-11ed.pdf` | Ross et al. Modern Nutrition in Health and Disease, 11ª ed. (2014) | Micronutrientes e metabolismo |
 | `Caballero-2013-Encyclopedia-Human-Nutrition-3ed.pdf` | Encyclopedia of Human Nutrition, 3ª ed. (Elsevier, 2013) | Micronutrientes. Preferir a 4ª ed. (2023), com acesso online pela USP no ScienceDirect |
 | `Guimaraes-2008-Calculos-Nutricionais.pdf` | Guimarães, Galisa. Cálculos Nutricionais (2008) | Apoio às calculadoras; fórmulas conferidas nas fontes originais |
+| `NASEM-2023-DRI-Energia.pdf` e `NASEM-2023-DRI-Energia-Tabelas.pdf` | National Academies. Dietary Reference Intakes for Energy (2023), relatório e tabelas. DOI 10.17226/26818 | Parte II (gasto energético): equações de gasto energético total por água duplamente marcada |
+
+### Tabelas e produtos (`obras-de-referencia/tabelas-e-produtos/`)
+
+| Arquivo | O que é | Uso |
+|---|---|---|
+| `Tabela-solucoes-comerciais-NP-Brasil.pdf` | Soluções comerciais usadas no Brasil e suas concentrações de eletrólitos | Parte VIII (prescrição de NP) e Parte V |
+| `Bula-Cerne-12.pdf`, `Bula-Trezevit-AB.pdf` | Bulas de multivitamínicos parenterais disponíveis no Brasil | Parte VIII e Parte IV |
+| `Farmacia-Hospitalar-2009-Nutricao-Parenteral.pdf` | Capítulo de farmácia hospitalar sobre NP (2009) | Parte VIII (manipulação); conferir com as diretrizes atuais |
