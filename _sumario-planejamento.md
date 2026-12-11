@@ -1,6 +1,6 @@
 # Manual Prático de Nutrologia Hospitalar — Sumário em planejamento
 
-Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 71 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
+Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 73 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
 
 ## Regras
 
@@ -27,6 +27,9 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 71 capít
     -   Feito (11/12/2026): rascunho em Claude Doc (etapa 2.8) e checagem independente em duas rodadas (etapa 2.9; relatórios em `_privado/estudo/checagem/`). Textos pagos baixados pelo autor e guardados em `_privado/referencias-pdf/`.
     -   **11/12:** pipeline com quatro paradas obrigatórias; paradas 1–3 aprovadas; textos pagos lidos (EFFORT, EFFORT Protein, PRECISe); rascunho completo com a seção de divergências ESPEN × ASPEN × BRASPEN; checagem em 2 rodadas aplicada.
     -   **Próximo passo:** revisão do autor no Claude Doc (parada 4) e decisões da lista curta.
+-   **Estrutura definida:** Nutrição parenteral, pasta futura `parenteral/`.
+    -   Feito (11/12/2026): levantamento de diretrizes, ferramentas ASPEN e livros-texto (PN Handbook 3ª ed., Core Curriculum 4ª ed., Tratado de Nutrologia), proposta de estrutura aprovada pelo autor com 7 capítulos (Claude Doc: https://claude.ai/artifact/4kWiJqM5Wv9DJS8Az5tftN); 10 fontes novas no `_diretrizes.csv`.
+    -   **Próximo passo:** primeiro capítulo, *Indicações e início*, a partir da parada 1 (escopo e perguntas clínicas).
 -   **Diretrizes:** reorganizadas em 9/12/2026 em `_privado/referencias-pdf/diretrizes/`, com índice de versões em `_diretrizes.csv` (regras no `_pipeline.md`). Primeira busca de atualizações em 9/12/2026: 4 diretrizes novas incluídas (BRASPEN bariátrica 2025 e CID-11 2026, ERAS pancreatoduodenectomia 2019, ASPEN cabeça e pescoço 2026); em 10/12/2026 entraram mais 9 (ERAS colorretal 2025, ESPEN ética 2026, ASPEN triagem oncológica 2024, ESPEN diabetes 2025 e fenótipo inflamatório 2026, FOOD-DM 2026, desnutrição em poucos recursos 2025 e 2 erratas). Próxima busca: junho de 2027 ou antes de cada capítulo.
 -   **Identidade visual:** concluída em `_estilo/` (guia, temas do site, selo marcador de página, modelos de slides e de miniatura, fontes) e no sistema de design do Claude (link no guia). Falta só a vinheta dos vídeos.
 -   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades). O site ainda não está no ar: o repositório ainda não foi enviado ao GitHub (o autor faz o primeiro envio pelo GitHub Desktop), e o GitHub Pages só será ativado depois do piloto.
@@ -86,7 +89,6 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Eletrólitos e ácido-base
 
--   Soluções comumente utilizadas na prática clínica
 -   Volemia e fluidos de manutenção: avaliação da volemia e fluidoterapia de manutenção
 -   Distúrbios do sódio: hiponatremia e hipernatremia (calc)
 -   Distúrbios do potássio
@@ -111,11 +113,13 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Nutrição parenteral ★
 
--   Indicações e início: indicações e momento de início
--   Acessos venosos: periférico, central, PICC
--   Componentes e prescrição: bolsas prontas × manipuladas (calc)
--   Monitorização
--   Complicações metabólicas (hiperglicemia; hipertrigliceridemia, com abordagem na seção *Abordagem por problemas*), infecciosas e hepáticas (alteração de enzimas, colestase)
+-   Indicações e início: o que é NP (total, suplementar, periférica, central); quando indicar e quando não indicar; quando iniciar em qualquer cenário (enfermaria, paciente crítico com NP suplementar, cirúrgico, oncológico, pancreatite), com as divergências entre diretrizes e quadro-resumo. Casa única do início da NP; NP intradialítica, NP em cuidados paliativos e NP domiciliar ficam nos capítulos dessas situações
+-   Acessos venosos: periférico × central e limites de osmolaridade; tipos de cateter e escolha; posição da ponta; cuidados; complicações do cateter (infecção de corrente sanguínea, trombose, oclusão, complicações mecânicas)
+-   Componentes da NP: glicose, aminoácidos, emulsões lipídicas, eletrólitos (sais disponíveis no Brasil), vitaminas e oligoelementos, farmaconutrientes e outros aditivos
+-   Bolsas, preparo e administração segura: bolsas prontas × manipuladas; 2 em 1 × 3 em 1; estabilidade e compatibilidade; medicamentos e NP; processo de segurança (prescrição, revisão, manipulação, rotulagem, administração); filtros, equipos, infusão contínua × cíclica; falta de componentes
+-   Prescrição passo a passo: da meta à bolsa; taxa de infusão de glicose, osmolaridade, kcal não proteicas por grama de nitrogênio; início e progressão; situações que mudam a prescrição; exemplos com produtos do Brasil (calc)
+-   Monitorização, transição e suspensão: exames e frequência; ajuste da bolsa; reavaliação diária da indicação; transição para enteral ou via oral e suspensão; como evitar NP prolongada desnecessária
+-   Complicações metabólicas e hepatobiliares: hiperglicemia e hipoglicemia (manejo da insulina em *Hiperglicemia e diabetes*), hipertrigliceridemia (com abordagem em *Hipertrigliceridemia no paciente internado*), distúrbios hidroeletrolíticos, azotemia, oferta excessiva, doença hepática associada à NP, doença óssea metabólica
 
 ### Síndrome de realimentação ★
 
@@ -162,7 +166,7 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 -   **Grande queimado** (Grande queimado): superfície corporal queimada (regra dos nove, Lund-Browder); gasto energético por Curreri, Toronto e Ireton-Jones; reposição volêmica inicial (Parkland/Brooke modificada), a decidir se entra
 -   **Escores** (Triagem; Diagnóstico de desnutrição; Quem está em risco; Paciente crítico): NRS-2002; MUST; NUTRIC; assistente de diagnóstico GLIM; risco de realimentação (critérios NICE e ASPEN)
 -   **Hidroeletrolíticos e ácido-básicos** (seção *Eletrólitos e ácido-base*): ânion gap corrigido pela albumina; delta-delta; compensações esperadas (fórmula de Winter); osmolalidade calculada e gap osmolar; déficit de água livre; sódio corrigido na hiperglicemia; variação de sódio por litro infundido (Adrogué-Madias); cálcio corrigido pela albumina; FENa e fração de excreção de ureia
--   **Nutrição parenteral** (Componentes e prescrição): composição da bolsa (kcal e macronutrientes); taxa de infusão de glicose (mg/kg/min); osmolaridade; relação kcal não proteicas por grama de nitrogênio
+-   **Nutrição parenteral** (Prescrição passo a passo): composição da bolsa (kcal e macronutrientes); taxa de infusão de glicose (mg/kg/min); osmolaridade; relação kcal não proteicas por grama de nitrogênio
 -   **Nutrição enteral** (Prescrição e progressão): vazão para atingir a meta; kcal e proteína entregues; esquema de progressão
 -   **Calorias não nutricionais** (Necessidades de energia e proteína; Paciente crítico): propofol; soros glicosados; citrato
 
@@ -183,4 +187,3 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 6.  Demais partes, na ordem que fizer sentido para a residência.
 
 Em aberto: a seção *Anatomia e fisiologia gastrointestinal* (sobretudo Secreções e fluxos diários) e a seção *Eletrólitos e ácido-base* (eletrólitos e ácido-base) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.
-
