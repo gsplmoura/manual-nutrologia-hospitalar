@@ -13,6 +13,7 @@ Antes de qualquer trabalho, leia, nesta ordem:
 
 Regras que valem sempre:
 
+- Público e escopo: adultos hospitalizados. O manual não trata de população pediátrica (decisão do autor, 11/12/2026).
 - Cada assunto tem uma única casa; os outros capítulos apontam para ela.
 - Tudo referenciado; doses, valores e metas conferidos duas vezes; referências verificadas no PubMed ou pelo DOI. Nunca inventar referências.
 - Material privado (PDFs, notas de estudo, vídeos) só em pastas `_privado/`, que nunca vão para o GitHub. Os PDFs são de uso pessoal do autor: não distribuir.
