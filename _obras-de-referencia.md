@@ -4,7 +4,7 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 
 ## Como usar
 
-- **Consulta obrigatória:** em todo capítulo, o *ASPEN Adult Nutrition Support Core Curriculum* (4ª ed., 2025), o Waitzberg (5ª ed., 2017; referência nacional) e o *handbook* ASPEN da parte correspondente (Parenteral, 3ª; Enteral, 2ª; Fluids, Electrolytes, and Acid-Base). O texto extraído deles fica em `_privado/estudo/obras-texto/` para busca (`grep -il`).
+- **Consulta obrigatória:** em todo capítulo, o *ASPEN Adult Nutrition Support Core Curriculum* (4ª ed., 2025) e o *handbook* ASPEN da parte correspondente (Parenteral, 3ª; Enteral, 2ª; Fluids, Electrolytes, and Acid-Base). O texto extraído deles fica em `_privado/estudo/obras-texto/` para busca (`grep -il`).
 
 - **Diretrizes** não entram nesta lista: ficam em `_privado/referencias-pdf/diretrizes/`, com índice em `_diretrizes.csv`.
 
@@ -42,7 +42,6 @@ Livros-texto usados como base para **fundamentos** (anatomia, fisiologia, fisiop
 | *ASPEN Parenteral Nutrition Handbook* | Parte VIII (nutrição parenteral); par do Enteral Nutrition Handbook. **Consulta obrigatória em todo capítulo que toque NP** | 3ª (2020) | PDF na pasta (`ASPEN-2020-Parenteral-Nutrition-Handbook-3ed.pdf`) |
 | *Basics in Clinical Nutrition (ESPEN, Sobotka)* | Base de nutrição clínica, visão europeia | 5ª (2019) | PDF a obter |
 | *Tratado de Nutrologia (ABRAN, Ribas-Filho e Zanetta)* | Referência nacional da especialidade | 4ª (2025) | Prioridade média: verificar na Minha Biblioteca (USP). A 3ª ed. (2023) está na pasta |
-| *Nutrição Oral, Enteral e Parenteral na Prática Clínica (Waitzberg)* | Referência nacional em terapia nutricional. **Consulta obrigatória em todo capítulo** | 5ª (2017) | Volume 1 (caps. 1–101) em PDF na pasta; **volume 2 (Parte 15 em diante: insuficiências orgânicas, sepse, câncer etc.) a obter** |
 
 Opcionais, com conteúdo já coberto pelo AccessMedicine: Guyton and Hall (15ª, 2025), Boron & Boulpaep (3ª, 2016), Rose & Post (5ª, 2001), Sleisenger and Fordtran (12ª, 2025), Modern Nutrition in Health and Disease (12ª, 2024; a 11ª, 2014, está na pasta).
 
@@ -56,7 +55,6 @@ Em `_privado/referencias-pdf/obras-de-referencia/`, copiados da biblioteca pesso
 |---|---|---|
 | `ASPEN-2025-Adult-Core-Curriculum-4ed.pdf` | ASPEN Adult Nutrition Support Core Curriculum, 4ª ed. (2025) | **Consulta obrigatória em todo capítulo**: fundamentos e condutas de nutrição clínica |
 | `ASPEN-2020-Parenteral-Nutrition-Handbook-3ed.pdf` | Ayers et al., eds. ASPEN Parenteral Nutrition Handbook, 3ª ed. (2020) | **Consulta obrigatória** na Parte VIII e em todo capítulo que toque NP |
-| `Waitzberg-2017-Nutricao-Oral-Enteral-Parenteral-5ed.pdf` | Waitzberg DL, ed. Nutrição Oral, Enteral e Parenteral na Prática Clínica, 5ª ed. (Atheneu, 2017), **só o volume 1** (caps. 1–101) | **Consulta obrigatória em todo capítulo**: referência nacional. Índice de capítulos por página do PDF em `_privado/estudo/obras-texto/Waitzberg-2017-Nutricao-Oral-Enteral-Parenteral-5ed-indice.tsv` |
 | `ASPEN-2017-Adult-Core-Curriculum-3ed.pdf` | ASPEN Adult Nutrition Support Core Curriculum, 3ª ed. (2017) | Superada pela 4ª ed.; só para comparar o que mudou |
 | `ASPEN-2020-Fluids-Electrolytes-Acid-Base-Handbook.pdf` | ASPEN Fluids, Electrolytes, and Acid-Base Disorders Handbook (2020) | Parte V |
 | `ASPEN-2019-Enteral-Nutrition-Handbook-2ed.pdf` | ASPEN Enteral Nutrition Handbook, 2ª ed. (2019) | Parte VII |
