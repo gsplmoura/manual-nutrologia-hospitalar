@@ -15,7 +15,7 @@ book:
   author: "Gustavo Santos Paiva Laender Moura"
   date: today
   date-format: "D [de] MMMM [de] YYYY"
-  site-url: https://gsplmoura.github.io/manual-nutrologia-hospitalar/
+  site-url: https://mpnh.med.br/
   repo-url: https://github.com/gsplmoura/manual-nutrologia-hospitalar
   repo-actions: [issue]
   search: true

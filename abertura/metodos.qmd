@@ -67,3 +67,8 @@ Cada capítulo traz a data de corte da evidência. As diretrizes são verificada
 ## Limitações e conflitos de interesse {#sec-metodos-limitacoes}
 
 As limitações do uso do manual, a declaração de conflitos de interesse e o vínculo institucional do autor estão em [Licença e aviso](licenca-aviso.qmd).
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::

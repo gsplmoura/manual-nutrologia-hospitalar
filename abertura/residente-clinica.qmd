@@ -52,3 +52,8 @@ Comece pelo que a rotina da enfermaria cobra primeiro, que inclui os três itens
 6. *Síndrome de realimentação*: o risco de iniciar qualquer uma delas.
 
 Os demais capítulos podem ser lidos conforme os casos aparecem.
+
+## Referências {.unnumbered}
+
+::: {#refs}
+:::
