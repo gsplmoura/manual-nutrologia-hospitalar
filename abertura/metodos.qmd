@@ -1,11 +1,8 @@
 ---
 title: "Métodos"
 subtitle: "Como o manual foi feito e como ler as recomendações"
-draft: true
 date-modified: last-modified
 ---
-
-<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Ao publicar: incluir em _quarto.yml depois de abertura/como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
 
 ## Como este manual foi feito {#sec-metodos-como}
 
@@ -28,7 +25,7 @@ As diretrizes são lidas na íntegra na parte do tema. Os estudos citados pelo n
 
 ### Conferência
 
-Todo número, dose, meta e conduta do texto é ligado a um trecho literal da fonte, com a página. Essa ligação é conferida em duas etapas: uma checagem sistemática, afirmação por afirmação, contra a fonte; e a conferência do autor de todas as doses, valores de corte e metas.
+Todo número, dose, meta e conduta do texto é ligado a um trecho literal da fonte, com a página. Essa ligação é conferida por uma checagem sistemática, afirmação por afirmação, contra a fonte, feita em sessão separada da redação. Os pontos que exigem julgamento clínico vão para o autor, que revisa o capítulo inteiro antes da publicação.
 
 ### Uso de inteligência artificial
 
@@ -41,7 +38,7 @@ Não há, por ora, revisão externa por pares: a revisão de conteúdo é feita 
 O manual não gradua a evidência por conta própria. Ele **informa a graduação da diretriz** que sustenta cada recomendação e a traduz para uma de três categorias, iguais no manual inteiro. A etiqueta traz as duas coisas: por exemplo, "Consenso (ASPEN 2020)" ou "Condicional (ESPEN B)".
 
 | Categoria | O que significa |
-|---|---|
+|----|----|
 | **Forte** | Há evidência de boa qualidade, direta para a população. A maioria dos pacientes deve receber a conduta. |
 | **Condicional** | Há evidência, mas limitada, indireta ou inconsistente. A conduta é razoável e pode variar com o paciente e o serviço. |
 | **Consenso** | Baseada sobretudo em opinião de especialistas, boa prática ou estudos observacionais com limitações importantes. |
@@ -50,7 +47,7 @@ O manual não gradua a evidência por conta própria. Ele **informa a graduaçã
 : Categorias de recomendação usadas no manual {#tbl-metodos-categorias}
 
 | Sistema de graduação | Forte | Condicional | Consenso |
-|---|---|---|---|
+|----|----|----|----|
 | ESPEN, sistema SIGN [@wunderle2023espen; @berger2022espenmicronutrients] | A | B; 0 | GPP |
 | NICE CG32 [@nice2006cg32] | A | B; C | D; D(GPP) |
 | GRADE com força da recomendação | Forte, com certeza alta ou moderada | Fraca; ou forte com certeza baixa | Certeza muito baixa ou opinião de especialistas |
@@ -69,6 +66,4 @@ Cada capítulo traz a data de corte da evidência. As diretrizes são verificada
 
 ## Limitações e conflitos de interesse {#sec-metodos-limitacoes}
 
-O manual não substitui o julgamento clínico nem os protocolos institucionais. Doses e condutas devem ser conferidas com a bula e com o contexto de cada paciente.
-
-O autor declara não ter conflitos de interesse.
+As limitações do uso do manual, a declaração de conflitos de interesse e o vínculo institucional do autor estão em [Licença e aviso](licenca-aviso.qmd).

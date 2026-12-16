@@ -4,16 +4,17 @@
 book:
   chapters:
     - index.qmd
-    - abertura/como-usar.qmd
-    - abertura/metodos.qmd
-    - abertura/licenca-aviso.qmd
-    - abertura/novidades.qmd
+    - part: "Sobre o manual"
+      chapters:
+        - abertura/como-usar.qmd
+        - abertura/residente-clinica.qmd
+        - abertura/metodos.qmd
+        - abertura/licenca-aviso.qmd
+        - abertura/novidades.qmd
     - part: realimentacao/index.qmd
       chapters:
         - realimentacao/risco.qmd
         - realimentacao/prevencao-tratamento.qmd
-  appendices:
-    - referencias.qmd
 
 website:
   draft-mode: visible

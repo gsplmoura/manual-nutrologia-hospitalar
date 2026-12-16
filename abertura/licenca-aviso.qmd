@@ -8,6 +8,24 @@ Pedidos de adaptação (por exemplo, para protocolos institucionais), sugestões
 
 ## Aviso
 
-O conteúdo tem finalidade educacional. Não substitui a avaliação individual do paciente, o julgamento clínico nem os protocolos da instituição. Doses e condutas devem ser conferidas nas referências citadas e adaptadas a cada caso.
+O conteúdo tem finalidade educacional e não tem fins lucrativos: o acesso é gratuito, sem anúncios nem venda de produtos ou serviços. Não substitui a avaliação individual do paciente, o julgamento clínico nem os protocolos da instituição. Doses e condutas devem ser conferidas nas referências citadas e adaptadas a cada caso.
 
-O conteúdo reflete a visão do autor e não representa posição oficial das instituições às quais ele é vinculado.
+O conhecimento em nutrologia muda com novas evidências. A página [Novidades](novidades.qmd) registra cada atualização; antes de aplicar uma conduta, confira se há diretriz ou estudo mais recente. O autor não se responsabiliza por decisões clínicas tomadas com base neste material.
+
+## Vínculo institucional
+
+O conteúdo reflete a visão do autor e não representa posição oficial das instituições às quais ele é vinculado. O manual não é publicação institucional nem descreve protocolos oficiais desses serviços, e os quadros "Prática do autor" expressam a conduta do autor. O nome das instituições aparece apenas para identificar a afiliação profissional do autor.
+
+Nenhum dado do manual vem de prontuários, bancos de dados, documentos internos ou estatísticas não publicadas do hospital ou de outras instituições. O conteúdo se baseia na literatura publicada, citada em cada capítulo, e na experiência clínica do autor.
+
+## Conflitos de interesse
+
+O autor declara não ter conflitos de interesse relacionados ao conteúdo. O manual não recebe patrocínio nem apoio da indústria. Nomes comerciais de produtos aparecem apenas para identificação e não constituem recomendação de marca.
+
+## Casos clínicos e privacidade
+
+Os casos clínicos usados como exemplo são fictícios, construídos para fins didáticos; qualquer semelhança com pacientes reais é coincidência. O site não usa cookies nem ferramentas de rastreamento próprias; a hospedagem é feita pelo GitHub Pages, sujeito à [política de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Direitos de terceiros
+
+Tabelas e figuras de outras fontes são reproduzidas com a citação de origem e, quando necessário, com a autorização do detentor dos direitos. Se você identificar algum uso indevido, escreva para [gsplmoura@usp.br](mailto:gsplmoura@usp.br).

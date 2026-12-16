@@ -1,0 +1,54 @@
+# Para o residente de clínica médica {.unnumbered}
+
+Este capítulo foi escrito pensando em você, residente de clínica médica. Na enfermaria, no pronto-socorro e na UTI, é muitas vezes você quem prescreve a dieta, passa a sonda e decide se o paciente precisa de nutrição parenteral, nem sempre com um nutrólogo por perto para discutir o caso.
+
+Os números ajudam a entender por quê. Em 2024, o Brasil tinha 6.488 residentes de clínica médica e 23 de nutrologia, cerca de 280 para cada um [@scheffer2024panorama]; o panorama completo da especialidade no país está no [Prefácio](/index.qmd). Com tão poucos nutrólogos em formação, muitos residentes de clínica médica passam pela residência sem um programa de nutrologia no mesmo serviço. O Manual Prático de Nutrologia Hospitalar (MPNH) nasceu, em boa parte, para você: para que tenha à mão o que precisa para conduzir a terapia nutricional com segurança e saiba quando pedir ajuda.
+
+Para organizar o caminho, parti do que a sua residência exige: a matriz de competências dos Programas de Residência Médica em Clínica Médica, aprovada pela Comissão Nacional de Residência Médica (CNRM) na Resolução CNRM nº 5, de 8 de novembro de 2023, que vale para os programas iniciados a partir de 2024 [@brasil2023cnrm5]. Para cada competência com interface na nutrologia, aponto o capítulo que a aborda. Os capítulos ainda em preparação aparecem marcados como *(em preparação)* e ganham o link quando forem publicados.
+
+## A matriz de competências
+
+A matriz organiza a residência de clínica médica em competências esperadas ao fim do primeiro ano (R1) e ao fim do segundo ano (R2) [@brasil2023cnrm5]. Cada item começa com um verbo que indica a profundidade esperada. A resolução não define o escopo dos verbos, mas eu os interpreto da seguinte forma:
+
+- **Dominar:** fazer sozinho, com segurança, da indicação à execução. É o nível mais alto da matriz.
+- **Analisar** e **Avaliar:** compreender e interpretar, discutindo a conduta com o especialista.
+- **Reconhecer:** identificar a situação e saber quando chamar ajuda.
+
+Os verbos dizem quanto do manual o residente de clínica precisa dominar em cada tema. Onde a matriz pede "Dominar", o manual traz o passo a passo da prescrição; nos demais itens, basta saber reconhecer o problema e quando acionar a equipe multiprofissional de terapia nutricional (EMTN).
+
+## O que a matriz pede em terapia nutricional
+
+Três itens tratam diretamente de terapia nutricional, e os três usam o verbo "Dominar" [@brasil2023cnrm5]:
+
+{{< competencias tipo="direta" >}}
+
+A nutrição parenteral é competência do segundo ano, mas o residente pode encontrá-la já no primeiro, nas enfermarias e na UTI.
+
+::: {.callout-tip}
+Esses três itens são o núcleo do que a residência de clínica exige em nutrologia: prescrever a dieta oral; prescrever e conduzir a nutrição enteral; passar e conferir uma sonda; indicar, prescrever e monitorar a nutrição parenteral.
+:::
+
+## Onde mais a nutrologia aparece
+
+Muitas outras competências têm um componente de nutrologia, também coberto pelo MPNH. Os capítulos ainda não publicados aparecem como *(em preparação)*.
+
+{{< competencias tipo="compartilhada" >}}
+
+## O que a matriz não nomeia
+
+A matriz não menciona desnutrição, triagem nutricional, micronutrientes nem síndrome de realimentação [@brasil2023cnrm5]. Esses temas entram pela propedêutica geral (itens 1.1 a 1.3 do R1) e pelas grandes síndromes clínicas (item 3.1 do R1), mas não têm item próprio.
+
+A lacuna pesa na prática. No inquérito brasileiro IBRANUTRI, com 4.000 pacientes internados no SUS, 48,1% estavam desnutridos e 12,5% gravemente desnutridos; menos de 18,8% dos prontuários tinham qualquer registro sobre o estado nutricional, e só 7,3% dos pacientes recebiam terapia nutricional [@waitzberg2001hospital]. Reconhecer a desnutrição é o primeiro passo para todo o resto, e por isso o manual dedica a ela a seção *Avaliação nutricional e necessidades*.
+
+## Por onde começar
+
+Comece pelo que a rotina da enfermaria cobra primeiro, que inclui os três itens com o verbo "Dominar":
+
+1. *Triagem nutricional no hospital* e *Diagnóstico de desnutrição*: quem precisa de atenção nutricional.
+2. *Necessidades de energia e proteína*: quanto oferecer.
+3. *Prescrição da dieta oral* e *Suplementos nutricionais orais*: a primeira via.
+4. Seção *Nutrição enteral*, incluindo *Passagem de sonda*: quando a via oral não basta.
+5. Seção *Nutrição parenteral*: quando o trato gastrointestinal não pode ser usado ou não é suficiente.
+6. *Síndrome de realimentação*: o risco de iniciar qualquer uma delas.
+
+Os demais capítulos podem ser lidos conforme os casos aparecem.

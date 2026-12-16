@@ -4,4 +4,4 @@ Registro do que entrou ou mudou em cada versão, do mais recente para o mais ant
 
 | Data | Versão | O que mudou |
 |------|--------|-------------|
-| 16/12/2026 | 0.1 | Lançamento do site com a abertura: prefácio, como usar este manual, licença e aviso. |
+| 16/12/2026 | 0.1 | Lançamento do site com a abertura: prefácio, como usar este manual, para o residente de clínica médica, métodos, licença e aviso. |

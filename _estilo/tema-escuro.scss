@@ -65,3 +65,8 @@ blockquote { border-left: 3px solid $rosa; color: $cinza-claro; font-family: $he
 .mermaid-js .edgeLabel rect { fill: $fundo !important; }
 .sidebar-logo { max-height: 64px; width: auto; }
 .sidebar-title { font-size: 1.05rem; line-height: 1.3; }
+
+// Rodapé discreto (autor, 16/12/2026)
+.nav-footer {
+  font-size: 0.8rem;
+}

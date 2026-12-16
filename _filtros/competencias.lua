@@ -64,11 +64,11 @@ return {
 
     local linhas = {}
     if tipo == "direta" then
-      table.insert(linhas, "| Ano | Item | Competência | Onde está no manual |")
-      table.insert(linhas, "| --- | --- | --- | --- |")
+      table.insert(linhas, "| Competência | Onde está no manual |")
+      table.insert(linhas, "| --- | --- |")
     else
-      table.insert(linhas, "| Ano | Item | Competência | Interface com a nutrologia | Capítulos |")
-      table.insert(linhas, "| --- | --- | --- | --- | --- |")
+      table.insert(linhas, "| Competência | Interface com a nutrologia | Capítulos |")
+      table.insert(linhas, "| --- | --- | --- |")
     end
 
     local primeira = true
@@ -77,13 +77,14 @@ return {
         primeira = false -- cabeçalho
       else
         local c = dividir(linha, "\t")
-        -- colunas: tipo, ano, item, competencia, interface, capitulos
+        -- colunas: tipo, codigo (ex.: "R1 (4.3) e R2 (3.9)"), competencia, interface, capitulos
         if aparar(c[1] or "") == tipo then
-          local caps = celula_capitulos(c[6] or "", sumarios)
+          local caps = celula_capitulos(c[5] or "", sumarios)
+          local comp = "**" .. c[2] .. ":** " .. c[3]
           if tipo == "direta" then
-            table.insert(linhas, "| " .. c[2] .. " | " .. c[3] .. " | " .. c[4] .. " | " .. caps .. " |")
+            table.insert(linhas, "| " .. comp .. " | " .. caps .. " |")
           else
-            table.insert(linhas, "| " .. c[2] .. " | " .. c[3] .. " | " .. c[4] .. " | " .. c[5] .. " | " .. caps .. " |")
+            table.insert(linhas, "| " .. comp .. " | " .. c[4] .. " | " .. caps .. " |")
           end
         end
       end

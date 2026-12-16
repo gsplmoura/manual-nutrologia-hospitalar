@@ -28,17 +28,21 @@ book:
       light: _estilo/marca/selo.svg
       dark: _estilo/marca/selo-claro.svg
     logo-alt: "Selo do Manual Prático de Nutrologia Hospitalar"
+    # Partes recolhidas na barra lateral; abre só a da página atual
+    collapse-level: 1
   page-footer:
-    center: "Manual Prático de Nutrologia Hospitalar · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Conteúdo educacional: não substitui avaliação individual nem protocolos institucionais."
+    center: "Manual Prático de Nutrologia Hospitalar · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · [Conteúdo educacional, sem fins lucrativos: não substitui avaliação individual nem protocolos institucionais](/abertura/licenca-aviso.qmd)."
   # Sumário PUBLICADO: só entra aqui o que já foi revisado e liberado.
   # O sumário completo (com rascunhos) está em _quarto-rascunho.yml.
   chapters:
     - index.qmd
-    - abertura/como-usar.qmd
-    - abertura/licenca-aviso.qmd
-    - abertura/novidades.qmd
-  appendices:
-    - referencias.qmd
+    - part: "Sobre o manual"
+      chapters:
+        - abertura/como-usar.qmd
+        - abertura/residente-clinica.qmd
+        - abertura/metodos.qmd
+        - abertura/licenca-aviso.qmd
+        - abertura/novidades.qmd
 
 # Tabela de competências da CNRM (capítulo Para o residente de clínica médica)
 shortcodes:
