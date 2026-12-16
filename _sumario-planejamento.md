@@ -85,7 +85,7 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 ### Micronutrientes e suas deficiências
 
 -   Princípios: quando dosar, interpretação na inflamação, reposição empírica
--   Tiamina e outras vitaminas do complexo B: beribéri, Wernicke, pelagra
+-   Tiamina e outras vitaminas do complexo B: beribéri (úmido, seco e gastrointestinal), Wernicke, pelagra. Abordar o beribéri gastrointestinal (acidose lática com náuseas, vômitos e dor abdominal intensa; Friedli 2018, citado na realimentação), pedido do autor em 16/12.
 -   Vitamina B12 e folato
 -   Vitaminas lipossolúveis: A, D, E e K
 -   Vitamina C
