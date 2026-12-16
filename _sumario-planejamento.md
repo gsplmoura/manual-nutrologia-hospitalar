@@ -1,6 +1,6 @@
 # Manual Prático de Nutrologia Hospitalar — Sumário em planejamento
 
-Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 73 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
+Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 79 capítulos, calculadoras e apêndices. Para mudar a estrutura, edite este arquivo.
 
 ## Regras
 
@@ -18,7 +18,7 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 73 capít
     -   Feito: levantamento preliminar de referências em `realimentacao/_privado/estudo/referencias-preliminares.md`.
     -   Feito: perguntas clínicas dos dois capítulos aprovadas (etapa 2.1, 09/12/2026), em `realimentacao/_privado/estudo/perguntas-clinicas.md`.
     -   Feito: busca completa e lista de referências aprovadas (etapas 2.2–2.3, 09/12/2026), em `realimentacao/_privado/estudo/lista-referencias-proposta.md` (notas em `busca-notas.md`).
-    -   Feito (10/12/2026, método revisto): página Métodos (`metodos.qmd`, rascunho); busca registrada com data de corte em `busca.md` e triagem de 211 artigos; 16 fichas de leitura crítica de nível A em `fichas/`; leitura integral de 11 diretrizes com página e categoria de cada recomendação em `diretrizes-recomendacoes.md`; tabela de evidências corrigida.
+    -   Feito (10/12/2026, método revisto): página Métodos (`abertura/metodos.qmd`, rascunho); busca registrada com data de corte em `busca.md` e triagem de 211 artigos; 16 fichas de leitura crítica de nível A em `fichas/`; leitura integral de 11 diretrizes com página e categoria de cada recomendação em `diretrizes-recomendacoes.md`; tabela de evidências corrigida.
     -   Feito (10/12/2026): rascunho dos dois capítulos no Claude Doc, reescrito com mais contexto (norma culta, eletrólitos em mg/dL); duas rodadas de checagem independente por agentes (etapa 9; 198 itens na 2ª rodada, sem erro de dose, unidade ou ponto de corte), relatórios em `/mnt/project-files/realimentacao/estudo/checagem/`; seção Leitura complementar.
     -   **Próximo passo:** etapa 10 — revisão do autor no Claude Doc e decisão sobre a lista curta (doses de fósforo e magnésio de Reber × Handbook, definição de risco moderado); depois passar o texto aprovado para os `.qmd` (etapa 11).
 -   **Em escrita:** Necessidades de energia e proteína, pasta `avaliacao-nutricional/` (criada em 10/12/2026; capítulo futuro `energia-proteina.qmd`).
@@ -31,6 +31,8 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 73 capít
     -   Feito (11/12/2026): levantamento de diretrizes, ferramentas ASPEN e livros-texto (PN Handbook 3ª ed., Core Curriculum 4ª ed., Tratado de Nutrologia), proposta de estrutura aprovada pelo autor com 7 capítulos (Claude Doc: https://claude.ai/artifact/4kWiJqM5Wv9DJS8Az5tftN); 10 fontes novas no `_diretrizes.csv`.
     -   *Indicações e início* (11/12): paradas 1 e 2 aprovadas; busca em PubMed, OpenAlex e LILACS; nível A lido (8 fichas, diretrizes e livros), tabela de evidências e `referencias.bib`; parada 3 (perguntas revistas e esboço) enviada.
     -   **Próximo passo:** OK do autor na parada 3 e rascunho em Claude Doc.
+    -   *Acessos venosos* (15/12): parada 1 aprovada (escopo em `parenteral/_privado/estudo/acessos-perguntas-clinicas.md`). Busca (PubMed, OpenAlex, LILACS) feita em 15/12; parada 2 (lista de referências) enviada, em `parenteral/_privado/estudo/acessos/`. **Próximo passo:** OK do autor na lista e downloads.
+-   **Competências da residência de clínica médica (14/12/2026):** a Resolução CNRM nº 5/2023 foi mapeada item a item (versão anotada em `_privado/referencias-pdf/Legislação/`). Daí vieram: cinco capítulos de terapia nutricional oral, *Passagem de sonda*, *Doença inflamatória intestinal*, *Doenças neurológicas*, o escopo ampliado de *Doença renal e terapia renal substitutiva* e o capítulo de abertura *Para o residente de clínica médica*. Transtornos alimentares ficam fora do manual (decisão do autor).
 -   **Diretrizes:** reorganizadas em 9/12/2026 em `_privado/referencias-pdf/diretrizes/`, com índice de versões em `_diretrizes.csv` (regras no `_pipeline.md`). Primeira busca de atualizações em 9/12/2026: 4 diretrizes novas incluídas (BRASPEN bariátrica 2025 e CID-11 2026, ERAS pancreatoduodenectomia 2019, ASPEN cabeça e pescoço 2026); em 10/12/2026 entraram mais 9 (ERAS colorretal 2025, ESPEN ética 2026, ASPEN triagem oncológica 2024, ESPEN diabetes 2025 e fenótipo inflamatório 2026, FOOD-DM 2026, desnutrição em poucos recursos 2025 e 2 erratas). Próxima busca: junho de 2027 ou antes de cada capítulo.
 -   **Identidade visual:** concluída em `_estilo/` (guia, temas do site, selo marcador de página, modelos de slides e de miniatura, fontes) e no sistema de design do Claude (link no guia). Falta só a vinheta dos vídeos.
 -   **Publicado:** abertura (prefácio, como usar, licença e aviso, novidades). O site ainda não está no ar: o repositório ainda não foi enviado ao GitHub (o autor faz o primeiro envio pelo GitHub Desktop), e o GitHub Pages só será ativado depois do piloto.
@@ -38,8 +40,11 @@ Este arquivo é a **fonte oficial da estrutura do manual**: 12 partes, 73 capít
 
 ## Abertura
 
+Arquivos em `abertura/`, exceto o prefácio, que é o `index.qmd` da raiz (o Quarto exige a página inicial na raiz).
+
 -   Prefácio
 -   Como usar este manual
+-   Para o residente de clínica médica: a interface da clínica médica com a nutrologia a partir da matriz de competências da CNRM (Resolução CNRM nº 5/2023); cada competência remete ao capítulo que a aborda, com aviso nos capítulos ainda em preparação
 -   Licença (CC BY-NC-ND 4.0) e aviso de uso educacional
 -   Novidades: registro de versões
 
@@ -69,12 +74,12 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 -   Ingestão oral insuficiente e inapetência
 -   Perda de peso involuntária: no paciente internado
 -   Náuseas e vômitos
--   Disfagia
+-   Disfagia: avaliação e conduta (consistência da dieta em *Modificação de consistência*)
 -   Distensão abdominal
 -   Diarreia
 -   Constipação
 -   Ostomia de alto débito: estimativa de perdas e reposição
--   Hipoalbuminemia: etiologias e investigação (o uso da albumina como marcador nutricional fica em *Marcadores laboratoriais*, na seção *Avaliação nutricional e necessidades*)
+-   Hipoalbuminemia: etiologias e investigação, incluindo a síndrome nefrótica como diagnóstico diferencial (manejo nutricional em *Doença renal e terapia renal substitutiva*) (o uso da albumina como marcador nutricional fica em *Marcadores laboratoriais*, na seção *Avaliação nutricional e necessidades*)
 -   Hipertrigliceridemia no paciente internado: propofol, emulsões lipídicas, risco de pancreatite
 
 ### Micronutrientes e suas deficiências
@@ -100,13 +105,17 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 
 ### Terapia nutricional oral
 
--   Dietas hospitalares e modificação de consistência
+-   Prescrição da dieta oral: tipos de dieta hospitalar, como escrever a prescrição, progressão e quando liberar a dieta
+-   Dietas terapêuticas: hipossódica, para diabetes, renal e hepática; restrições sem evidência que reduzem a ingestão
+-   Jejum: jejum para exames, procedimentos e cirurgia (casa única; *Paciente cirúrgico* aponta para cá)
+-   Modificação de consistência: IDDSI e consenso FOOD-DM (*Disfagia* aponta para cá)
 -   Suplementos nutricionais orais: quando e como
 
 ### Nutrição enteral ★
 
 -   Indicações e início: indicações, contraindicações e momento de início
 -   Vias de acesso: sondas, gastrostomia, jejunostomia
+-   Passagem de sonda: técnica à beira do leito, complicações, confirmação da posição e leitura da radiografia, conduta quando a passagem falha
 -   Escolha da fórmula
 -   Prescrição e progressão (calc)
 -   Complicações: diarreia, resíduo gástrico elevado, broncoaspiração, obstrução
@@ -139,11 +148,13 @@ Critério: o que chega como motivo de interconsulta para a nutrologia. Capítulo
 ### Situações clínicas específicas
 
 -   Paciente crítico (calc)
--   Paciente cirúrgico: jejum, ERAS, pré-habilitação
+-   Paciente cirúrgico: ERAS e pré-habilitação (jejum em *Jejum*, na seção *Terapia nutricional oral*)
 -   Grande queimado (calc)
 -   Doença hepática
--   Lesão renal aguda e diálise
+-   Doença renal e terapia renal substitutiva: lesão renal aguda, doença renal crônica não dialítica, síndrome nefrótica, terapia renal substitutiva
 -   Pancreatite aguda
+-   Doença inflamatória intestinal: desnutrição e sarcopenia, nutrição enteral exclusiva, nutrição parenteral na doença grave ou com fístula, deficiências de micronutrientes
+-   Doenças neurológicas: AVC, ELA, Parkinson e demência avançada; momento da gastrostomia; quando não indicar sonda (disfagia em *Disfagia*)
 -   Hiperglicemia e diabetes: escopo restrito ao paciente em terapia nutricional (enteral e parenteral): metas e monitorização da glicemia, insulina conforme a via e o padrão de infusão (inclusive insulina na bolsa de NP), hipoglicemia na interrupção da dieta, escolha da fórmula e quando chamar a endocrinologia. O controle glicêmico geral do internado fica com a endocrinologia (decisão do autor, 11/12/2026)
 -   Gestante hospitalizada: hiperêmese gravídica e terapia nutricional na gestação (calc)
 -   Idoso e sarcopenia
@@ -180,11 +191,18 @@ Cada calculadora traz a fórmula visível, a referência, as limitações e um a
 
 ## Ordem de trabalho proposta
 
-1.  **Síndrome de realimentação** (piloto): curta e autocontida, testa o pipeline inteiro (capítulo, calculadora, vídeo, publicação) num tema pequeno.
-2.  **Necessidades de energia e proteína** (seção *Avaliação nutricional e necessidades*), com as calculadoras de gasto energético: a prescrição de enteral e de parenteral depende dele.
-3.  **Nutrição parenteral.**
-4.  **Nutrição enteral.**
-5.  **Disabsorção e falência intestinal**, que se apoia nas seções *Anatomia e fisiologia gastrointestinal*, *Eletrólitos e ácido-base*, *Nutrição enteral* e *Nutrição parenteral*.
-6.  Demais partes, na ordem que fizer sentido para a residência.
+**Prioridade até 26/02/2027 (decisão do autor, 15/12/2026):** os 21 capítulos das 10 aulas do estágio do R1 de clínica médica na nutrologia passam na frente dos demais. Lista completa e situação em `_privado/Estágio R1 Clínica Médica/prioridade-capitulos.md`; programa das aulas em `programa-aulas-10-dias.md`, na mesma pasta. Ordem:
 
-Em aberto: a seção *Anatomia e fisiologia gastrointestinal* (sobretudo Secreções e fluxos diários) e a seção *Eletrólitos e ácido-base* (eletrólitos e ácido-base) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto.
+1.  Os que já têm rascunho e só esperam a revisão do autor: *Indicações e início* (NP), *Necessidades de energia e proteína*, *Quem está em risco* e *Prevenção e tratamento* (realimentação).
+2.  **Nutrição parenteral**, os demais seis capítulos (aulas 1 a 3).
+3.  **Nutrição enteral:** *Indicações e início*, *Escolha da fórmula*, *Prescrição e progressão*, *Complicações*, *Medicamentos por sonda* (aulas 4 e 5).
+4.  **Terapia nutricional oral:** *Prescrição da dieta oral*, *Suplementos nutricionais orais* (aula 6).
+5.  *Vias de acesso* e *Passagem de sonda* (aula 7).
+6.  *Triagem nutricional no hospital* e *Diagnóstico de desnutrição* (aula 8).
+
+Depois de fevereiro:
+
+1.  **Disabsorção e falência intestinal**, que se apoia nas seções *Anatomia e fisiologia gastrointestinal*, *Eletrólitos e ácido-base*, *Nutrição enteral* e *Nutrição parenteral*.
+2.  Demais partes, na ordem que fizer sentido para a residência.
+
+Em aberto: a seção *Anatomia e fisiologia gastrointestinal* (sobretudo Secreções e fluxos diários) e a seção *Eletrólitos e ácido-base* (eletrólitos e ácido-base) são pré-requisito de vários temas da primeira leva. Vale decidir se entram logo depois do piloto. A seção *Eletrólitos e ácido-base* terá visão global dos distúrbios hidroeletrolíticos, não só a interface com a terapia nutricional: a EMTN acompanha muitos desses distúrbios, e sem a visão geral tudo vira "realimentação" (decisão do autor, 14/12/2026).

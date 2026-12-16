@@ -5,7 +5,7 @@ draft: true
 date-modified: last-modified
 ---
 
-<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Ao publicar: incluir em _quarto.yml depois de como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
+<!-- Rascunho aprovado em linhas gerais pelo autor em 10/12/2026. Ao publicar: incluir em _quarto.yml depois de abertura/como-usar.qmd e ligar a nota "Sobre a elaboração" do prefácio a esta página. -->
 
 ## Como este manual foi feito {#sec-metodos-como}
 

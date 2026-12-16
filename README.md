@@ -21,7 +21,7 @@ Para liberar um capítulo:
 
 1. Remova `draft: true` do cabeçalho do capítulo.
 2. Inclua o capítulo (e a parte, se for o primeiro dela) em `_quarto.yml`.
-3. Registre a mudança em `novidades.qmd` e atualize o andamento em `_sumario-planejamento.md`.
+3. Registre a mudança em `abertura/novidades.qmd` e atualize o andamento em `_sumario-planejamento.md`.
 
 Depois de publicado, **o nome do arquivo de um capítulo não muda**: ele é o endereço da página, linkado nos vídeos e em favoritos. O título exibido pode mudar à vontade.
 

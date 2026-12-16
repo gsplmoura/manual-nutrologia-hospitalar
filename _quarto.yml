@@ -34,11 +34,15 @@ book:
   # O sumário completo (com rascunhos) está em _quarto-rascunho.yml.
   chapters:
     - index.qmd
-    - como-usar.qmd
-    - licenca-aviso.qmd
-    - novidades.qmd
+    - abertura/como-usar.qmd
+    - abertura/licenca-aviso.qmd
+    - abertura/novidades.qmd
   appendices:
     - referencias.qmd
+
+# Tabela de competências da CNRM (capítulo Para o residente de clínica médica)
+shortcodes:
+  - _filtros/competencias.lua
 
 bibliography:
   - referencias-comuns.bib

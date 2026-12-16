@@ -4,10 +4,10 @@
 book:
   chapters:
     - index.qmd
-    - como-usar.qmd
-    - metodos.qmd
-    - licenca-aviso.qmd
-    - novidades.qmd
+    - abertura/como-usar.qmd
+    - abertura/metodos.qmd
+    - abertura/licenca-aviso.qmd
+    - abertura/novidades.qmd
     - part: realimentacao/index.qmd
       chapters:
         - realimentacao/risco.qmd

@@ -1,0 +1,22 @@
+tipo	ano	item	competencia	interface	capitulos
+direta	R1	3.11	Dominar a prescrição de dieta oral e a técnica de nutrição enteral em pacientes hospitalizados		Seção Terapia nutricional oral; Seção Nutrição enteral
+direta	R1	3.12	Dominar a técnica de introdução de sondas gástrica e enteral		Vias de acesso; Passagem de sonda
+direta	R2	2.1	Dominar a indicação, as complicações, o controle e a técnica de nutrição parenteral		Seção Nutrição parenteral=parenteral/index.qmd
+compartilhada	R1	1.1 a 1.3	Anamnese, exame físico, exames complementares e diagnóstico	Triagem, diagnóstico de desnutrição, exame físico nutricional, marcadores laboratoriais	Triagem nutricional no hospital; Diagnóstico de desnutrição; Exame físico com foco nutricional; Marcadores laboratoriais
+compartilhada	R1	1.7; 2.1.3; 4.4	Paciente crítico, ventilação mecânica e sepse	Metas de energia e proteína, nutrição enteral precoce, nutrição parenteral suplementar, calorias do propofol	Paciente crítico; Necessidades de energia e proteína
+compartilhada	R1	2.3.2 a 2.3.4	Afecções gastrointestinais, diarreia, constipação e doenças inflamatórias intestinais	Abordagem dos sintomas, disabsorção, terapia nutricional na DII	Diarreia; Constipação; Náuseas e vômitos; Doença inflamatória intestinal; Seção Disabsorção e falência intestinal
+compartilhada	R1	2.4.2; 4.8	Doença renal aguda e crônica	Proteína, eletrólitos e terapia nutricional na terapia renal substitutiva	Doença renal e terapia renal substitutiva
+compartilhada	R1	3.1	Grandes síndromes clínicas	Desnutrição, sarcopenia e síndrome de realimentação	Diagnóstico de desnutrição; Idoso e sarcopenia; Seção Síndrome de realimentação=realimentacao/index.qmd
+compartilhada	R1	3.6	Acesso venoso central	Escolha e cuidados do cateter para nutrição parenteral	Acessos venosos
+compartilhada	R1	3.7; 3.13	Reposição volêmica, distúrbios hidroeletrolíticos e ácido-básicos, gasometria	Distúrbios hidroeletrolíticos do paciente em terapia nutricional e com perdas gastrointestinais	Seção Eletrólitos e ácido-base; Seção Síndrome de realimentação=realimentacao/index.qmd
+compartilhada	R1; R2	4.3; 3.9	Hiper e hipoglicemia; diabetes	Glicemia e insulina no paciente em nutrição enteral ou parenteral	Hiperglicemia e diabetes
+compartilhada	R1	4.6	Doenças hematológicas e coagulação	Anemias carenciais e deficiência de vitamina K	Ferro no paciente internado; Vitamina B12 e folato; Vitaminas lipossolúveis
+compartilhada	R1; R2	4.9; 4.10; 3.8	Doenças neurológicas, AVC e neuropatias	Disfagia, gastrostomia, neuropatias carenciais	Disfagia; Doenças neurológicas; Tiamina e outras vitaminas do complexo B
+compartilhada	R1; R2	4.12; 2.2	Neoplasias e cuidados paliativos	Terapia nutricional no câncer e no fim de vida	Oncologia e cuidados paliativos
+compartilhada	R2	1.10	Abstinência de substâncias psicoativas	Tiamina e encefalopatia de Wernicke no alcoolismo	Tiamina e outras vitaminas do complexo B
+compartilhada	R2	2.3; 2.4	Prescrição e farmacologia	Medicamentos por sonda, compatibilidade com a nutrição parenteral, calorias não nutricionais	Medicamentos por sonda; Bolsas, preparo e administração segura
+compartilhada	R2	3.2	Hepatopatias e doenças do pâncreas	Terapia nutricional na cirrose e na pancreatite, insuficiência pancreática exócrina	Doença hepática; Pancreatite aguda; Síndromes disabsortivas
+compartilhada	R2	3.10	Envelhecimento	Sarcopenia, disfagia e desnutrição no idoso	Idoso e sarcopenia
+compartilhada	R2	4.5; 4.6	Comunicação em cuidados paliativos; desprescrição de medidas invasivas	Não iniciar ou suspender nutrição e hidratação artificiais	Ética e legislação; Oncologia e cuidados paliativos
+compartilhada	R1	5.2; 5.4; 5.6; 5.7; 5.9	Prontuário, alta, consentimento, assistência farmacêutica e SUS	Registro do diagnóstico nutricional, alta com terapia nutricional, acesso a fórmulas	Terapia nutricional domiciliar; Ética e legislação
+compartilhada	R2	4.2; 4.7	Prevenção de infecções; liderança de equipe multidisciplinar	Infecção de cateter, contaminação de dietas, trabalho com a EMTN	Acessos venosos; A EMTN e a interconsulta de nutrologia

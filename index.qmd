@@ -1,6 +1,12 @@
 # Prefácio {.unnumbered}
 
-Este manual reúne, de forma prática e baseada em evidência, os temas centrais da nutrologia hospitalar. Foi escrito para residentes de nutrologia e de clínica médica, especialmente os que trabalham em hospitais sem equipe multidisciplinar de terapia nutricional (EMTN) ou sem nutrólogos.
+Este manual reúne, de forma prática e baseada em evidência, os temas centrais da nutrologia hospitalar.
+
+O Brasil tem 1.459 nutrólogos com título registrado, 0,7 para cada 100 mil habitantes, 57% deles nas capitais [@cfm2026demografia]. A formação pela residência é pequena: entre 2018 e 2024, foram ocupadas 65 vagas de primeiro ano em nutrologia, 11 delas em 2024, enquanto a clínica médica ocupou 3.384 só naquele ano [@scheffer2024panorama]. Na maior parte dos hospitais, quem conduz a terapia nutricional é o clínico, o intensivista ou o cirurgião, muitas vezes sem um nutrólogo para consultar.
+
+Este manual quer ser apoio para quem está nessa posição: os residentes de nutrologia, poucos e espalhados pelo país; os residentes de clínica médica que não têm um nutrólogo a quem recorrer; e os médicos e demais profissionais de saúde que conduzem a terapia nutricional sem esse suporte.
+
+Ele nasce da rotina da Equipe Multiprofissional de Terapia Nutricional do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, hospital de alta complexidade e referência em reabilitação intestinal, e da formação dos residentes de nutrologia e de clínica médica que passam por ela.
 
 O manual é publicado aos poucos: cada capítulo entra no ar depois de revisado. Alguns capítulos têm uma aula em vídeo associada e calculadoras interativas.
 
@@ -14,5 +20,3 @@ O texto é redigido com auxílio de inteligência artificial e revisado integral
 **Gustavo Santos Paiva Laender Moura** é médico assistente da Divisão de Nutrologia do Departamento de Clínica Médica do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo (HCFMRP-USP), onde é coordenador clínico da Equipe Multiprofissional de Terapia Nutricional (EMTN) e integra a supervisão do programa de residência médica em Nutrologia. Fez residência em Clínica Médica no Hospital de Base do Distrito Federal e complementação especializada em Nutrologia no HCFMRP-USP. É doutor em Clínica Médica pela Universidade de São Paulo.
 
 [Currículo Lattes](http://lattes.cnpq.br/2859058478778022) · Contato: [gsplmoura@usp.br](mailto:gsplmoura@usp.br)
-
-<!-- TODO: completar o prefácio (motivação do manual). -->

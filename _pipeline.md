@@ -57,7 +57,7 @@ Fora dessas paradas, Claude faz os passos sozinho, inclusive as checagens.
 
 ### 1. Planejamento
 
-Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`. Se a unidade ainda não existe, criar a pasta a partir de `_modelo-unidade/`.
+Escolher o próximo capítulo ou unidade em `_sumario-planejamento.md`, seguindo a seção *Ordem de trabalho proposta* (até 26/02/2027, vale a prioridade do estágio do R1 de clínica médica, listada em `_privado/Estágio R1 Clínica Médica/prioridade-capitulos.md`). Se a unidade ainda não existe, criar a pasta a partir de `_modelo-unidade/`.
 
 ### 2. Estudo e escrita do capítulo
 
@@ -102,7 +102,7 @@ Fórmula visível, referência, limitações e aviso de uso. Implementação int
 
 ### 4. Publicação do capítulo
 
-Remover `draft: true`, incluir o capítulo no `_quarto.yml`, registrar em `novidades.qmd` e atualizar o andamento em `_sumario-planejamento.md`. Claude faz o commit; o autor envia pelo GitHub Desktop (Push origin). Depois de publicado, o nome do arquivo do capítulo não muda.
+Remover `draft: true`, incluir o capítulo no `_quarto.yml`, preencher o caminho do arquivo na coluna `capitulos` de `_dados/competencias-r5.tsv` se o capítulo for casa de alguma competência da CNRM (o capítulo *Para o residente de clínica médica* passa a mostrar o link), registrar em `abertura/novidades.qmd` e atualizar o andamento em `_sumario-planejamento.md`. Claude faz o commit; o autor envia pelo GitHub Desktop (Push origin). Depois de publicado, o nome do arquivo do capítulo não muda.
 
 ### 5. Aula: divisão em vídeos e slides
 
@@ -125,7 +125,7 @@ Skill prevista: `youtube`.
 
 ### 8. Ligação de volta
 
-Incorporar o vídeo no capítulo, registrar em `novidades.qmd` e publicar a atualização.
+Incorporar o vídeo no capítulo, registrar em `abertura/novidades.qmd` e publicar a atualização.
 
 ## Diretrizes
 
